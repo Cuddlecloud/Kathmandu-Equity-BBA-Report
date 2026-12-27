@@ -9,9 +9,8 @@ The main document is main.tex. Select XeLaTeX in the project settings.
 Overleaf runs BibTeX for references.bib. Recompile from scratch if the
 bibliography has not appeared after the first compilation.
 
-The AuthorName field near the beginning of main.tex is intentionally empty.
-Enter the author's preferred publication name between the braces. The programme
-affiliation appears immediately below it.
+Kasis Jha is listed as the author. The programme affiliation appears immediately
+below the author name in the manuscript.
 
 The article contains seven editable tables, four numbered equations and an
 editable TikZ coefficient plot. All figure coordinates are in main.tex.

@@ -1,6 +1,6 @@
 # Equity investment practices among young adults in Kathmandu Valley
 
-**Tribhuvan University · Faculty of Management · BBA Finance**
+**Kasis Jha · Tribhuvan University · Faculty of Management · BBA Finance**
 
 [Article in PDF](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Overleaf project](exports/Kathmandu-Equity-Overleaf.zip) · [Index of statistical results](data/repository/Article_results.csv) · [Data catalogue](data/repository/catalog.json) · [SPSS guide](spss/Analysis_guide.txt)
 
@@ -45,4 +45,4 @@ Python prepared the survey and independently checked the principal estimates obt
 
 Git contains the manuscript, aggregate data, market report, documentation and source code. The original survey includes direct identifiers. All respondent records, case diagnostics, executable SPSS files containing observations and restricted archives remain local. A Git clone therefore supports article compilation and aggregate checks. Reconstructing the individual analyses requires access to the restricted records.
 
-The local directory `archive/original-export/` preserves the original materials, including earlier proposals and Word versions. The archival inventory is in `archive/SHA256SUMS`. The current manuscript is `paper/main.tex`. The publication name remains blank. The available survey records do not establish the recruitment procedure, consent terms, instrument provenance or ethics review status. These details require confirmation before submission or dissemination of respondent records.
+The local directory `archive/original-export/` preserves the original materials, including earlier proposals and Word versions. The archival inventory is in `archive/SHA256SUMS`. The current manuscript is `paper/main.tex`. The available survey records do not establish the recruitment procedure, consent terms, instrument provenance or ethics review status. These details require confirmation before submission or dissemination of respondent records.
