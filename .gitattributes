@@ -1,0 +1,11 @@
+* text=auto
+*.csv text eol=lf
+*.json text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+*.R text eol=lf
+*.py text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.in text eol=lf

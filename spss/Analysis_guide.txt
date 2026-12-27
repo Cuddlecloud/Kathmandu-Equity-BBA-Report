@@ -1,0 +1,95 @@
+IBM SPSS Statistics
+Sample selection, estimation and interpretation
+
+The syntax targets version 25 or later. The ROBUST subcommand for UNIANOVA
+was introduced in version 25. The two supplementary binary logistic regressions
+require the Regression option in some editions.
+
+Execution
+
+Open spss/private/InvestorPractices.sps in a new session using File > Open > Syntax.
+Run > All executes Sections A–F, including selection from the 67 screening
+records. The alternative entry point is a fresh copy of spss/private/InvestorPractices.sav.
+In that case, select Sections B–F only. Section A starts a new dataset.
+
+The two routes should yield identical analytical variables. Section C creates new
+diagnostic variables. Each repeated analysis should begin with the original
+syntax or a fresh SAV file to avoid duplicate diagnostic names. Save the
+output separately and retain warnings alongside the results.
+
+Section A. Sample selection and scoring
+
+The indicator screen assigns each submission to its first exclusion reason.
+Expected frequencies are one later submission, two unrecorded districts,
+15 nonparticipants, two participants reporting no tenure and 47 eligible
+records. After selection, the procedure converts missing codes, computes
+experience indicators and calculates the full and alternative scores.
+
+Section B. Respondent characteristics and measurement
+
+The maincase filter restricts the principal analysis to 44 complete cases.
+The expected Cronbach coefficients for literacy, efficacy and practice are
+0.882, 0.860 and 0.871. The paired comparison table uses SE3 and DP3.
+Endorsement means agreement or strong agreement. Tenure, channel and
+monitoring frequencies can be compared with results/counts.csv.
+
+Section C. Hierarchical regression
+
+Analyze > Regression > Linear
+
+The outcome is dp. Enter exp2 and exp3 in the first block, fl in the second
+and se in the third. Model R-squared values are 0.020, 0.496 and 0.564.
+The ordinary change test for the final block gives F(1,39) = 6.056 and
+p = 0.018. These are the conventional results in Table 4.
+
+SPSS saves centred leverage. Adding 1/44 recovers the full hat diagonal.
+The square root of the mean of presssq gives the full-model leave-one-out
+root mean squared error, approximately 0.546. Five observations exceed the
+descriptive Cook's distance threshold of 4/44.
+
+Section D. Primary inference
+
+Analyze > General Linear Model > Univariate
+
+All four predictors enter as covariates. The HC3 parameter table gives the
+same slopes as Section C with robust standard errors. The reference values
+for self-efficacy are b = 0.320, SE = 0.190 and 95% CI [−0.065, 0.705].
+For perceived literacy they are b = 0.424, SE = 0.166 and 95% CI [0.089, 0.759].
+The article uses a t reference distribution with 39 residual degrees of freedom.
+The resulting p values are 0.101 and 0.015. Table 5 uses this inference.
+
+Section E. Monitoring frequency
+
+Analyze > Regression > Ordinal
+
+The ordered response mon3 has 11, 14 and 19 observations in ascending order.
+Exponentiation of each location coefficient and its confidence limits gives
+the corresponding odds ratio and interval. The expected odds ratios are
+1.358 for perceived literacy and 0.582 for self-efficacy. The model likelihood
+ratio statistic is 1.203 on two degrees of freedom.
+
+The parallel lines comparison can be unstable when covariate patterns are
+sparse. The two additional binary models compare slopes above each threshold.
+If the Regression option is unavailable, the two LOGISTIC REGRESSION commands
+may be omitted. results/threshold_logits.csv records both reference fits.
+
+Section F. Sensitivity analyses
+
+Each temporary restriction applies to a single procedure. The first seven rows
+of Figure 1 examine measurement or sample definitions. The eighth illustrates
+the influence of a single observation. Section F also reports additional
+diagnostics. Neither influence-based exclusion defines the principal sample.
+The constants 44, 4/44 and case 32 refer to the current release only.
+
+Additional estimates
+
+The resampling intervals, all-model prediction comparison and prospective
+power calculations are produced by src/analysis.R. The delivered SPSS
+syntax covers the principal models and sensitivity analyses. A native IBM
+output file is not included. All comparison values above are independent
+reference estimates.
+
+Command reference
+
+IBM SPSS Statistics 26 Command Syntax Reference, chapters 199, 223 and 287.
+https://public.dhe.ibm.com/software/analytics/spss/documentation/statistics/26.0/en/client/Manuals/IBM_SPSS_Statistics_Command_Syntax_Reference.pdf

@@ -1,0 +1,82 @@
+[
+  {
+    "Variable": "expgrp",
+    "Position": 13,
+    "Original item": "How long have you been investing in stocks?"
+  },
+  {
+    "Variable": "monitor",
+    "Position": 14,
+    "Original item": "How often do you check stock-market information or your portfolio?"
+  },
+  {
+    "Variable": "fl1",
+    "Position": 18,
+    "Original item": "I understand the relationship between risk and expected return when investing in shares."
+  },
+  {
+    "Variable": "fl2",
+    "Position": 19,
+    "Original item": "I understand that investing in a single company is generally riskier than diversifying across companies."
+  },
+  {
+    "Variable": "fl3",
+    "Position": 20,
+    "Original item": "I know that share prices can rise or fall and that returns are not guaranteed."
+  },
+  {
+    "Variable": "fl4",
+    "Position": 21,
+    "Original item": "I can interpret basic information about a company before deciding whether to invest."
+  },
+  {
+    "Variable": "se1",
+    "Position": 42,
+    "Original item": "I am confident in my ability to make stock-investment decisions."
+  },
+  {
+    "Variable": "se2",
+    "Position": 43,
+    "Original item": "I can find information needed to evaluate a potential stock investment."
+  },
+  {
+    "Variable": "se3",
+    "Position": 44,
+    "Original item": "I feel capable of comparing investment alternatives before choosing one."
+  },
+  {
+    "Variable": "se4",
+    "Position": 45,
+    "Original item": "I can manage my investment budget without neglecting essential expenses."
+  },
+  {
+    "Variable": "se5",
+    "Position": 46,
+    "Original item": "I can remain calm and make considered decisions when the stock market is volatile."
+  },
+  {
+    "Variable": "dp1",
+    "Position": 47,
+    "Original item": "I evaluate relevant company or market information before investing in a share."
+  },
+  {
+    "Variable": "dp2",
+    "Position": 48,
+    "Original item": "I consider the possible risks as well as the potential returns before investing."
+  },
+  {
+    "Variable": "dp3",
+    "Position": 49,
+    "Original item": "I compare different shares or investment alternatives before making a decision."
+  },
+  {
+    "Variable": "dp4",
+    "Position": 50,
+    "Original item": "My stock-investment decisions are consistent with my financial goals and available funds."
+  },
+  {
+    "Variable": "dp5",
+    "Position": 51,
+    "Original item": "I avoid making investment decisions solely because of rumors or market excitement."
+  }
+]

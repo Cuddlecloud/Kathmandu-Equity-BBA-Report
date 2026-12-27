@@ -1,0 +1,116 @@
+[
+  {
+    "variable": "expgrp",
+    "category": 1,
+    "eligible": 16,
+    "complete": 16
+  },
+  {
+    "variable": "expgrp",
+    "category": 2,
+    "eligible": 16,
+    "complete": 15
+  },
+  {
+    "variable": "expgrp",
+    "category": 3,
+    "eligible": 15,
+    "complete": 13
+  },
+  {
+    "variable": "monitor",
+    "category": 1,
+    "eligible": 1,
+    "complete": 1
+  },
+  {
+    "variable": "monitor",
+    "category": 2,
+    "eligible": 11,
+    "complete": 10
+  },
+  {
+    "variable": "monitor",
+    "category": 3,
+    "eligible": 14,
+    "complete": 14
+  },
+  {
+    "variable": "monitor",
+    "category": 4,
+    "eligible": 10,
+    "complete": 10
+  },
+  {
+    "variable": "monitor",
+    "category": 5,
+    "eligible": 11,
+    "complete": 9
+  },
+  {
+    "variable": "mon3",
+    "category": 1,
+    "eligible": 12,
+    "complete": 11
+  },
+  {
+    "variable": "mon3",
+    "category": 2,
+    "eligible": 14,
+    "complete": 14
+  },
+  {
+    "variable": "mon3",
+    "category": 3,
+    "eligible": 21,
+    "complete": 19
+  },
+  {
+    "variable": "secpart",
+    "category": 0,
+    "eligible": 31,
+    "complete": 30
+  },
+  {
+    "variable": "secpart",
+    "category": 1,
+    "eligible": 16,
+    "complete": 14
+  },
+  {
+    "variable": "repeatid",
+    "category": 0,
+    "eligible": 46,
+    "complete": 43
+  },
+  {
+    "variable": "repeatid",
+    "category": 1,
+    "eligible": 1,
+    "complete": 1
+  },
+  {
+    "variable": "amtflag",
+    "category": 0,
+    "eligible": 43,
+    "complete": 40
+  },
+  {
+    "variable": "amtflag",
+    "category": 1,
+    "eligible": 4,
+    "complete": 4
+  },
+  {
+    "variable": "uniform",
+    "category": 0,
+    "eligible": 44,
+    "complete": 41
+  },
+  {
+    "variable": "uniform",
+    "category": 1,
+    "eligible": 3,
+    "complete": 3
+  }
+]

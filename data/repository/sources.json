@@ -1,0 +1,146 @@
+[
+  {
+    "key": "valley_survey",
+    "kind": "Primary survey",
+    "year": 2026,
+    "title": "Kathmandu Valley investment questionnaire",
+    "source_url": null,
+    "local_path": "data/raw/private/Untitled form.csv",
+    "access": "Restricted"
+  },
+  {
+    "key": "allgood2016",
+    "kind": "Journal article",
+    "year": 2016,
+    "title": "The effects of perceived and actual financial literacy on financial behaviors",
+    "source_url": "https://doi.org/10.1111/ecin.12255",
+    "local_path": null,
+    "access": "Publisher link"
+  },
+  {
+    "key": "bandura1977",
+    "kind": "Journal article",
+    "year": 1977,
+    "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+    "source_url": "https://doi.org/10.1037/0033-295x.84.2.191",
+    "local_path": null,
+    "access": "Publisher link"
+  },
+  {
+    "key": "bhandari2026",
+    "kind": "Journal article",
+    "year": 2026,
+    "title": "Financial literacy and youth investment decisions in a developing economy: Evidence from Pokhara, Nepal",
+    "source_url": "https://doi.org/10.3126/jem.v5i2.92706",
+    "local_path": "references/library/bhandari2026.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "dahal2025",
+    "kind": "Journal article",
+    "year": 2025,
+    "title": "Impact of financial literacy and cognitive biases on individual investment decisions in Nepalese stock market",
+    "source_url": "https://doi.org/10.3126/jbssr.v10i1.80280",
+    "local_path": "references/library/dahal2025.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "hamal2024",
+    "kind": "Journal article",
+    "year": 2024,
+    "title": "Behavioral factors influencing investment decisions among Nepalese student investors",
+    "source_url": "https://doi.org/10.3126/njbms.v3i1.96103",
+    "local_path": "references/library/hamal2024.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "kunwar2026",
+    "kind": "Journal article",
+    "year": 2026,
+    "title": "Effect of financial socialization on shaping individual financial behavior in Nepal: The mediating role of financial self–efficacy",
+    "source_url": "https://doi.org/10.3126/kjms.v8i1.103007",
+    "local_path": "references/library/kunwar2026.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "libi2025",
+    "kind": "Journal article",
+    "year": 2025,
+    "title": "Financial literacy, behavioral biases and stock investment decisions among college students",
+    "source_url": "https://doi.org/10.3126/bicjom.v2i1.84334",
+    "local_path": "references/library/libi2025.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "long2000",
+    "kind": "Journal article",
+    "year": 2000,
+    "title": "Using heteroscedasticity consistent standard errors in the linear regression model",
+    "source_url": "https://doi.org/10.1080/00031305.2000.10474549",
+    "local_path": null,
+    "access": "Publisher link"
+  },
+  {
+    "key": "mccullagh1980",
+    "kind": "Journal article",
+    "year": 1980,
+    "title": "Regression models for ordinal data",
+    "source_url": "https://doi.org/10.1111/j.2517-6161.1980.tb01109.x",
+    "local_path": null,
+    "access": "Publisher link"
+  },
+  {
+    "key": "nrb2026",
+    "kind": "Market report",
+    "year": 2026,
+    "title": "Current macroeconomic and financial situation of Nepal based on four months data (ending mid-November) of 2026/27",
+    "source_url": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf",
+    "local_path": "data/raw/market/NRB-2026-11.pdf",
+    "access": "Public report"
+  },
+  {
+    "key": "paudel2026",
+    "kind": "Journal article",
+    "year": 2026,
+    "title": "Financial literacy and share investment decisions of Nepali investors",
+    "source_url": "https://doi.org/10.3126/jbssr.v11i2.103702",
+    "local_path": "references/library/paudel2026.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "podsakoff2003",
+    "kind": "Journal article",
+    "year": 2003,
+    "title": "Common method biases in behavioral research: A critical review of the literature and recommended remedies",
+    "source_url": "https://doi.org/10.1037/0021-9010.88.5.879",
+    "local_path": null,
+    "access": "Publisher link"
+  },
+  {
+    "key": "subedi2023",
+    "kind": "Journal article",
+    "year": 2023,
+    "title": "Financial literacy and investment decisions in Nepalese share market",
+    "source_url": "https://doi.org/10.3126/md.v26i1.59147",
+    "local_path": "references/library/subedi2023.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "sunar2026",
+    "kind": "Journal article",
+    "year": 2026,
+    "title": "Behavioral and informational determinants of stock market investment decisions among Generation Z investors in Nepal",
+    "source_url": "https://doi.org/10.3126/kvmrj.v7i1.99600",
+    "local_path": "references/library/sunar2026.pdf",
+    "access": "Local reference copy"
+  },
+  {
+    "key": "format_reference",
+    "kind": "Formatting reference",
+    "year": null,
+    "title": "Final 6th Sem 4th revised",
+    "source_url": null,
+    "local_path": "references/library/Final 6th Sem 4th revised.pdf",
+    "access": "Local reference copy"
+  }
+]

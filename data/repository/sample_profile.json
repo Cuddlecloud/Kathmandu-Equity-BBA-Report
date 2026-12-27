@@ -1,0 +1,32 @@
+[
+  {
+    "Measure": "Respondents",
+    "Eligible respondents": 47,
+    "Complete cases": 44
+  },
+  {
+    "Measure": "Students",
+    "Eligible respondents": 38,
+    "Complete cases": 35
+  },
+  {
+    "Measure": "Age 21 to 23",
+    "Eligible respondents": 32,
+    "Complete cases": 31
+  },
+  {
+    "Measure": "Primary market only",
+    "Eligible respondents": 31,
+    "Complete cases": 30
+  },
+  {
+    "Measure": "Primary and secondary markets",
+    "Eligible respondents": 13,
+    "Complete cases": 12
+  },
+  {
+    "Measure": "Secondary market only",
+    "Eligible respondents": 3,
+    "Complete cases": 2
+  }
+]

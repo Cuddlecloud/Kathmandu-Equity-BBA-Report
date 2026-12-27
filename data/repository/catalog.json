@@ -1,0 +1,310 @@
+{
+  "access": "aggregate and reference material",
+  "tables": [
+    {
+      "csv": "data/repository/Article_results.csv",
+      "json": "data/repository/Article_results.json",
+      "rows": 21,
+      "columns": [
+        "Manuscript element",
+        "Statistical content",
+        "Repository source",
+        "SPSS section or calculation"
+      ],
+      "sha256_csv": "e8af30d83ac5e6b9e0a341eb0b6c9c8efcf29d4ce64ec3c4a65fc6b59548d9b2"
+    },
+    {
+      "csv": "data/repository/Market_context.csv",
+      "json": "data/repository/Market_context.json",
+      "rows": 6,
+      "columns": [
+        "Indicator",
+        "Unit",
+        "Mid-November 2025",
+        "Mid-November 2026",
+        "Page",
+        "Paragraph",
+        "Source"
+      ],
+      "sha256_csv": "5c96c0d0b460e98fc55c32790680a16d5e605f12f355416ecc4b97fc4a823eb5"
+    },
+    {
+      "csv": "data/repository/Variable_dictionary.csv",
+      "json": "data/repository/Variable_dictionary.json",
+      "rows": 38,
+      "columns": [
+        "Variable",
+        "Description",
+        "Measurement level",
+        "Coding or construction"
+      ],
+      "sha256_csv": "1a44de3fded444eaac927ebffd3a2c1bed0d1e2865e404a260d60dbe37514d44"
+    },
+    {
+      "csv": "data/repository/items.csv",
+      "json": "data/repository/items.json",
+      "rows": 16,
+      "columns": [
+        "Variable",
+        "Position",
+        "Original item"
+      ],
+      "sha256_csv": "141818e8b6eca0a6831a7534ed0b5a458277e2438c4fa21aca0d8ab086ea7dd5"
+    },
+    {
+      "csv": "data/repository/sample_profile.csv",
+      "json": "data/repository/sample_profile.json",
+      "rows": 6,
+      "columns": [
+        "Measure",
+        "Eligible respondents",
+        "Complete cases"
+      ],
+      "sha256_csv": "35c79b9d12b2a5ba1217c104fe667a092ddcfd392a1f515338961ea2fa940a47"
+    },
+    {
+      "csv": "data/repository/selection.csv",
+      "json": "data/repository/selection.json",
+      "rows": 6,
+      "columns": [
+        "criterion",
+        "excluded",
+        "remaining"
+      ],
+      "sha256_csv": "fcd44bb70543bd69c3c48fa374366b77b85231c99584a75806e77cc893b7b45d"
+    },
+    {
+      "csv": "data/repository/sources.csv",
+      "json": "data/repository/sources.json",
+      "rows": 16,
+      "columns": [
+        "key",
+        "kind",
+        "year",
+        "title",
+        "source_url",
+        "local_path",
+        "access"
+      ],
+      "sha256_csv": "42104a968e9bc12fc9a5d2cb329c7d4e5d1986473833305df52c0e4550611958"
+    },
+    {
+      "csv": "data/processed/sector_weights.csv",
+      "json": "data/processed/sector_weights.json",
+      "rows": 7,
+      "columns": [
+        "sector",
+        "listed_companies",
+        "capitalisation_pct",
+        "equal_weight_pct",
+        "difference_pp"
+      ],
+      "sha256_csv": "50e379a4d0b62378cf0a26e2f41355e786a4d5ac7ce56ab802485e8f830b2b3f"
+    },
+    {
+      "csv": "results/bootstrap.csv",
+      "json": "results/bootstrap.json",
+      "rows": 5,
+      "columns": [
+        "parameter",
+        "valid",
+        "lower",
+        "median",
+        "upper"
+      ],
+      "sha256_csv": "23570c2f608ac46f4cd5223edddcc2fa26db389490b765728634aabf2d5a68be"
+    },
+    {
+      "csv": "results/counts.csv",
+      "json": "results/counts.json",
+      "rows": 19,
+      "columns": [
+        "variable",
+        "category",
+        "eligible",
+        "complete"
+      ],
+      "sha256_csv": "46aece7df2b8516ce30b3db2d9e64a19649bb18fbc6808c228280673e06723c5"
+    },
+    {
+      "csv": "results/endorsement.csv",
+      "json": "results/endorsement.json",
+      "rows": 14,
+      "columns": [
+        "item",
+        "endorsed",
+        "n"
+      ],
+      "sha256_csv": "3c1c6504c805559f8e262e61f17c0cd3bb1be748ec5bfcfae249618c06de27b6"
+    },
+    {
+      "csv": "results/item_statistics.csv",
+      "json": "results/item_statistics.json",
+      "rows": 14,
+      "columns": [
+        "scale",
+        "item",
+        "mean",
+        "sd",
+        "corrected",
+        "alpha_without"
+      ],
+      "sha256_csv": "958f71c883d2e3317b01dba479c590133b4aceb104c2c0b728304dbff12f4293"
+    },
+    {
+      "csv": "results/main_coefficients.csv",
+      "json": "results/main_coefficients.json",
+      "rows": 5,
+      "columns": [
+        "term",
+        "b",
+        "classic_se",
+        "classic_p",
+        "hc3_se",
+        "t",
+        "lower",
+        "upper",
+        "p",
+        "beta",
+        "vif",
+        "partial_r2"
+      ],
+      "sha256_csv": "88787b60edca41ad395179ffecffab15fcb1a5c42ab0fc9b7a114906b2bfd4ba"
+    },
+    {
+      "csv": "results/nested_models.csv",
+      "json": "results/nested_models.json",
+      "rows": 4,
+      "columns": [
+        "model",
+        "r2",
+        "adj_r2",
+        "delta",
+        "F_change",
+        "df1",
+        "df2",
+        "p_classic",
+        "loo_rmse"
+      ],
+      "sha256_csv": "532e4add2eb199fa162091112703413e378927e51d180732d3256f2456195af6"
+    },
+    {
+      "csv": "results/ordinal_logit.csv",
+      "json": "results/ordinal_logit.json",
+      "rows": 6,
+      "columns": [
+        "specification",
+        "n",
+        "term",
+        "b",
+        "se",
+        "odds",
+        "lower",
+        "upper",
+        "p",
+        "cut1",
+        "cut2",
+        "lr",
+        "lr_p"
+      ],
+      "sha256_csv": "62bca26d807a78b98fb57033b660ff6f4cdad2e864fa6e56a542c87829c14d5d"
+    },
+    {
+      "csv": "results/paired_comparison.csv",
+      "json": "results/paired_comparison.json",
+      "rows": 4,
+      "columns": [
+        "efficacy_endorsed",
+        "practice_endorsed",
+        "Freq"
+      ],
+      "sha256_csv": "eb6d9f2bd4e8118153c68ae2922363bd2a92bb5c8c61483456ee4e57f37fba7b"
+    },
+    {
+      "csv": "results/pearson.csv",
+      "json": "results/pearson.json",
+      "rows": 4,
+      "columns": [
+        "scale",
+        "fl",
+        "se",
+        "dp",
+        "monitor"
+      ],
+      "sha256_csv": "52ca380bd7a240377e1fa01e898ce1b969d75d7acdcf2f04aed67399c412720f"
+    },
+    {
+      "csv": "results/planning_scenarios.csv",
+      "json": "results/planning_scenarios.json",
+      "rows": 3,
+      "columns": [
+        "f2",
+        "complete_n",
+        "eligible_if_85pct_complete",
+        "power"
+      ],
+      "sha256_csv": "5705ce5bcdee31d53bbc403195345231a70f4ad98f232921a26b6b837b3fa7da"
+    },
+    {
+      "csv": "results/scale_statistics.csv",
+      "json": "results/scale_statistics.json",
+      "rows": 3,
+      "columns": [
+        "scale",
+        "n",
+        "mean",
+        "sd",
+        "median",
+        "min",
+        "max",
+        "alpha",
+        "floor",
+        "ceiling"
+      ],
+      "sha256_csv": "861b8872e4ce3b63d5b157e9a8a1ae1cabcfe7ce6818d1f589d0d87cc63d80ff"
+    },
+    {
+      "csv": "results/sensitivity.csv",
+      "json": "results/sensitivity.json",
+      "rows": 22,
+      "columns": [
+        "specification",
+        "n",
+        "r2",
+        "delta",
+        "term",
+        "b",
+        "hc3_se",
+        "lower",
+        "upper",
+        "p"
+      ],
+      "sha256_csv": "a346ff582d22f3fa7d270ce1ac41131bf44e1973617387ea9c86e1ab4f0aca8e"
+    },
+    {
+      "csv": "results/spearman.csv",
+      "json": "results/spearman.json",
+      "rows": 4,
+      "columns": [
+        "scale",
+        "fl",
+        "se",
+        "dp",
+        "monitor"
+      ],
+      "sha256_csv": "05e69ffb66f8693f07c7db61037c5a463ed54236a8905e609afda5b317733a79"
+    },
+    {
+      "csv": "results/threshold_logits.csv",
+      "json": "results/threshold_logits.json",
+      "rows": 6,
+      "columns": [
+        "threshold",
+        "term",
+        "b",
+        "se"
+      ],
+      "sha256_csv": "60d383f96ccea32be4530e0f80d139870e6ffbf35d37ddc5ad603c233c189f93"
+    }
+  ]
+}

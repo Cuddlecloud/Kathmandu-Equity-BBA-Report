@@ -1,0 +1,56 @@
+[
+  {
+    "Indicator": "NEPSE index",
+    "Unit": "points",
+    "Mid-November 2025": 2540.58,
+    "Mid-November 2026": 2648.9,
+    "Page": 11,
+    "Paragraph": 64,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  },
+  {
+    "Indicator": "Market capitalisation",
+    "Unit": "NPR billion",
+    "Mid-November 2025": 4265.68,
+    "Mid-November 2026": 4559.71,
+    "Page": 11,
+    "Paragraph": 65,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  },
+  {
+    "Indicator": "Listed companies",
+    "Unit": "count",
+    "Mid-November 2025": 283,
+    "Mid-November 2026": 305,
+    "Page": 11,
+    "Paragraph": 66,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  },
+  {
+    "Indicator": "Hydropower companies",
+    "Unit": "count",
+    "Mid-November 2025": null,
+    "Mid-November 2026": 112,
+    "Page": 11,
+    "Paragraph": 66,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  },
+  {
+    "Indicator": "Hydropower market capitalisation share",
+    "Unit": "percent",
+    "Mid-November 2025": null,
+    "Mid-November 2026": 17.8,
+    "Page": 11,
+    "Paragraph": 67,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  },
+  {
+    "Indicator": "Banks, financial institutions and insurance market capitalisation share",
+    "Unit": "percent",
+    "Mid-November 2025": null,
+    "Mid-November 2026": 52.2,
+    "Page": 11,
+    "Paragraph": 67,
+    "Source": "https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf"
+  }
+]

@@ -1,0 +1,17 @@
+Variable,Position,Original item
+expgrp,13,How long have you been investing in stocks?
+monitor,14,How often do you check stock-market information or your portfolio?
+fl1,18,I understand the relationship between risk and expected return when investing in shares.
+fl2,19,I understand that investing in a single company is generally riskier than diversifying across companies.
+fl3,20,I know that share prices can rise or fall and that returns are not guaranteed.
+fl4,21,I can interpret basic information about a company before deciding whether to invest.
+se1,42,I am confident in my ability to make stock-investment decisions.
+se2,43,I can find information needed to evaluate a potential stock investment.
+se3,44,I feel capable of comparing investment alternatives before choosing one.
+se4,45,I can manage my investment budget without neglecting essential expenses.
+se5,46,I can remain calm and make considered decisions when the stock market is volatile.
+dp1,47,I evaluate relevant company or market information before investing in a share.
+dp2,48,I consider the possible risks as well as the potential returns before investing.
+dp3,49,I compare different shares or investment alternatives before making a decision.
+dp4,50,My stock-investment decisions are consistent with my financial goals and available funds.
+dp5,51,I avoid making investment decisions solely because of rumors or market excitement.

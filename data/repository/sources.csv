@@ -1,0 +1,17 @@
+key,kind,year,title,source_url,local_path,access
+valley_survey,Primary survey,2026,Kathmandu Valley investment questionnaire,,data/raw/private/Untitled form.csv,Restricted
+allgood2016,Journal article,2016,The effects of perceived and actual financial literacy on financial behaviors,https://doi.org/10.1111/ecin.12255,,Publisher link
+bandura1977,Journal article,1977,Self-efficacy: Toward a unifying theory of behavioral change,https://doi.org/10.1037/0033-295x.84.2.191,,Publisher link
+bhandari2026,Journal article,2026,"Financial literacy and youth investment decisions in a developing economy: Evidence from Pokhara, Nepal",https://doi.org/10.3126/jem.v5i2.92706,references/library/bhandari2026.pdf,Local reference copy
+dahal2025,Journal article,2025,Impact of financial literacy and cognitive biases on individual investment decisions in Nepalese stock market,https://doi.org/10.3126/jbssr.v10i1.80280,references/library/dahal2025.pdf,Local reference copy
+hamal2024,Journal article,2024,Behavioral factors influencing investment decisions among Nepalese student investors,https://doi.org/10.3126/njbms.v3i1.96103,references/library/hamal2024.pdf,Local reference copy
+kunwar2026,Journal article,2026,Effect of financial socialization on shaping individual financial behavior in Nepal: The mediating role of financial self–efficacy,https://doi.org/10.3126/kjms.v8i1.103007,references/library/kunwar2026.pdf,Local reference copy
+libi2025,Journal article,2025,"Financial literacy, behavioral biases and stock investment decisions among college students",https://doi.org/10.3126/bicjom.v2i1.84334,references/library/libi2025.pdf,Local reference copy
+long2000,Journal article,2000,Using heteroscedasticity consistent standard errors in the linear regression model,https://doi.org/10.1080/00031305.2000.10474549,,Publisher link
+mccullagh1980,Journal article,1980,Regression models for ordinal data,https://doi.org/10.1111/j.2517-6161.1980.tb01109.x,,Publisher link
+nrb2026,Market report,2026,Current macroeconomic and financial situation of Nepal based on four months data (ending mid-November) of 2026/27,https://www.nrb.org.np/contents/uploads/2026/12/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-Four-Months-data-of-2026.27.pdf,data/raw/market/NRB-2026-11.pdf,Public report
+paudel2026,Journal article,2026,Financial literacy and share investment decisions of Nepali investors,https://doi.org/10.3126/jbssr.v11i2.103702,references/library/paudel2026.pdf,Local reference copy
+podsakoff2003,Journal article,2003,Common method biases in behavioral research: A critical review of the literature and recommended remedies,https://doi.org/10.1037/0021-9010.88.5.879,,Publisher link
+subedi2023,Journal article,2023,Financial literacy and investment decisions in Nepalese share market,https://doi.org/10.3126/md.v26i1.59147,references/library/subedi2023.pdf,Local reference copy
+sunar2026,Journal article,2026,Behavioral and informational determinants of stock market investment decisions among Generation Z investors in Nepal,https://doi.org/10.3126/kvmrj.v7i1.99600,references/library/sunar2026.pdf,Local reference copy
+format_reference,Formatting reference,,Final 6th Sem 4th revised,,references/library/Final 6th Sem 4th revised.pdf,Local reference copy

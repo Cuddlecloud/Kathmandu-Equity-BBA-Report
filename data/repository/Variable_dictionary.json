@@ -1,0 +1,230 @@
+[
+  {
+    "Variable": "earliest",
+    "Description": "First submission for the normalised email address",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No. 1 = Yes. Screening file only."
+  },
+  {
+    "Variable": "valley",
+    "Description": "Recorded Kathmandu Valley residence",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No. 1 = Yes. Screening file only."
+  },
+  {
+    "Variable": "partic",
+    "Description": "Equity participation reported",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No. 1 = Yes. Screening file only."
+  },
+  {
+    "Variable": "tenure",
+    "Description": "Positive investing tenure reported",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No. 1 = Yes. Screening file only."
+  },
+  {
+    "Variable": "cid",
+    "Description": "Randomised respondent identifier",
+    "Measurement level": "Nominal",
+    "Coding or construction": "Random order from 1 to 47"
+  },
+  {
+    "Variable": "expgrp",
+    "Description": "How long have you been investing in stocks?",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Less than one year / 2 = One to three years / 3 = More than three years"
+  },
+  {
+    "Variable": "monitor",
+    "Description": "How often do you check stock-market information or your portfolio?",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Never / 2 = Monthly or less / 3 = Weekly / 4 = Several times a week / 5 = Daily"
+  },
+  {
+    "Variable": "repeatid",
+    "Description": "Earliest submission retained for the repeated email address",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "amtflag",
+    "Description": "Conflict between reported investment amount and participation status",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "uniform",
+    "Description": "Identical ratings across all answered agreement items",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "secpart",
+    "Description": "Participation in secondary-market trading",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "fl1",
+    "Description": "I understand the relationship between risk and expected return when investing in shares.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "fl2",
+    "Description": "I understand that investing in a single company is generally riskier than diversifying across companies.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "fl3",
+    "Description": "I know that share prices can rise or fall and that returns are not guaranteed.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "fl4",
+    "Description": "I can interpret basic information about a company before deciding whether to invest.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "se1",
+    "Description": "I am confident in my ability to make stock-investment decisions.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "se2",
+    "Description": "I can find information needed to evaluate a potential stock investment.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "se3",
+    "Description": "I feel capable of comparing investment alternatives before choosing one.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "se4",
+    "Description": "I can manage my investment budget without neglecting essential expenses.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "se5",
+    "Description": "I can remain calm and make considered decisions when the stock market is volatile.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "dp1",
+    "Description": "I evaluate relevant company or market information before investing in a share.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "dp2",
+    "Description": "I consider the possible risks as well as the potential returns before investing.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "dp3",
+    "Description": "I compare different shares or investment alternatives before making a decision.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "dp4",
+    "Description": "My stock-investment decisions are consistent with my financial goals and available funds.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "dp5",
+    "Description": "I avoid making investment decisions solely because of rumors or market excitement.",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree"
+  },
+  {
+    "Variable": "maincase",
+    "Description": "Complete responses to all 14 selected items",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "exp2",
+    "Description": "Investment experience of one to three years",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "exp3",
+    "Description": "Investment experience exceeding three years",
+    "Measurement level": "Nominal",
+    "Coding or construction": "0 = No / 1 = Yes"
+  },
+  {
+    "Variable": "mon3",
+    "Description": "Monitoring frequency in three ordered categories",
+    "Measurement level": "Ordinal",
+    "Coding or construction": "1 = Monthly or less, including never / 2 = Weekly / 3 = Several times a week or daily"
+  },
+  {
+    "Variable": "fl",
+    "Description": "Perceived financial literacy",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of FL1 to FL4"
+  },
+  {
+    "Variable": "flp",
+    "Description": "Perceived literacy with one omission permitted",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of at least three literacy items"
+  },
+  {
+    "Variable": "se",
+    "Description": "Financial self-efficacy",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of SE1 to SE5"
+  },
+  {
+    "Variable": "sep",
+    "Description": "Self-efficacy with one omission permitted",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of at least four self-efficacy items"
+  },
+  {
+    "Variable": "dp",
+    "Description": "Reported equity investment practices",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of DP1 to DP5"
+  },
+  {
+    "Variable": "dpp",
+    "Description": "Reported practices with one omission permitted",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of at least four practice items"
+  },
+  {
+    "Variable": "sealt",
+    "Description": "Self-efficacy excluding information search and comparison",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of SE1, SE4 and SE5"
+  },
+  {
+    "Variable": "sepair",
+    "Description": "Decision confidence and composure during volatility",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of SE1 and SE5"
+  },
+  {
+    "Variable": "dppair",
+    "Description": "Consideration of risk and avoidance of rumour-based decisions",
+    "Measurement level": "Scale",
+    "Coding or construction": "Mean of DP2 and DP5"
+  }
+]

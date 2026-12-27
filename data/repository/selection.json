@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "All submissions",
+    "excluded": null,
+    "remaining": 67
+  },
+  {
+    "criterion": "Earliest submission per address",
+    "excluded": 1,
+    "remaining": 66
+  },
+  {
+    "criterion": "Recorded Valley residence",
+    "excluded": 2,
+    "remaining": 64
+  },
+  {
+    "criterion": "Equity participation",
+    "excluded": 15,
+    "remaining": 49
+  },
+  {
+    "criterion": "Positive investing tenure",
+    "excluded": 2,
+    "remaining": 47
+  },
+  {
+    "criterion": "Complete responses to 14 items",
+    "excluded": 3,
+    "remaining": 44
+  }
+]

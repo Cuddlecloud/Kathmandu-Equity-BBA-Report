@@ -1,0 +1,39 @@
+Variable,Description,Measurement level,Coding or construction
+earliest,First submission for the normalised email address,Nominal,0 = No. 1 = Yes. Screening file only.
+valley,Recorded Kathmandu Valley residence,Nominal,0 = No. 1 = Yes. Screening file only.
+partic,Equity participation reported,Nominal,0 = No. 1 = Yes. Screening file only.
+tenure,Positive investing tenure reported,Nominal,0 = No. 1 = Yes. Screening file only.
+cid,Randomised respondent identifier,Nominal,Random order from 1 to 47
+expgrp,How long have you been investing in stocks?,Ordinal,1 = Less than one year / 2 = One to three years / 3 = More than three years
+monitor,How often do you check stock-market information or your portfolio?,Ordinal,1 = Never / 2 = Monthly or less / 3 = Weekly / 4 = Several times a week / 5 = Daily
+repeatid,Earliest submission retained for the repeated email address,Nominal,0 = No / 1 = Yes
+amtflag,Conflict between reported investment amount and participation status,Nominal,0 = No / 1 = Yes
+uniform,Identical ratings across all answered agreement items,Nominal,0 = No / 1 = Yes
+secpart,Participation in secondary-market trading,Nominal,0 = No / 1 = Yes
+fl1,I understand the relationship between risk and expected return when investing in shares.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+fl2,I understand that investing in a single company is generally riskier than diversifying across companies.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+fl3,I know that share prices can rise or fall and that returns are not guaranteed.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+fl4,I can interpret basic information about a company before deciding whether to invest.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+se1,I am confident in my ability to make stock-investment decisions.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+se2,I can find information needed to evaluate a potential stock investment.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+se3,I feel capable of comparing investment alternatives before choosing one.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+se4,I can manage my investment budget without neglecting essential expenses.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+se5,I can remain calm and make considered decisions when the stock market is volatile.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+dp1,I evaluate relevant company or market information before investing in a share.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+dp2,I consider the possible risks as well as the potential returns before investing.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+dp3,I compare different shares or investment alternatives before making a decision.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+dp4,My stock-investment decisions are consistent with my financial goals and available funds.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+dp5,I avoid making investment decisions solely because of rumors or market excitement.,Ordinal,1 = Strongly disagree / 2 = Disagree / 3 = Neutral / 4 = Agree / 5 = Strongly agree
+maincase,Complete responses to all 14 selected items,Nominal,0 = No / 1 = Yes
+exp2,Investment experience of one to three years,Nominal,0 = No / 1 = Yes
+exp3,Investment experience exceeding three years,Nominal,0 = No / 1 = Yes
+mon3,Monitoring frequency in three ordered categories,Ordinal,"1 = Monthly or less, including never / 2 = Weekly / 3 = Several times a week or daily"
+fl,Perceived financial literacy,Scale,Mean of FL1 to FL4
+flp,Perceived literacy with one omission permitted,Scale,Mean of at least three literacy items
+se,Financial self-efficacy,Scale,Mean of SE1 to SE5
+sep,Self-efficacy with one omission permitted,Scale,Mean of at least four self-efficacy items
+dp,Reported equity investment practices,Scale,Mean of DP1 to DP5
+dpp,Reported practices with one omission permitted,Scale,Mean of at least four practice items
+sealt,Self-efficacy excluding information search and comparison,Scale,"Mean of SE1, SE4 and SE5"
+sepair,Decision confidence and composure during volatility,Scale,Mean of SE1 and SE5
+dppair,Consideration of risk and avoidance of rumour-based decisions,Scale,Mean of DP2 and DP5

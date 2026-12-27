@@ -1,0 +1,51 @@
+[
+  {
+    "sector": "Banks, financial institutions and insurers",
+    "listed_companies": 132,
+    "capitalisation_pct": 52.2,
+    "equal_weight_pct": 43.278689,
+    "difference_pp": -8.921311
+  },
+  {
+    "sector": "Hydropower",
+    "listed_companies": 112,
+    "capitalisation_pct": 17.8,
+    "equal_weight_pct": 36.721311,
+    "difference_pp": 18.921311
+  },
+  {
+    "sector": "Manufacturing and processing",
+    "listed_companies": 31,
+    "capitalisation_pct": 8.5,
+    "equal_weight_pct": 10.163934,
+    "difference_pp": 1.663934
+  },
+  {
+    "sector": "Hotels",
+    "listed_companies": 9,
+    "capitalisation_pct": 3.1,
+    "equal_weight_pct": 2.95082,
+    "difference_pp": -0.14918
+  },
+  {
+    "sector": "Investment",
+    "listed_companies": 7,
+    "capitalisation_pct": 6.5,
+    "equal_weight_pct": 2.295082,
+    "difference_pp": -4.204918
+  },
+  {
+    "sector": "Trading",
+    "listed_companies": 4,
+    "capitalisation_pct": 4.0,
+    "equal_weight_pct": 1.311475,
+    "difference_pp": -2.688525
+  },
+  {
+    "sector": "Other",
+    "listed_companies": 10,
+    "capitalisation_pct": 8.0,
+    "equal_weight_pct": 3.278689,
+    "difference_pp": -4.721311
+  }
+]

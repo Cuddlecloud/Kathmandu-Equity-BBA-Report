@@ -1,0 +1,20 @@
+[
+  {
+    "f2": 0.02,
+    "complete_n": 395,
+    "eligible_if_85pct_complete": 465,
+    "power": 0.800610963034405
+  },
+  {
+    "f2": 0.05,
+    "complete_n": 159,
+    "eligible_if_85pct_complete": 188,
+    "power": 0.800103005657631
+  },
+  {
+    "f2": 0.1,
+    "complete_n": 81,
+    "eligible_if_85pct_complete": 96,
+    "power": 0.802324589235621
+  }
+]

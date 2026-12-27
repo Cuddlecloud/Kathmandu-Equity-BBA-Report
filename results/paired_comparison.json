@@ -1,0 +1,22 @@
+[
+  {
+    "efficacy_endorsed": 0,
+    "practice_endorsed": 0,
+    "Freq": 14
+  },
+  {
+    "efficacy_endorsed": 1,
+    "practice_endorsed": 0,
+    "Freq": 5
+  },
+  {
+    "efficacy_endorsed": 0,
+    "practice_endorsed": 1,
+    "Freq": 13
+  },
+  {
+    "efficacy_endorsed": 1,
+    "practice_endorsed": 1,
+    "Freq": 12
+  }
+]
