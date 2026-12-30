@@ -1,48 +1,49 @@
-# Equity investment practices among young adults in Kathmandu Valley
+# Equity investment decisions in Kathmandu Valley
 
-**Kasis Jha · Tribhuvan University · Faculty of Management · BBA Finance**
+**Kasis Jha · BBA Finance · Faculty of Management, Tribhuvan University**
 
-[Article in PDF](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Overleaf project](exports/Kathmandu-Equity-Overleaf.zip) · [Index of statistical results](data/repository/Article_results.csv) · [Data catalogue](data/repository/catalog.json) · [SPSS guide](spss/Analysis_guide.txt)
+[Phase 1 research design (PDF)](docs/phase-1/research-design.pdf) · [Editable LaTeX](docs/phase-1/research-design.tex) · [Overleaf project](exports/Phase-1-Research-Design.zip)
 
-## Research question
+## Phase 1 · Research direction
 
-Does financial self-efficacy explain variation in reported equity investment practices after accounting for perceived financial literacy and investing experience? The analysis also examines whether similar wording across the self-efficacy and practice scales affects the estimate.
+**Proposed title**
 
-The survey yielded 67 submissions, 47 eligible respondents and 44 complete observations. The unit of analysis is an individual respondent. The questionnaire measures perceived knowledge and reported practices. It provides no direct evidence of realised returns, portfolio quality or causation.
+Factors Associated with Stock Investment Decisions among Young Adults in Kathmandu Valley
 
-| Predictor in the final model | Estimated slope | 95% HC3 interval | Two-sided p |
-| --- | ---: | ---: | ---: |
-| Perceived financial literacy | 0.424 | 0.089 to 0.759 | 0.015 |
-| Financial self-efficacy | 0.320 | −0.065 to 0.705 | 0.101 |
+A respondent can feel capable of comparing investments and still follow a recommendation without checking alternatives. How closely does confidence in a financial task correspond to the way respondents say they perform it? The project examines this question alongside financial literacy, risk tolerance, herding, overconfidence indicators and social media influence.
 
-Adding self-efficacy raised the proportion of variation explained from 49.6% to 56.4%. The robust interval includes zero. Omitting the two efficacy items on information search and comparison reduced the increment from 6.8 to 3.2 percentage points. The results warrant caution about whether the two scales measure distinct aspects of investment behaviour.
+The [three-page design brief](docs/phase-1/research-design.pdf) presents the research problem, four questions with corresponding objectives, the conceptual framework, six proposed hypotheses and the planned analysis. The working title applies to the brief. The original article retains its title page.
 
-The [Nepal Rastra Bank report](data/raw/market/NRB-2026-11.pdf) supplies a separate market comparison. In mid-November 2026 hydropower companies represented 36.7% of NEPSE listings and 17.8% of total market capitalisation. The [sector table](data/processed/sector_weights.csv) shows the implications of weighting all companies equally. The individual regressions use survey data alone.
+## Proposed analysis
 
-## Repository contents
+| Research question | Evidence | Proposed procedure |
+| --- | --- | --- |
+| How do respondents participate and obtain information? | Participation channel, investing experience, information sources and investment objectives | Frequencies and percentages |
+| Which practices receive the strongest agreement? | Six questionnaire blocks and five reported investment practices | Item means, standard deviations and reliability for coherent scales |
+| Do respondents who feel capable of comparing investments also report doing so? | Survey columns 44 and 49 | A two-by-two table of paired responses |
+| How do financial and behavioural factors relate to practices? | Two measures of financial capability and four behavioural or social factors | One simultaneous regression for perceived literacy and self-efficacy, plus exploratory correlations |
 
-| Location | Research materials |
-| --- | --- |
-| [paper](paper/) | Article, editable tables and coefficient plot, bibliography and typesetting instructions |
-| [exports](exports/) | Overleaf archive and [single-file XeLaTeX edition](exports/Kathmandu-Equity-Article.tex) |
-| [data/raw](data/raw/) | Original survey in a restricted directory and the published market report |
-| [data/processed](data/processed/) | Derived sector weights and restricted screening, item and scored records |
-| [data/repository](data/repository/) | Questionnaire, variable definitions, sample composition, source register and table index in CSV and JSON |
-| [src](src/) | Preparation, market extraction, SPSS file generation, estimation, independent verification, figures and article compilation |
-| [spss](spss/) | IBM SPSS Statistics guide, syntax template and local executable files |
-| [results](results/) | Model estimates, bootstrap intervals, classification counts, sensitivity analyses and supplementary plots |
-| [references](references/) | [RIS bibliography](references/References.ris) and local copies of the eight Nepalese studies cited in the article |
-| [docs](docs/) | [Replication procedure](docs/replication.md) and [evidence from Nepal](docs/literature.md) |
-| [tests](tests/) | Comparison of tabular files, manuscript values, citation links, export contents and Git exclusions |
+The original survey yielded [67 submissions and 47 eligible respondents](data/repository/selection.csv). The earlier article used 44 complete responses to 14 items. Phase 2 will establish how many observations are available for each measure across the proposed 34 items. The original sample includes [31 primary-market applicants, 13 respondents participating in both markets and three trading exclusively in the secondary market](data/repository/sample_profile.csv).
 
-## Reproduction
+[Sunar (2026)](https://doi.org/10.3126/kvmrj.v7i1.99600) studied the same six factors in Nepal. The paired questions on confidence and practice provide a more specific focus for this report. The survey records perceived knowledge and reported behaviour. The analysis will describe associations within this sample.
 
-From the project root, run `make check` to compare the manuscript and aggregate outputs. Run `make reproduce` to reconstruct the numerical analysis with authorised access to the original survey. Run `make paper` to regenerate the PDF and Overleaf files. The [replication procedure](docs/replication.md) lists software versions, file locations and the sequence of operations.
+## Report structure and sequence
 
-Python prepared the survey and independently checked the principal estimates obtained in R. IBM SPSS Statistics execution remains unverified. The [SPSS guide](spss/Analysis_guide.txt) gives expected values for comparison with an IBM run.
+The project follows a three-chapter BBA report structure. Chapter I develops the research problem, Nepalese literature, framework and methodology. Chapter II presents survey evidence, hypothesis assessments and discussion. Chapter III draws conclusions and considers implications for investors and financial education.
 
-## Confidentiality and provenance
+| Phase | Output | Status |
+| --- | --- | --- |
+| 1 | Research questions, objectives, scope, conceptual framework and hypotheses | Prepared for review |
+| 2 | Eligibility, missing responses, item wording, scoring and available sample | Next |
+| 3 | Theoretical and empirical literature review | Planned |
+| 4 | Chapter I, including the agreed methodology | Planned |
+| 5 | Survey summaries and SPSS analysis | Planned |
+| 6 | Chapter II, including tables and discussion | Planned |
+| 7 | Chapter III, including conclusions and implications | Planned |
+| 8 | Final typesetting, references, appendices and verification | Planned |
 
-Git contains the manuscript, aggregate data, market report, documentation and source code. The original survey includes direct identifiers. All respondent records, case diagnostics, executable SPSS files containing observations and restricted archives remain local. A Git clone therefore supports article compilation and aggregate checks. Reconstructing the individual analyses requires access to the restricted records.
+## Earlier study and reproducibility
 
-The local directory `archive/original-export/` preserves the original materials, including earlier proposals and Word versions. The archival inventory is in `archive/SHA256SUMS`. The current manuscript is `paper/main.tex`. The available survey records do not establish the recruitment procedure, consent terms, instrument provenance or ethics review status. These details require confirmation before submission or dissemination of respondent records.
+This repository preserves the Git history of the [original research article](https://github.com/Cuddlecloud/Kathmandu-Equity-Investment-Research/tree/54a143a35e8fdf063885b996ec4bdcc3557fed7c). The [article](paper/main.pdf), its [statistical outputs](results/), [replication instructions](docs/replication.md) and [SPSS materials](spss/) document the earlier study. Its estimates were computed in R and independently checked in Python. The proposed Phase 1 framework has yet to be estimated. IBM SPSS execution remains pending.
+
+For the design brief, open the linked Overleaf project with XeLaTeX or compile the standalone source in `docs/phase-1/`. The original article and its build process are preserved separately. The public repository contains aggregate data and excludes identifiable survey records, case-level data and SPSS files containing observations.

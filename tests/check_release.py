@@ -193,11 +193,17 @@ with ZipFile(ROOT / "exports/Kathmandu-Equity-Overleaf.zip") as z:
     for name in z.namelist():
         assert z.read(name) == (ROOT / "paper" / name).read_bytes()
 
+with ZipFile(ROOT / "exports/Phase-1-Research-Design.zip") as z:
+    assert z.namelist() == ["main.tex"]
+    assert z.read("main.tex") == (ROOT / "docs/phase-1/research-design.tex").read_bytes()
+with pymupdf.open(ROOT / "docs/phase-1/research-design.pdf") as brief:
+    assert len(brief) == 3 and brief.metadata["author"] == "Kasis Jha"
+
 # Versioned files may include aggregate statistics only. Check the actual Git index.
 if (ROOT / ".git").exists():
     paths = [p for p in git("ls-files", "-z").decode().split("\0") if p]
     for path in paths:
-        assert not {"private", "archive", "library"}.intersection(Path(path).parts), (
+        assert not {"private", "archive", "library", "chromadb"}.intersection(Path(path).parts), (
             path
         )
         assert not path.endswith((".sav", ".spv", ".sps", ".docx")), path
@@ -209,7 +215,10 @@ if (ROOT / ".git").exists():
             "README.md",
         ), path
         if path.endswith(".zip"):
-            assert path == "exports/Kathmandu-Equity-Overleaf.zip", path
+            assert path in {
+                "exports/Kathmandu-Equity-Overleaf.zip",
+                "exports/Phase-1-Research-Design.zip",
+            }, path
     source = ROOT / "data/raw/private/Untitled form.csv"
     if source.exists():
         with source.open(encoding="utf-8-sig") as f:
@@ -227,5 +236,5 @@ if (ROOT / ".git").exists():
             assert not any(value in data.lower() for value in addresses), path
     print(f"Checked {len(paths)} files in the Git index.")
 print(
-    f"Verified {len(pairs)} pairs of CSV and JSON files, all seven tables, eight plotted estimates, 14 source links and the Overleaf archive."
+    f"Verified {len(pairs)} pairs of CSV and JSON files, all seven tables, eight plotted estimates, 14 source links and both Overleaf archives."
 )

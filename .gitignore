@@ -13,6 +13,8 @@ data/raw/*
 *.spo
 *.zip
 !exports/Kathmandu-Equity-Overleaf.zip
+!exports/Phase-1-Research-Design.zip
+data/chromadb/
 *Untitled*form*
 items_data.*
 screening_data.*

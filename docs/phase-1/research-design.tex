@@ -1,0 +1,134 @@
+% Standalone research design brief. Use XeLaTeX in Overleaf.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm,top=25mm,bottom=24mm,headheight=15pt,headsep=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,newtxtext,newtxmath,microtype}
+\usepackage{booktabs,array,tabularx,fancyhdr,titlesec,tikz}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{172333}
+\definecolor{teal}{HTML}{165362}
+\definecolor{secondary}{HTML}{425363}
+\definecolor{wash}{HTML}{F0F6F6}
+\definecolor{line}{HTML}{B5CBCE}
+\hypersetup{pdftitle={Equity investment decisions in Kathmandu Valley — Research design},
+  pdfauthor={Kasis Jha},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.085}
+\renewcommand{\arraystretch}{1.19}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{secondary}Tribhuvan University\enspace /\enspace Faculty of Management}
+\fancyhead[R]{\small\color{teal}BBA Finance\enspace /\enspace Phase 1}
+\fancyfoot[L]{\small\color{secondary}Kasis Jha\enspace ·\enspace Research design}
+\fancyfoot[R]{\small\color{secondary}\thepage\enspace /\enspace 3}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\Large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{teal}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{2pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\source}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\note}[1]{\par{\small\color{secondary}#1\par}}
+\begin{document}
+\color{ink}
+{\small\bfseries\color{teal}PROPOSED PROJECT TITLE\par}
+{\fontsize{20}{23}\selectfont\bfseries Factors Associated with Stock Investment Decisions among Young Adults in Kathmandu Valley\par}
+{\large Kasis Jha\par}
+\subsection*{Research problem}
+A young investor may feel capable of comparing two companies yet follow a recommendation without examining either company's disclosures. Another may compare alternatives carefully while expressing little confidence. How closely do perceived knowledge, confidence and social influences correspond to the investment practices young adults report?
+
+Studies in Nepal have examined herding among student investors
+\source{10.3126/njbms.v3i1.96103}{(Hamal et al., 2024)} and financial literacy alongside cognitive biases among Kathmandu Valley investors
+\source{10.3126/jbssr.v10i1.80280}{(Dahal \& Uprety, 2025)}.
+\source{10.3126/kvmrj.v7i1.99600}{Sunar (2026)} examined all six factors considered here. This project extends the local comparison by asking whether respondents who feel capable of comparing investments also report doing so. Two questionnaire items address that same task directly.
+
+\subsection*{General objective}
+To examine how young adults in Kathmandu Valley report evaluating shares and how those practices relate to their perceived financial literacy, financial self-efficacy and behavioural influences.
+
+\subsection*{Research questions and specific objectives}
+{\small
+\begin{tabularx}{\linewidth}{@{}L{7mm}Y Y@{}}
+\toprule
+ & \textbf{Research question} & \textbf{Specific objective}\\
+\midrule
+1 & How do respondents participate in the equity market and obtain information? &
+Describe participation channels, experience, information sources and investment objectives.\\[3pt]
+2 & Which practices receive the strongest agreement, and how do respondents rate the six factors? &
+Summarise agreement with each practice and describe each factor using the available items.\\[3pt]
+3 & How closely does confidence in comparing alternatives correspond to reported comparison? &
+Count the respondents who endorse both statements, either one alone, or neither.\\[3pt]
+4 & How are the six factors related to reported practices, and how do perceived literacy and self-efficacy relate to practices when considered together? &
+Examine the associations separately and estimate the joint relationship for the two measures of financial capability.\\
+\bottomrule
+\end{tabularx}\par}
+\subsection*{Scope of the study}
+The study covers respondents aged 18--30 living in Kathmandu, Lalitpur or Bhaktapur who report equity participation and positive investing tenure. Applying for shares counts as participation. The survey records self-reported behaviour and cannot establish allotment, realised returns or the quality of an actual portfolio.
+
+The distinction between applications and secondary trading matters in Nepal. A respondent who applies for shares may compare the issuer's disclosures with other offers without ever receiving shares. Reporting participation channels separately makes the scope of the findings clear.
+\newpage
+\section*{Conceptual framework and hypotheses}
+The outcome is the respondent's reported approach to evaluating a share purchase. Its five items cover reviewing information, considering risk and return, comparing alternatives, respecting financial goals and available funds, and avoiding decisions based solely on rumours.
+
+\subsection*{Figure 1.\enspace Proposed associations}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+ group/.style={draw=line,fill=wash,align=left,text width=6.25cm,inner sep=8pt,rounded corners=2pt},
+ target/.style={draw=teal,fill=teal,align=left,text=white,text width=5.15cm,inner sep=10pt,rounded corners=2pt}]
+\node[group] (core) at (0,1.23) {\textbf{\color{teal}Financial capability}\\[3pt]H1\enspace Perceived financial literacy\\H2\enspace Financial self-efficacy};
+\node[group] (other) at (0,-1.58) {\textbf{\color{teal}Behavioural and social factors}\\[3pt]H3\enspace Risk tolerance\\H4\enspace Herding behaviour\\H5\enspace Overconfidence indicators\\H6\enspace Social media influence};
+\node[target] (out) at (8.2,-0.37) {\textbf{Reported stock investment\\decision-making practices}\\[5pt]Mean agreement across the five practice statements};
+\draw[teal,thick,->] (core.east) -- ([yshift=9pt]out.west);
+\draw[teal,thick,dashed,->] (other.east) -- ([yshift=-9pt]out.west);
+\end{tikzpicture}
+\end{center}
+\note{The solid arrow represents the proposed two-predictor regression. The dashed arrow represents separate exploratory comparisons. Arrows indicate the direction of the research questions. The cross-sectional design supports conclusions about association only.}
+
+\subsection*{Proposed hypotheses}
+{\small
+\begin{tabularx}{\linewidth}{@{}L{8mm}Y L{43mm}@{}}
+\toprule
+ & \textbf{Expected relationship with reported investment practices} & \textbf{Planned assessment}\\
+\midrule
+H1 & Higher perceived financial literacy is associated with more systematic practices at a given level of financial self-efficacy. & Literacy coefficient in the joint regression\\[3pt]
+H2 & Higher financial self-efficacy is associated with more systematic practices at a given level of perceived literacy. & Self-efficacy coefficient in the same regression\\[3pt]
+H3 & Willingness to accept investment risk is associated with reported practices. & Exploratory correlation\\[3pt]
+H4 & Greater reliance on other investors' choices is associated with less systematic practices. & Exploratory correlation\\[3pt]
+H5 & Stronger endorsement of statements indicating excessive confidence is associated with reported practices. & Exploratory correlation\\[3pt]
+H6 & Greater reported influence of social media on investment choices is associated with reported practices. & Exploratory correlation\\
+\bottomrule
+\end{tabularx}\par}
+\subsection*{Interpretation}
+The earlier analysis examined literacy and self-efficacy in this sample. Tests of H1 and H2 will therefore revisit known relationships in the same data. H3, H5 and H6 allow either direction because risk-taking, confidence and online information can accompany different decision processes. The questionnaire contains no independent performance test against which to assess overconfidence.
+\newpage
+\section*{Survey design and analysis plan}
+\subsection*{Sample and questionnaire}
+The earlier study identified 47 eligible respondents among 67 submissions. Of these, 31 reported primary-market applications alone, 13 reported both channels and three reported secondary trading alone. The original 14-item analysis included 44 complete observations. Phase 2 will establish the number available for each expanded analysis.
+
+{\small
+\begin{tabularx}{\linewidth}{@{}L{44mm}L{19mm}Y@{}}
+\toprule
+\textbf{Questionnaire block} & \textbf{Columns} & \textbf{Decision to resolve before scoring}\\
+\midrule
+Perceived financial literacy & 18--21 & Interpret responses as self-assessed understanding.\\
+Risk tolerance & 22--26 & Distinguish willingness to bear losses from financial capacity and budgeting.\\
+Herding behaviour & 27--31 & Examine independent verification separately from following other investors.\\
+Overconfidence indicators & 32--36 & Separate confidence in predictions from recognition of uncertainty.\\
+Social media influence & 37--41 & Distinguish exposure, urgency and verification of claims.\\
+Financial self-efficacy & 42--46 & Identify tasks that also appear in the outcome.\\
+Reported practices & 47--51 & Exclude future intentions and recommendations in columns 52--54.\\
+\bottomrule
+\end{tabularx}\par}
+\note{Positions count from the first column of the original questionnaire export. The 29 factor items and five practice items form the proposed scope. Scoring decisions depend on the meaning of each statement and its consistency with the other items.}
+
+\subsection*{Proposed SPSS analysis}
+\textbf{1.\enspace Profile and descriptive statistics.} Report counts and percentages for participation and respondent characteristics. Use means and standard deviations for the five-point items. Give the valid sample size for every table and assess each proposed scale with Cronbach's alpha.
+
+\textbf{2.\enspace Comparison of two matched statements.} Cross-tabulate column 44, perceived ability to compare investments, with column 49, reported comparison before deciding. Combine agreement and strong agreement as endorsement for this table only. Retain all five response levels in the scale scores.
+
+\textbf{3.\enspace Correlations and regression.} Report Pearson correlations for coherent scales and one simultaneous multiple linear regression with perceived literacy and self-efficacy. Review linearity, residual spread and influential cases. Report the coefficients, standard errors, two-sided \(p\) values, adjusted \(R^2\) and overall \(F\) test. With 44 complete cases in the earlier study, the proposed model limits the number of predictors to two. Report the four exploratory correlations separately.
+
+\subsection*{Phase 2 decisions}
+Document recruitment, consent and exclusions. Review item wording and missing responses before estimating associations. If a group of statements lacks a defensible common meaning, present individual items descriptively and mark the corresponding scale hypothesis as untested. Report the number of observations supporting each conclusion.
+\note{Sources\enspace\textbullet\enspace Original questionnaire and aggregate screening records. The author--year citations on page 1 link to the corresponding publications.}
+\end{document}
