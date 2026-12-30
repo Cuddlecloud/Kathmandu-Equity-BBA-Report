@@ -1,11 +1,9 @@
-"""Independently verify the screening data, SPSS files and main estimates."""
+"""Independently verify the screening data, scale scores and main estimates."""
 
-from io import StringIO
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyreadstat as rs
 from numpy.testing import assert_allclose as ac
 from scipy.optimize import minimize
 from scipy.special import expit
@@ -19,24 +17,10 @@ def read(code):
 
 
 raw = pd.read_csv(root / "data/processed/private/items_data.csv")
-saved, meta = rs.read_sav(root / "spss/private/InvestorPractices.sav")
-dictionary = (
-    pd.read_csv(root / "data/repository/Variable_dictionary.csv")
-    .set_index("Variable")
-    .loc[saved.columns]
-)
-assert meta.column_names_to_labels == dictionary["Description"].to_dict()
-assert meta.variable_measure == dictionary["Measurement level"].str.lower().to_dict()
-syntax = (root / "spss/private/InvestorPractices.sps").read_text()
-for variable, label in meta.column_names_to_labels.items():
-    assert f"VARIABLE LABELS {variable} '{label}'." in syntax, variable
-ac(raw, saved[raw.columns], atol=1.0e-12)
-ac(saved, pd.read_csv(root / "data/processed/private/analysis_data.csv"), atol=1.0e-12)
+saved = pd.read_csv(root / "data/processed/private/analysis_data.csv")
+ac(raw, saved[raw.columns], atol=1e-12)
 assert raw.shape == (47, 21) and saved.shape == (47, 34)
-sps = syntax.split("BEGIN DATA\n")[1].split("END DATA.")[0]
-inline = pd.read_csv(StringIO(sps), sep=r"\s+", header=None, dtype=float)
 screen = pd.read_csv(root / "data/processed/private/screening_data.csv")
-ac(inline, screen)
 assert len(screen) == 67
 for v, n in [("earliest", 66), ("valley", 64), ("partic", 49), ("tenure", 47)]:
     screen = screen.loc[screen[v] == 1].copy()
@@ -105,5 +89,5 @@ fit = minimize(loss, np.array([0.0, 0.0, -1.0, 0.4]), method="BFGS")
 assert fit.success
 ac(fit.x[:2], read("ordinal_logit").b[:2], atol=1e-5)
 print(
-    "Verified selection counts, SPSS data, item and scale scores, reliability, model fit, prediction errors, coefficients, HC3 inference and ordinal slopes."
+    "Verified selection counts, item and scale scores, reliability, model fit, prediction errors, coefficients, HC3 inference and ordinal slopes."
 )

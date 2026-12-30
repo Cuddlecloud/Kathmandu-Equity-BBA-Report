@@ -14,6 +14,7 @@ data/raw/*
 *.zip
 !exports/Kathmandu-Equity-Overleaf.zip
 !exports/Phase-1-Research-Design.zip
+!exports/Kathmandu-Equity-BBA-Overleaf.zip
 data/chromadb/
 *Untitled*form*
 items_data.*
@@ -54,6 +55,5 @@ build/
 !/exports/
 !/references/
 !/results/
-!/spss/
 !/src/
 !/tests/

@@ -1,15 +1,22 @@
 """Prepare de-identified survey records and aggregate participant characteristics."""
 
+import argparse
 import collections
 import csv
 import os
 import random
+
+from audit import audit_survey
 from datetime import datetime
 from pathlib import Path
 
 os.umask(0o077)
 root = Path(__file__).resolve().parents[1]
-p = root / "data/raw/private/Untitled form.csv"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument(
+    "--survey", type=Path, default=root / "data/raw/private/Untitled form.csv"
+)
+p = parser.parse_args().survey
 out = root / "data/processed/private"
 pub = root / "data/repository"
 pub.mkdir(parents=True, exist_ok=True)
@@ -101,6 +108,7 @@ with (pub / "items.csv").open("w", newline="", encoding="utf8") as f:
     for n, j in zip(["expgrp", "monitor"] + names, [12, 13] + cols):
         w.writerow([n, j + 1, fmt(h[j])])
 random.Random(27361).shuffle(keep)
+audit_survey(h, keep, out, pub, score)
 with (out / "items_data.csv").open("w", newline="", encoding="utf8") as f:
     w = csv.writer(f)
     w.writerow(

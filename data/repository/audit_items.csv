@@ -1,0 +1,35 @@
+column,item,block,wording,valid,missing,score,use
+18,FL1,Perceived financial literacy,I understand the relationship between risk and expected return when investing in shares.,47,0,FL,Direct scoring
+19,FL2,Perceived financial literacy,I understand that investing in a single company is generally riskier than diversifying across companies.,47,0,FL,Direct scoring
+20,FL3,Perceived financial literacy,I know that share prices can rise or fall and that returns are not guaranteed.,46,1,FL,Direct scoring
+21,FL4,Perceived financial literacy,I can interpret basic information about a company before deciding whether to invest.,47,0,FL,Direct scoring
+22,RT1,Risk tolerance,I am willing to accept fluctuations in the value of my stock investments for the possibility of higher returns.,47,0,RT,Direct scoring
+23,RT2,Risk tolerance,I can tolerate temporary losses without immediately selling all my shares.,46,1,RT,Direct scoring
+24,RT3,Risk tolerance,I consider my financial situation before choosing how much risk to take.,46,1,,Financial circumstances when setting risk
+25,RT4,Risk tolerance,I prefer investments with higher potential returns even when they involve higher risk.,44,3,RT,Direct scoring
+26,RT5,Risk tolerance,I would invest only an amount I could afford to leave invested or potentially lose.,46,1,,Capacity to absorb a loss
+27,HB1,Herding behaviour,I am more likely to consider a share when many other investors are buying it.,47,0,HB,Direct scoring
+28,HB2,Herding behaviour,I sometimes follow friends’ or family members’ stock-investment choices.,47,0,HB,Direct scoring
+29,HB3,Herding behaviour,Market trends and the actions of other investors influence my decision to buy or sell shares.,47,0,HB,Direct scoring
+30,HB4,Herding behaviour,I may feel pressure to buy a share when it is popular among investors.,47,0,HB,Direct scoring
+31,HB5,Herding behaviour,I seek independent information before following other investors’ recommendations.,46,1,,Independent verification
+32,OC1,Overconfidence indicators,I believe I can predict short-term share-price movements better than many other investors,44,3,,Comparative prediction confidence
+33,OC2,Overconfidence indicators,I sometimes rely on my own judgement without checking enough information.,45,2,,Reliance on judgement without checks
+34,OC3,Overconfidence indicators,"After making a profitable investment, I feel more confident about my next stock decision.",44,3,,Confidence after a profitable investment
+35,OC4,Overconfidence indicators,I believe my investment decisions are usually correct.,45,2,,Perceived decision accuracy
+36,OC5,Overconfidence indicators,I recognize that even careful analysis cannot eliminate uncertainty in the stock market.,43,4,,Recognition of uncertainty
+37,SM1,Social media influence,Information about stocks on social media affects which shares I consider investing in.,45,2,SM,Direct scoring
+38,SM2,Social media influence,I have discovered investment opportunities through social media or online investor groups.,45,2,,Discovery of investment opportunities
+39,SM3,Social media influence,Positive or negative posts about a company can influence my opinion of its shares.,45,2,SM,Direct scoring
+40,SM4,Social media influence,I verify stock-related claims from social media using reliable sources before acting on them.,45,2,,Verification of online claims
+41,SM5,Social media influence,I have felt urgency to buy or sell shares after seeing trending online discussions.,45,2,,Urgency after online discussion
+42,SE1,Financial self-efficacy,I am confident in my ability to make stock-investment decisions.,46,1,SE,Direct scoring
+43,SE2,Financial self-efficacy,I can find information needed to evaluate a potential stock investment.,45,2,SE,Direct scoring
+44,SE3,Financial self-efficacy,I feel capable of comparing investment alternatives before choosing one.,46,1,SE,Direct scoring
+45,SE4,Financial self-efficacy,I can manage my investment budget without neglecting essential expenses.,46,1,SE,Direct scoring
+46,SE5,Financial self-efficacy,I can remain calm and make considered decisions when the stock market is volatile.,46,1,SE,Direct scoring
+47,DP1,Reported investment practices,I evaluate relevant company or market information before investing in a share.,47,0,DP,Direct scoring
+48,DP2,Reported investment practices,I consider the possible risks as well as the potential returns before investing.,47,0,DP,Direct scoring
+49,DP3,Reported investment practices,I compare different shares or investment alternatives before making a decision.,47,0,DP,Direct scoring
+50,DP4,Reported investment practices,My stock-investment decisions are consistent with my financial goals and available funds.,47,0,DP,Direct scoring
+51,DP5,Reported investment practices,I avoid making investment decisions solely because of rumors or market excitement.,47,0,DP,Direct scoring

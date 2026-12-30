@@ -1,0 +1,342 @@
+[
+  {
+    "column": 18,
+    "item": "FL1",
+    "block": "Perceived financial literacy",
+    "wording": "I understand the relationship between risk and expected return when investing in shares.",
+    "valid": 47,
+    "missing": 0,
+    "score": "FL",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 19,
+    "item": "FL2",
+    "block": "Perceived financial literacy",
+    "wording": "I understand that investing in a single company is generally riskier than diversifying across companies.",
+    "valid": 47,
+    "missing": 0,
+    "score": "FL",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 20,
+    "item": "FL3",
+    "block": "Perceived financial literacy",
+    "wording": "I know that share prices can rise or fall and that returns are not guaranteed.",
+    "valid": 46,
+    "missing": 1,
+    "score": "FL",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 21,
+    "item": "FL4",
+    "block": "Perceived financial literacy",
+    "wording": "I can interpret basic information about a company before deciding whether to invest.",
+    "valid": 47,
+    "missing": 0,
+    "score": "FL",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 22,
+    "item": "RT1",
+    "block": "Risk tolerance",
+    "wording": "I am willing to accept fluctuations in the value of my stock investments for the possibility of higher returns.",
+    "valid": 47,
+    "missing": 0,
+    "score": "RT",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 23,
+    "item": "RT2",
+    "block": "Risk tolerance",
+    "wording": "I can tolerate temporary losses without immediately selling all my shares.",
+    "valid": 46,
+    "missing": 1,
+    "score": "RT",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 24,
+    "item": "RT3",
+    "block": "Risk tolerance",
+    "wording": "I consider my financial situation before choosing how much risk to take.",
+    "valid": 46,
+    "missing": 1,
+    "score": null,
+    "use": "Financial circumstances when setting risk"
+  },
+  {
+    "column": 25,
+    "item": "RT4",
+    "block": "Risk tolerance",
+    "wording": "I prefer investments with higher potential returns even when they involve higher risk.",
+    "valid": 44,
+    "missing": 3,
+    "score": "RT",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 26,
+    "item": "RT5",
+    "block": "Risk tolerance",
+    "wording": "I would invest only an amount I could afford to leave invested or potentially lose.",
+    "valid": 46,
+    "missing": 1,
+    "score": null,
+    "use": "Capacity to absorb a loss"
+  },
+  {
+    "column": 27,
+    "item": "HB1",
+    "block": "Herding behaviour",
+    "wording": "I am more likely to consider a share when many other investors are buying it.",
+    "valid": 47,
+    "missing": 0,
+    "score": "HB",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 28,
+    "item": "HB2",
+    "block": "Herding behaviour",
+    "wording": "I sometimes follow friends’ or family members’ stock-investment choices.",
+    "valid": 47,
+    "missing": 0,
+    "score": "HB",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 29,
+    "item": "HB3",
+    "block": "Herding behaviour",
+    "wording": "Market trends and the actions of other investors influence my decision to buy or sell shares.",
+    "valid": 47,
+    "missing": 0,
+    "score": "HB",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 30,
+    "item": "HB4",
+    "block": "Herding behaviour",
+    "wording": "I may feel pressure to buy a share when it is popular among investors.",
+    "valid": 47,
+    "missing": 0,
+    "score": "HB",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 31,
+    "item": "HB5",
+    "block": "Herding behaviour",
+    "wording": "I seek independent information before following other investors’ recommendations.",
+    "valid": 46,
+    "missing": 1,
+    "score": null,
+    "use": "Independent verification"
+  },
+  {
+    "column": 32,
+    "item": "OC1",
+    "block": "Overconfidence indicators",
+    "wording": "I believe I can predict short-term share-price movements better than many other investors",
+    "valid": 44,
+    "missing": 3,
+    "score": null,
+    "use": "Comparative prediction confidence"
+  },
+  {
+    "column": 33,
+    "item": "OC2",
+    "block": "Overconfidence indicators",
+    "wording": "I sometimes rely on my own judgement without checking enough information.",
+    "valid": 45,
+    "missing": 2,
+    "score": null,
+    "use": "Reliance on judgement without checks"
+  },
+  {
+    "column": 34,
+    "item": "OC3",
+    "block": "Overconfidence indicators",
+    "wording": "After making a profitable investment, I feel more confident about my next stock decision.",
+    "valid": 44,
+    "missing": 3,
+    "score": null,
+    "use": "Confidence after a profitable investment"
+  },
+  {
+    "column": 35,
+    "item": "OC4",
+    "block": "Overconfidence indicators",
+    "wording": "I believe my investment decisions are usually correct.",
+    "valid": 45,
+    "missing": 2,
+    "score": null,
+    "use": "Perceived decision accuracy"
+  },
+  {
+    "column": 36,
+    "item": "OC5",
+    "block": "Overconfidence indicators",
+    "wording": "I recognize that even careful analysis cannot eliminate uncertainty in the stock market.",
+    "valid": 43,
+    "missing": 4,
+    "score": null,
+    "use": "Recognition of uncertainty"
+  },
+  {
+    "column": 37,
+    "item": "SM1",
+    "block": "Social media influence",
+    "wording": "Information about stocks on social media affects which shares I consider investing in.",
+    "valid": 45,
+    "missing": 2,
+    "score": "SM",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 38,
+    "item": "SM2",
+    "block": "Social media influence",
+    "wording": "I have discovered investment opportunities through social media or online investor groups.",
+    "valid": 45,
+    "missing": 2,
+    "score": null,
+    "use": "Discovery of investment opportunities"
+  },
+  {
+    "column": 39,
+    "item": "SM3",
+    "block": "Social media influence",
+    "wording": "Positive or negative posts about a company can influence my opinion of its shares.",
+    "valid": 45,
+    "missing": 2,
+    "score": "SM",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 40,
+    "item": "SM4",
+    "block": "Social media influence",
+    "wording": "I verify stock-related claims from social media using reliable sources before acting on them.",
+    "valid": 45,
+    "missing": 2,
+    "score": null,
+    "use": "Verification of online claims"
+  },
+  {
+    "column": 41,
+    "item": "SM5",
+    "block": "Social media influence",
+    "wording": "I have felt urgency to buy or sell shares after seeing trending online discussions.",
+    "valid": 45,
+    "missing": 2,
+    "score": null,
+    "use": "Urgency after online discussion"
+  },
+  {
+    "column": 42,
+    "item": "SE1",
+    "block": "Financial self-efficacy",
+    "wording": "I am confident in my ability to make stock-investment decisions.",
+    "valid": 46,
+    "missing": 1,
+    "score": "SE",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 43,
+    "item": "SE2",
+    "block": "Financial self-efficacy",
+    "wording": "I can find information needed to evaluate a potential stock investment.",
+    "valid": 45,
+    "missing": 2,
+    "score": "SE",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 44,
+    "item": "SE3",
+    "block": "Financial self-efficacy",
+    "wording": "I feel capable of comparing investment alternatives before choosing one.",
+    "valid": 46,
+    "missing": 1,
+    "score": "SE",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 45,
+    "item": "SE4",
+    "block": "Financial self-efficacy",
+    "wording": "I can manage my investment budget without neglecting essential expenses.",
+    "valid": 46,
+    "missing": 1,
+    "score": "SE",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 46,
+    "item": "SE5",
+    "block": "Financial self-efficacy",
+    "wording": "I can remain calm and make considered decisions when the stock market is volatile.",
+    "valid": 46,
+    "missing": 1,
+    "score": "SE",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 47,
+    "item": "DP1",
+    "block": "Reported investment practices",
+    "wording": "I evaluate relevant company or market information before investing in a share.",
+    "valid": 47,
+    "missing": 0,
+    "score": "DP",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 48,
+    "item": "DP2",
+    "block": "Reported investment practices",
+    "wording": "I consider the possible risks as well as the potential returns before investing.",
+    "valid": 47,
+    "missing": 0,
+    "score": "DP",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 49,
+    "item": "DP3",
+    "block": "Reported investment practices",
+    "wording": "I compare different shares or investment alternatives before making a decision.",
+    "valid": 47,
+    "missing": 0,
+    "score": "DP",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 50,
+    "item": "DP4",
+    "block": "Reported investment practices",
+    "wording": "My stock-investment decisions are consistent with my financial goals and available funds.",
+    "valid": 47,
+    "missing": 0,
+    "score": "DP",
+    "use": "Direct scoring"
+  },
+  {
+    "column": 51,
+    "item": "DP5",
+    "block": "Reported investment practices",
+    "wording": "I avoid making investment decisions solely because of rumors or market excitement.",
+    "valid": 47,
+    "missing": 0,
+    "score": "DP",
+    "use": "Direct scoring"
+  }
+]

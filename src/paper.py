@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 import pymupdf
 
 root = Path(__file__).resolve().parents[1]
-paper = root / "paper"
+paper = root / "paper/article"
 build = root / "build/paper"
 exports = root / "exports"
 build.mkdir(parents=True, exist_ok=True)

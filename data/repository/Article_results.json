@@ -2,127 +2,106 @@
   {
     "Manuscript element": "Introduction",
     "Statistical content": "Nepal Stock Exchange indicators",
-    "Repository source": "data/repository/Market_context.csv",
-    "SPSS section or calculation": "Nepal Rastra Bank"
+    "Repository source": "data/repository/Market_context.csv"
   },
   {
     "Manuscript element": "Introduction",
     "Statistical content": "Equal weighting and sector capitalisation",
-    "Repository source": "data/processed/sector_weights.csv",
-    "SPSS section or calculation": "src/market.py"
+    "Repository source": "data/processed/sector_weights.csv"
   },
   {
     "Manuscript element": "Table 1",
     "Statistical content": "Eligibility and exclusions",
-    "Repository source": "data/repository/selection.csv",
-    "SPSS section or calculation": "A"
+    "Repository source": "data/repository/selection.csv"
   },
   {
     "Manuscript element": "Section 4.1",
     "Statistical content": "Respondent characteristics",
-    "Repository source": "data/repository/sample_profile.csv",
-    "SPSS section or calculation": "Aggregate counts from the private export"
+    "Repository source": "data/repository/sample_profile.csv"
   },
   {
     "Manuscript element": "Section 4.1",
     "Statistical content": "Tenure and participation channel",
-    "Repository source": "results/counts.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/counts.csv"
   },
   {
     "Manuscript element": "Table 2",
     "Statistical content": "Composite scores and reliability",
-    "Repository source": "results/scale_statistics.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/scale_statistics.csv"
   },
   {
     "Manuscript element": "Table 2",
     "Statistical content": "Bootstrap intervals for reliability",
-    "Repository source": "results/bootstrap.csv",
-    "SPSS section or calculation": "src/analysis.R"
+    "Repository source": "results/bootstrap.csv"
   },
   {
     "Manuscript element": "Table 3",
     "Statistical content": "Paired endorsements",
-    "Repository source": "results/paired_comparison.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/paired_comparison.csv"
   },
   {
     "Manuscript element": "Section 4.3",
     "Statistical content": "Pearson correlations",
-    "Repository source": "results/pearson.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/pearson.csv"
   },
   {
     "Manuscript element": "Section 4.3",
     "Statistical content": "Spearman correlations",
-    "Repository source": "results/spearman.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/spearman.csv"
   },
   {
     "Manuscript element": "Table 4",
     "Statistical content": "Nested regressions and model fit",
-    "Repository source": "results/nested_models.csv",
-    "SPSS section or calculation": "C and src/analysis.R"
+    "Repository source": "results/nested_models.csv"
   },
   {
     "Manuscript element": "Table 5",
     "Statistical content": "Regression coefficients and robust inference",
-    "Repository source": "results/main_coefficients.csv",
-    "SPSS section or calculation": "C and D"
+    "Repository source": "results/main_coefficients.csv"
   },
   {
     "Manuscript element": "Section 4.3",
     "Statistical content": "Bootstrap coefficient intervals",
-    "Repository source": "results/bootstrap.csv",
-    "SPSS section or calculation": "src/analysis.R"
+    "Repository source": "results/bootstrap.csv"
   },
   {
     "Manuscript element": "Figure 1",
     "Statistical content": "Alternative self-efficacy coefficients",
-    "Repository source": "results/sensitivity.csv",
-    "SPSS section or calculation": "D and F"
+    "Repository source": "results/sensitivity.csv"
   },
   {
     "Manuscript element": "Section 4.4",
     "Statistical content": "Influence diagnostics",
-    "Repository source": "results/private/influence.csv",
-    "SPSS section or calculation": "C and src/analysis.R"
+    "Repository source": "results/private/influence.csv"
   },
   {
     "Manuscript element": "Table 6",
     "Statistical content": "Ordinal logistic regression",
-    "Repository source": "results/ordinal_logit.csv",
-    "SPSS section or calculation": "E"
+    "Repository source": "results/ordinal_logit.csv"
   },
   {
     "Manuscript element": "Section 4.5",
     "Statistical content": "Separate binary threshold models",
-    "Repository source": "results/threshold_logits.csv",
-    "SPSS section or calculation": "E"
+    "Repository source": "results/threshold_logits.csv"
   },
   {
     "Manuscript element": "Section 6",
     "Statistical content": "Independent study sample size scenarios",
-    "Repository source": "results/planning_scenarios.csv",
-    "SPSS section or calculation": "src/analysis.R"
+    "Repository source": "results/planning_scenarios.csv"
   },
   {
     "Manuscript element": "Table 7",
     "Statistical content": "Original statement wording",
-    "Repository source": "data/repository/items.csv",
-    "SPSS section or calculation": "Source questionnaire"
+    "Repository source": "data/repository/items.csv"
   },
   {
     "Manuscript element": "Table 7",
     "Statistical content": "Item means and standard deviations",
-    "Repository source": "results/item_statistics.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/item_statistics.csv"
   },
   {
     "Manuscript element": "Table 7",
     "Statistical content": "Item endorsement counts",
-    "Repository source": "results/endorsement.csv",
-    "SPSS section or calculation": "B"
+    "Repository source": "results/endorsement.csv"
   }
 ]

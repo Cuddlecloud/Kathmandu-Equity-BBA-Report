@@ -1,0 +1,8 @@
+code,block,block_items,complete_block,missing_cells,score_items,complete_score,alpha
+FL,Perceived financial literacy,4,46,1,4,46.0,0.879485
+RT,Risk tolerance,5,44,6,3,44.0,0.824656
+HB,Herding behaviour,5,46,1,4,47.0,0.83726
+OC,Overconfidence indicators,5,41,14,0,,
+SM,Social media influence,5,45,10,2,45.0,0.774174
+SE,Financial self-efficacy,5,45,6,5,45.0,0.875032
+DP,Reported investment practices,5,47,0,5,47.0,0.88706

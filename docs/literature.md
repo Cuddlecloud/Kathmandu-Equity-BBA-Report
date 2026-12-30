@@ -21,4 +21,4 @@ Two self-efficacy items ask about finding information and comparing alternatives
 
 A prospective study could assess knowledge of sector concentration with the [published NEPSE figures](../data/repository/Market_context.csv). Participants could then compare securities using dated issuer disclosures. Independent assessors unaware of initial confidence scores could rate the evidence used, risks identified and consistency with a fixed budget. This design would permit a test of whether perceived capability predicts independently assessed decisions after allowing for demonstrated knowledge.
 
-The [source register](../data/repository/sources.csv) contains article titles, permanent links and local reference locations. Complete citations appear in the [BibTeX database](../paper/references.bib).
+The [source register](../data/repository/sources.csv) contains article titles, permanent links and local reference locations. Complete citations appear in the [BibTeX database](../paper/article/references.bib).

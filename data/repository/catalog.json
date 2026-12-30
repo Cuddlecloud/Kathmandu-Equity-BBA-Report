@@ -8,10 +8,9 @@
       "columns": [
         "Manuscript element",
         "Statistical content",
-        "Repository source",
-        "SPSS section or calculation"
+        "Repository source"
       ],
-      "sha256_csv": "e8af30d83ac5e6b9e0a341eb0b6c9c8efcf29d4ce64ec3c4a65fc6b59548d9b2"
+      "sha256_csv": "f1937335d4f191648094140fb6fa876d17969bd7189357dbc81ace5899dc3c2b"
     },
     {
       "csv": "data/repository/Market_context.csv",
@@ -39,6 +38,73 @@
         "Coding or construction"
       ],
       "sha256_csv": "1a44de3fded444eaac927ebffd3a2c1bed0d1e2865e404a260d60dbe37514d44"
+    },
+    {
+      "csv": "data/repository/audit_confidence.csv",
+      "json": "data/repository/audit_confidence.json",
+      "rows": 1,
+      "columns": [
+        "first",
+        "second",
+        "complete",
+        "interitem_r",
+        "alpha",
+        "decision"
+      ],
+      "sha256_csv": "469c09780d42c896da2628b5db377b1ccc695d9260859bc72a46b037f711c908"
+    },
+    {
+      "csv": "data/repository/audit_coverage.csv",
+      "json": "data/repository/audit_coverage.json",
+      "rows": 14,
+      "columns": [
+        "measure",
+        "available",
+        "unavailable"
+      ],
+      "sha256_csv": "7574f4481551f26bfea28d57b7efa9ddc5b64d5ad5388b3c2b3b3e9f808af053"
+    },
+    {
+      "csv": "data/repository/audit_items.csv",
+      "json": "data/repository/audit_items.json",
+      "rows": 34,
+      "columns": [
+        "column",
+        "item",
+        "block",
+        "wording",
+        "valid",
+        "missing",
+        "score",
+        "use"
+      ],
+      "sha256_csv": "ba1203c66f528df128b16042f9b6de35b01d9d1a991f6281c5acbbc5481f66b8"
+    },
+    {
+      "csv": "data/repository/audit_quality.csv",
+      "json": "data/repository/audit_quality.json",
+      "rows": 5,
+      "columns": [
+        "indicator",
+        "count"
+      ],
+      "sha256_csv": "7fda7345223144c78cc39ed80843486575b48237271c4870f0ec5990d79ade4c"
+    },
+    {
+      "csv": "data/repository/audit_scales.csv",
+      "json": "data/repository/audit_scales.json",
+      "rows": 7,
+      "columns": [
+        "code",
+        "block",
+        "block_items",
+        "complete_block",
+        "missing_cells",
+        "score_items",
+        "complete_score",
+        "alpha"
+      ],
+      "sha256_csv": "9a335deba34980a7864b2e0f3d9c43cc5098ba10b81ad319774f5b7068bdbf9f"
     },
     {
       "csv": "data/repository/items.csv",

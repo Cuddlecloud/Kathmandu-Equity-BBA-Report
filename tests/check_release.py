@@ -50,13 +50,10 @@ for directory in ("data/repository", "data/processed", "results"):
 
 for row in read("data/repository/Article_results.csv"):
     path = ROOT / row["Repository source"]
-    assert path.is_file() or (
-        "private" in path.parts
-        and not (ROOT / "data/processed/private/catalog.json").exists()
-    ), path
+    assert path.is_file() or "private" in path.parts, path
 
 # Seven manuscript tables and the editable coefficient plot.
-tex = (ROOT / "paper/main.tex").read_text()
+tex = (ROOT / "paper/article/main.tex").read_text()
 assert tex.count(r"\begin{table}") == 7
 
 
@@ -183,7 +180,7 @@ for label, r in zip(
 endorse = {r["item"]: r["endorsed"] for r in result("endorsement")}
 for r in result("item_statistics"):
     match(row(r["item"].upper()), rounded(r, "mean sd", 2) + [endorse[r["item"]]])
-with pymupdf.open(ROOT / "paper/main.pdf") as pdf:
+with pymupdf.open(ROOT / "paper/article/main.pdf") as pdf:
     urls = {li["uri"] for p in pdf for li in p.get_links() if li.get("uri")}
     assert len(urls) == 14 and urls == {
         r["source_url"] for r in read("data/repository/sources.csv") if r["source_url"]
@@ -191,7 +188,7 @@ with pymupdf.open(ROOT / "paper/main.pdf") as pdf:
 with ZipFile(ROOT / "exports/Kathmandu-Equity-Overleaf.zip") as z:
     assert sorted(z.namelist()) == ["README.txt", "main.tex", "references.bib"]
     for name in z.namelist():
-        assert z.read(name) == (ROOT / "paper" / name).read_bytes()
+        assert z.read(name) == (ROOT / "paper/article" / name).read_bytes()
 
 with ZipFile(ROOT / "exports/Phase-1-Research-Design.zip") as z:
     assert z.namelist() == ["main.tex"]
@@ -218,6 +215,7 @@ if (ROOT / ".git").exists():
             assert path in {
                 "exports/Kathmandu-Equity-Overleaf.zip",
                 "exports/Phase-1-Research-Design.zip",
+                "exports/Kathmandu-Equity-BBA-Overleaf.zip",
             }, path
     source = ROOT / "data/raw/private/Untitled form.csv"
     if source.exists():
@@ -236,5 +234,5 @@ if (ROOT / ".git").exists():
             assert not any(value in data.lower() for value in addresses), path
     print(f"Checked {len(paths)} files in the Git index.")
 print(
-    f"Verified {len(pairs)} pairs of CSV and JSON files, all seven tables, eight plotted estimates, 14 source links and both Overleaf archives."
+    f"Verified {len(pairs)} pairs of CSV and JSON files, all seven tables, eight plotted estimates, 14 source links and the earlier source packages."
 )

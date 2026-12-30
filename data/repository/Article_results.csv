@@ -1,22 +1,22 @@
-Manuscript element,Statistical content,Repository source,SPSS section or calculation
-Introduction,Nepal Stock Exchange indicators,data/repository/Market_context.csv,Nepal Rastra Bank
-Introduction,Equal weighting and sector capitalisation,data/processed/sector_weights.csv,src/market.py
-Table 1,Eligibility and exclusions,data/repository/selection.csv,A
-Section 4.1,Respondent characteristics,data/repository/sample_profile.csv,Aggregate counts from the private export
-Section 4.1,Tenure and participation channel,results/counts.csv,B
-Table 2,Composite scores and reliability,results/scale_statistics.csv,B
-Table 2,Bootstrap intervals for reliability,results/bootstrap.csv,src/analysis.R
-Table 3,Paired endorsements,results/paired_comparison.csv,B
-Section 4.3,Pearson correlations,results/pearson.csv,B
-Section 4.3,Spearman correlations,results/spearman.csv,B
-Table 4,Nested regressions and model fit,results/nested_models.csv,C and src/analysis.R
-Table 5,Regression coefficients and robust inference,results/main_coefficients.csv,C and D
-Section 4.3,Bootstrap coefficient intervals,results/bootstrap.csv,src/analysis.R
-Figure 1,Alternative self-efficacy coefficients,results/sensitivity.csv,D and F
-Section 4.4,Influence diagnostics,results/private/influence.csv,C and src/analysis.R
-Table 6,Ordinal logistic regression,results/ordinal_logit.csv,E
-Section 4.5,Separate binary threshold models,results/threshold_logits.csv,E
-Section 6,Independent study sample size scenarios,results/planning_scenarios.csv,src/analysis.R
-Table 7,Original statement wording,data/repository/items.csv,Source questionnaire
-Table 7,Item means and standard deviations,results/item_statistics.csv,B
-Table 7,Item endorsement counts,results/endorsement.csv,B
+Manuscript element,Statistical content,Repository source
+Introduction,Nepal Stock Exchange indicators,data/repository/Market_context.csv
+Introduction,Equal weighting and sector capitalisation,data/processed/sector_weights.csv
+Table 1,Eligibility and exclusions,data/repository/selection.csv
+Section 4.1,Respondent characteristics,data/repository/sample_profile.csv
+Section 4.1,Tenure and participation channel,results/counts.csv
+Table 2,Composite scores and reliability,results/scale_statistics.csv
+Table 2,Bootstrap intervals for reliability,results/bootstrap.csv
+Table 3,Paired endorsements,results/paired_comparison.csv
+Section 4.3,Pearson correlations,results/pearson.csv
+Section 4.3,Spearman correlations,results/spearman.csv
+Table 4,Nested regressions and model fit,results/nested_models.csv
+Table 5,Regression coefficients and robust inference,results/main_coefficients.csv
+Section 4.3,Bootstrap coefficient intervals,results/bootstrap.csv
+Figure 1,Alternative self-efficacy coefficients,results/sensitivity.csv
+Section 4.4,Influence diagnostics,results/private/influence.csv
+Table 6,Ordinal logistic regression,results/ordinal_logit.csv
+Section 4.5,Separate binary threshold models,results/threshold_logits.csv
+Section 6,Independent study sample size scenarios,results/planning_scenarios.csv
+Table 7,Original statement wording,data/repository/items.csv
+Table 7,Item means and standard deviations,results/item_statistics.csv
+Table 7,Item endorsement counts,results/endorsement.csv

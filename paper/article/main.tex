@@ -1,0 +1,419 @@
+% Overleaf: select XeLaTeX and recompile. BibTeX processes references.bib.
+\newcommand{\AuthorName}{Kasis Jha}
+\newcommand{\Affiliation}{BBA Finance, Faculty of Management, Tribhuvan University, Nepal}
+\newcommand{\PaperTitle}{Financial Self-Efficacy, Perceived Financial Literacy and Equity Investment Practices among Young~Adults in Kathmandu Valley}
+% This version reports the estimates obtained in R from the preprocessed survey.
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=27mm,top=25mm,bottom=25mm,headheight=15pt,headsep=12pt,footskip=27pt]{geometry}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage{caption,float}
+\usepackage{fancyhdr,titlesec,needspace}
+\usepackage{tikz}
+\usepackage[round,authoryear]{natbib}
+\usepackage{hyperref}
+
+% Typography and internal links
+\definecolor{ink}{HTML}{172333}
+\definecolor{accent}{HTML}{165362}
+\definecolor{quiet}{HTML}{425363}
+\definecolor{lightline}{HTML}{CFD8DB}
+\hypersetup{pdftitle={\PaperTitle},pdfauthor={\AuthorName},
+  pdfsubject={Behavioural finance in Nepal},colorlinks=true,
+  linkcolor=accent,citecolor=accent,urlcolor=accent,bookmarksnumbered=true}
+\urlstyle{same}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{doi\,\nolinkurl{#1}}}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.5pt}
+\linespread{1.09}
+\setlength{\emergencystretch}{1.4em}
+\setlength{\bibsep}{6pt}
+\setlength{\bibhang}{1.4em}
+\setlength{\intextsep}{12pt plus 3pt minus 2pt}
+\setlength{\textfloatsep}{14pt plus 3pt minus 2pt}
+\setlength{\floatsep}{12pt plus 3pt minus 2pt}
+\setlength{\abovecaptionskip}{5pt}
+\renewcommand{\arraystretch}{1.16}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.8}
+\renewcommand{\textfraction}{.1}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape\color{quiet}Equity investment practices in Kathmandu Valley}
+\fancyhead[R]{\small\color{quiet}Tribhuvan University}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.34pt}
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection.}{0.55em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{13pt plus 3pt minus 1pt}{5pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{3pt}
+\captionsetup{format=plain,labelfont=bf,labelsep=period,
+  font=small,justification=raggedright,singlelinecheck=false,skip=5pt}
+\captionsetup[table]{position=above}
+\newcommand{\tnote}[1]{\par\vspace{3pt}\begin{minipage}{\linewidth}
+  \footnotesize\color{quiet}\raggedright\textit{Note.} #1\end{minipage}}
+\newcommand{\interval}[2]{\ensuremath{[#1,\,#2]}}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+\thispagestyle{opening}
+\noindent{\small\color{accent}\textsc{Behavioural finance}\hfill December 2026}\par
+\vspace{2pt}\hrule height 0.55pt\vspace{13pt}
+\begin{center}
+  {\fontsize{20}{23.2}\selectfont\bfseries\color{ink}\PaperTitle\par}
+  \vspace{7pt}
+  \ifx\AuthorName\empty\else{\large\bfseries\AuthorName\par}\vspace{2pt}\fi
+  {\normalsize\itshape\Affiliation\par}
+\end{center}
+
+\noindent\begin{minipage}{\linewidth}
+\small
+\noindent\textbf{Abstract}\par\vspace{2pt}
+\noindent Does confidence in performing investment tasks explain how young adults evaluate shares after accounting for perceived financial literacy and investing experience? A cross-sectional survey in Kathmandu Valley yielded 67 submissions, of which 47 met the participation and residence criteria and 44 contained complete responses. Adding financial self-efficacy to a regression of reported decision practices increased \(R^2\) from 0.496 to 0.564. The estimated association was positive but imprecise (\(b=0.320\), 95\% robust confidence interval \interval{-0.065}{0.705}). Removing two efficacy questions that closely resembled the outcome items reduced the increment in \(R^2\) from 0.068 to 0.032. Perceived literacy remained positively associated with reported practices (\(b=0.424\), 95\% interval \interval{0.089}{0.759}). Estimates for monitoring frequency were imprecise. The results indicate that the apparent contribution of self-efficacy depends on which tasks the survey measures. Independent assessments could establish whether confidence also predicts decision quality when financial knowledge is tested directly.\par
+\vspace{6pt}
+\noindent\textit{Keywords}\quad Financial self-efficacy, perceived literacy, equity investment, Nepal\par
+\noindent\textit{JEL classification}\quad G11, G41, G53
+\end{minipage}
+\vspace{9pt}\hrule height 0.35pt
+
+\section{Introduction}\label{sec:intro}
+An investor may understand diversification, feel capable of comparing two companies and still make a purchase without reviewing either company's financial statements. These distinctions matter for investor education. If knowledge and confidence each contribute to the way investors evaluate shares, instruction in financial concepts alone may leave an important part of the decision process unexplained.
+
+The Nepal Stock Exchange listed 305 companies in mid-November 2026. Hydropower accounted for 112 listings but only 17.8\% of market capitalisation. Banks, other financial institutions and insurers accounted for 52.2\% \citep[p.~11]{nrb2026}. An investor allocating equal amounts to all listed companies would therefore place 36.7\% of the portfolio in hydropower, more than twice its market weight. Recognising this distinction requires an understanding of portfolio weights. Applying it requires the investor to compare alternatives and examine exposures.
+
+This study asks whether financial self-efficacy explains additional variation in reported investment practices among young adults in Kathmandu Valley once perceived literacy and experience are held constant. It also examines how closely the estimated relationship depends on similar wording across the two scales. A separate analysis considers how often investors check market information or their portfolios.
+
+The comparison is particularly informative in a sample that includes first-year participants. A person who applies for an equity issue can review a prospectus and compare issuers before acquiring any shares. Restricting the analysis to established traders would exclude precisely the period in which an investor may be learning to evaluate a company. The analysis therefore includes both application and trading decisions, while testing whether the principal estimate changes with the participation channel.
+
+\Needspace{9\baselineskip}
+\section{Financial capability and investment decisions in Nepal}\label{sec:theory}
+\subsection{Perceived knowledge and confidence in performing a task}
+Self-efficacy concerns a person's belief in their ability to carry out a particular action. \citet{bandura1977} argues that these beliefs influence whether people attempt a task and persist when it becomes difficult. An investor who feels able to interpret a disclosure may be more willing to search for information or compare securities. Repeated experience in these tasks may in turn strengthen confidence.
+
+Knowledge and self-assessment can also diverge. \citet{allgood2016} examine both perceived and tested financial literacy in relation to financial behaviour. The survey used here records how respondents assess their understanding of risk, diversification and company information. It includes no independently scored test. The analysis consequently treats perceived literacy and confidence in performing investment tasks as related but potentially distinct perceptions. Overconfidence would require evidence that estimated ability exceeds demonstrated performance. The present instrument cannot establish that discrepancy.
+
+\subsection{Evidence from Nepal}
+Nepalese studies differ in how they define financial literacy. In a survey of 384 Kathmandu Valley respondents, \citet{subedi2023} included saving and risk tolerance alongside knowledge and investment options. In Pokhara, \citet{bhandari2026} distinguished financial behaviour and risk perception from financial knowledge among 300 young adults. The distinction affects interpretation. When a predictor includes financial behaviour, its relationship with an investment behaviour outcome may partly reflect the tasks common to both measures.
+
+Several studies address populations close to the present sample. \citet{hamal2024} associated heuristics and herding with investment decisions among 109 management students at Tribhuvan University-affiliated colleges. Among 117 students in Bagmati Province, \citet{libi2025} reported a standardised literacy coefficient of 0.432. \citet{dahal2025} examined financial knowledge and cognitive biases among 251 Valley investors with at least one year of experience. Their eligibility criterion excludes the recent entrants who account for more than one-third of the complete observations in this study.
+
+Two further studies clarify the role of confidence and information. \citet{kunwar2026} found that self-efficacy mediated several associations between financial socialisation and broader financial behaviour in a six-district survey. \citet{paudel2026} reported that literacy and market information awareness jointly explained 64.3\% of variation in investment behaviour. Awareness, frequency of review and the use of information in a specific decision each require separate measurement.
+
+\subsection{Research hypothesis}
+The closest precedent is \citet[pp.~125--127]{sunar2026}, who surveyed 385 Nepalese investors aged 18--27. Self-efficacy and financial literacy correlated with investment decisions at 0.63 and 0.61, respectively. The corresponding standardised coefficients in a six-predictor model were 0.27 and 0.24. The present study extends this comparison by estimating the contribution of self-efficacy after entry of perceived literacy and experience, then repeating the analysis with less overlap between the measures.
+
+\noindent\textit{Hypothesis 1.} At a given level of perceived financial literacy and investing experience, respondents with higher financial self-efficacy report more systematic equity investment practices.
+
+\Needspace{10\baselineskip}
+\section{Data and methods}\label{sec:methods}
+\subsection{Sample construction}
+The questionnaire recorded 67 submissions from 23 to 27 December 2026 (Table~\ref{tab:selection}). Eligibility required residence in Kathmandu, Lalitpur or Bhaktapur, a stated mode of equity participation and a positive duration of investing experience. An application for shares qualifies as participation. The survey cannot establish whether applicants received an allotment.
+
+\begin{table}[H]
+\centering\small
+\caption{Selection of respondents for the principal analysis}\label{tab:selection}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Selection criterion & Excluded & Remaining \\
+\midrule
+All survey submissions & --- & 67\\
+Earliest response for each distinct email address & 1 & 66\\
+Recorded residence in a Kathmandu Valley district & 2 & 64\\
+Reported participation in equity investment & 15 & 49\\
+Positive duration of investing experience & 2 & 47\\
+Complete responses to the 14 selected items & 3 & 44\\
+\bottomrule
+\end{tabular*}
+\tnote{Two respondents specified a participation channel but reported no investing experience. Among eligible participants, one omitted the uncertainty item, one omitted the information-search item and one omitted all five self-efficacy items.}
+\end{table}
+
+All 47 eligible respondents were aged 18--30. Of these, 38 were students and 32 were aged 21--23. The records do not identify the recruitment frame, the number of invitations or the probability of selection. Respondents were not identified by university.
+
+\subsection{Measures}
+Responses ranged from 1 (strongly disagree) to 5 (strongly agree). Two spellings of the lowest response were assigned the same code. All selected items were positively keyed. Each score is the arithmetic mean of its constituent items. The principal analysis requires all items in all three scales, preserving the same sample across models.
+
+\textit{Perceived financial literacy} (\(L\)) comprises four items on risk and expected return, diversification, uncertainty and interpretation of company information. \textit{Financial self-efficacy} (\(S\)) comprises five items on confidence in decision-making, information search, comparison, budget management and composure during market volatility.
+
+\textit{Reported decision practices} (\(D\)) comprise five items on evaluation of information, consideration of risk and return, comparison of alternatives, consistency with financial goals and avoidance of decisions based solely on rumours. Three additional statements concern future participation, intended learning and advice to peers. They were excluded because they do not describe current practice. Appendix~\ref{sec:measures} reproduces the selected items.
+
+\subsection{Econometric specification}
+Three nested models are estimated by ordinary least squares. The first model includes two indicators, \(E_{2i}\) for one to three years of experience and \(E_{3i}\) for more than three years. Respondents with less than one year of experience form the reference group. Model 2 adds perceived literacy and Model 3 adds self-efficacy. The full specification is
+\begin{equation}\label{eq:ols}
+ D_i = \beta_0 + \beta_1 E_{2i} + \beta_2 E_{3i} + \beta_3 L_i + \beta_4 S_i + \varepsilon_i .
+\end{equation}
+At fixed literacy and experience, \(\beta_4\) is the difference in mean practice associated with a one-point difference in self-efficacy.
+
+The null hypothesis \(H_0\!:\beta_4=0\) is assessed with a two-sided test at the 5\% level. Entering self-efficacy last assigns variation shared with literacy to the earlier block. The increment \(\Delta R^2=R^2_3-R^2_2\) therefore measures what self-efficacy adds to the specified baseline.
+
+The model treats the scores as approximately continuous and assumes independent observations and an additive conditional mean. The sample size motivates the restriction to four slopes. Risk tolerance, herding, overconfidence and social media influence remain possible omitted influences. The question was refined after inspecting the responses, so inference is exploratory.
+
+\subsection{Uncertainty, influence and predictive accuracy}
+Confidence intervals use the HC3 heteroskedasticity-consistent estimator \citep{long2000}. For the design matrix \(X\), ordinary residuals \(e_i\) and leverage values \(h_{ii}\), the estimated covariance matrix is
+\begin{equation}\label{eq:hc}
+ \widehat{\mathrm{Var}}_{\mathrm{HC3}}(\hat{\beta})
+ = (X^\top X)^{-1} X^\top
+ \operatorname{diag}\!\left(\frac{e_i^2}{(1-h_{ii})^2}\right)
+ X(X^\top X)^{-1}.
+\end{equation}
+The adjustment increases the contribution of residuals from unusual predictor combinations when estimating uncertainty. It leaves the fitted coefficients unchanged. Inference uses a \(t\) reference distribution with 39 residual degrees of freedom. Percentile intervals from 10,000 bootstrap samples of whole respondents provide a second assessment of uncertainty.
+
+Variance inflation factors assess collinearity. Cook's distance and single-case omissions assess influence. For internal validation, the leave-one-out root mean squared error measures the discrepancy between each observed score and the prediction from a model fitted to the other respondents. For least squares, this equals
+\begin{equation}\label{eq:loo}
+ \mathrm{RMSE}_{\mathrm{LOO}} =
+ \left[\frac{1}{n}\sum_{i=1}^{n}
+   \left(\frac{e_i}{1-h_{ii}}\right)^2\right]^{1/2}.
+\end{equation}
+Prediction errors measure internal performance. External validity requires independent observations.
+
+\subsection{Monitoring frequency}
+The survey asks how often a respondent checks stock-market information or a portfolio. Only one complete respondent reported never checking. The analysis combines adjacent responses into three ordered categories, from monthly or less, including never, to weekly and then several times a week or daily. Following \citet{mccullagh1980}, the proportional odds model for the ordered response \(M_i\) is
+\begin{equation}\label{eq:ordinal}
+ \operatorname{logit}\Pr(M_i\leq j\mid L_i,S_i)
+   =\theta_j-\gamma_1 L_i-\gamma_2 S_i,\qquad j\in\{1,2\}.
+\end{equation}
+Under this parameterisation, \(\exp(\gamma_k)\) gives the odds ratio for a higher monitoring category per one-point difference in the corresponding score. Two binary logits assess the direction and magnitude of the slopes at each threshold. The monitoring model includes only the two perception scores because the smallest outcome category contains 11 respondents. Monitoring can reflect information gathering or concern about losses, so the study assigns no quality ranking to the categories.
+
+\subsection{Sensitivity analyses}
+One check omits information search and comparison from self-efficacy because similar tasks appear in the outcome. A second retains only decision confidence and composure. Both scores retain the original one-to-five scale.
+
+Separate checks adjust for secondary-market activity and omit records associated with a repeated address, conflicting investment amounts or uniform ratings. A further analysis permits one omission per scale and averages the remaining responses. Each check varies one aspect of the primary specification.
+
+\Needspace{10\baselineskip}
+\section{Results}\label{sec:results}
+\subsection{Respondent characteristics and measurement}
+Of the 44 complete respondents, 35 were students (79.5\%) and 31 were aged 21--23 (70.5\%). Sixteen had invested for less than one year, 15 for one to three years and 13 for more than three years. Thirty reported primary-market applications as their sole participation channel, 12 combined applications and secondary trading, and two participated exclusively through the secondary market.
+
+\begin{table}[H]
+\centering\small
+\caption{Composite scores and internal consistency}\label{tab:scales}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Measure & Items & Mean & SD & Median & \(\alpha\) & 95\% CI for \(\alpha\) \\
+\midrule
+Perceived financial literacy & 4 & 3.60 & 0.86 & 3.75 & 0.882 & \interval{0.699}{0.942}\\
+Financial self-efficacy & 5 & 3.25 & 0.75 & 3.20 & 0.860 & \interval{0.680}{0.929}\\
+Reported decision practices & 5 & 3.56 & 0.71 & 3.80 & 0.871 & \interval{0.665}{0.940}\\
+\bottomrule
+\end{tabular*}
+\tnote{\(n=44\). Scores range from 1 to 5 by construction. SD denotes the sample standard deviation. Confidence intervals for Cronbach's \(\alpha\) use 10,000 respondent-level bootstrap samples.}
+\end{table}
+
+Corrected item--total correlations ranged from 0.71 to 0.80 for literacy, 0.62 to 0.71 for efficacy and 0.56 to 0.76 for practice. The intervals in Table~\ref{tab:scales} show that the reliability estimates remain uncertain. Internal consistency by itself cannot establish that the three scores measure distinct constructs.
+
+\subsection{Comparing investments and confidence in doing so}
+Two questions address the same investment task. One asks whether respondents feel capable of comparing alternatives. The other asks whether they compare alternatives before deciding. For this descriptive comparison, agreement and strong agreement constitute endorsement. The regressions retain all five response categories.
+
+\begin{table}[H]
+\centering\small
+\caption{Paired responses on comparing investment alternatives}\label{tab:paired}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Reports comparing alternatives}&\\
+\cmidrule(lr){2-3}
+Confidence in ability to compare & Endorses & Does not endorse & Total\\
+\midrule
+Endorses & 12 & 5 & 17\\
+Does not endorse & 13 & 14 & 27\\
+\midrule
+Total & 25 & 19 & 44\\
+\bottomrule
+\end{tabular*}
+\tnote{Non-endorsement includes neutral answers. It cannot establish an absence of confidence or practice. Each respondent contributes to a single cell in the body of the table.}
+\end{table}
+
+Of the 25 respondents who reported comparing alternatives, 13 did not express confidence in doing so. Five respondents expressed confidence without endorsing the practice. These 18 discordant responses in Table~\ref{tab:paired} illustrate why a measure of capability cannot substitute for an account of behaviour.
+
+\subsection{Incremental explanatory contribution}
+Perceived literacy correlated with reported practice at \(r=0.702\), and self-efficacy correlated with practice at \(r=0.617\). The correlation between the predictors was 0.573. The corresponding Spearman correlations were 0.525, 0.419 and 0.461. The direction of each association was consistent across measures, although the Pearson correlations were larger.
+
+\begin{table}[H]
+\centering\small
+\caption{Nested regressions of reported decision practices}\label{tab:models}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Block added & \(R^2\) & Adj.\ \(R^2\) & \(\Delta R^2\) & \(F\) change & \(p\) & LOO RMSE\\
+\midrule
+1. Experience & 0.020 & \(-0.028\) & 0.020 & 0.41 & 0.666 & 0.751\\
+2. Perceived literacy & 0.496 & 0.458 & 0.476 & 37.83 & \(<0.001\) & 0.576\\
+3. Self-efficacy & 0.564 & 0.519 & 0.068 & 6.06 & 0.018 & 0.546\\
+\bottomrule
+\end{tabular*}
+\tnote{All three models use 44 observations. Conventional \(F\) change tests have degrees of freedom \((2,41)\), \((1,40)\) and \((1,39)\), respectively. Leave-one-out error is expressed in practice-score units. The intercept-only benchmark is 0.720.}
+\end{table}
+
+Adding self-efficacy increased the proportion of explained variation by 6.8 percentage points (Table~\ref{tab:models}). This corresponds to 13.4\% of the variation left unexplained by literacy and experience. The improvement in internal prediction was smaller in practical terms. The leave-one-out error declined by 0.030 points on a five-point scale.
+
+\begin{table}[H]
+\centering\small
+\caption{Conditional associations with reported decision practices}\label{tab:ols}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Predictor & \(b\) & Std.\ \(\beta\) & HC3 SE & 95\% CI for \(b\) & \(p\) & VIF\\
+\midrule
+Intercept & 0.955 & --- & 0.639 & \interval{-0.338}{2.247} & 0.143 & ---\\
+One to three years & 0.088 & 0.059 & 0.200 & \interval{-0.316}{0.492} & 0.662 & 1.39\\
+More than three years & 0.041 & 0.026 & 0.181 & \interval{-0.326}{0.408} & 0.824 & 1.43\\
+Perceived literacy & 0.424 & 0.512 & 0.166 & \interval{0.089}{0.759} & 0.015 & 1.51\\
+Self-efficacy & 0.320 & 0.337 & 0.190 & \interval{-0.065}{0.705} & 0.101 & 1.68\\
+\bottomrule
+\end{tabular*}
+\tnote{\(b\) is the unstandardised slope and Std.\ \(\beta\) is its standardised counterpart. Experience below one year is the reference category. Intervals and two-sided \(p\) values use HC3 standard errors with 39 residual degrees of freedom. VIF denotes the variance inflation factor.}
+\end{table}
+
+For otherwise comparable respondents in Equation~\eqref{eq:ols}, a one-point difference in perceived literacy corresponded to a 0.424-point difference in reported practice. The self-efficacy coefficient was 0.320. Its conventional standard error was 0.130, yielding \(p=0.018\). With HC3, the standard error rose to 0.190 and the two-sided \(p\) value to 0.101 (Table~\ref{tab:ols}). The primary test therefore does not establish an independent association at the 5\% level. The interval permits a small negative association as well as a substantial positive one.
+
+The bootstrap interval for self-efficacy was \interval{-0.073}{0.634}. The corresponding interval for literacy was \interval{0.173}{0.744}. Both methods indicate greater uncertainty about the independent association of self-efficacy with reported practice than the conventional change test suggests.
+
+\subsection{Sensitivity to measurement and individual observations}
+The self-efficacy scale asks whether a respondent can find information and compare alternatives. The practice scale asks whether the respondent evaluates information and compares alternatives. Removing the two corresponding efficacy items reduced the estimated slope to 0.207 and the increase in \(R^2\) to 0.032. With only confidence and composure retained, the slope was 0.235. Both intervals included zero (Figure~\ref{fig:sensitivity}).
+
+% The coefficient plot is native LaTeX. Arguments are row, label, n, lower limit,
+% point estimate, upper limit and colour. No external image file is required.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=5.25cm,y=0.57cm,font=\small]
+  \newcommand{\effectrow}[7]{%
+    \node[anchor=west,inner sep=0pt] at (-1.30,#1){#2};
+    \node[anchor=east,inner sep=0pt] at (-0.315,#1){#3};
+    \draw[#7,line width=1.05pt] (#4,#1)--(#6,#1);
+    \draw[#7,line width=.7pt] (#4,#1) ++(0,-.11)--++(0,.22);
+    \draw[#7,line width=.7pt] (#6,#1) ++(0,-.11)--++(0,.22);
+    \filldraw[fill=#7,draw=white,line width=.4pt] (#5,#1) circle[radius=2.65pt];
+    \node[anchor=east,inner sep=0pt] at (1.55,#1){\(#5\;\interval{#4}{#6}\)};
+  }
+  \node[anchor=west,inner sep=0pt,font=\small\bfseries] at (-1.30,8.02){Specification};
+  \node[anchor=east,inner sep=0pt] at (-0.315,8.02){\(n\)};
+  \node[font=\small\bfseries] at (.305,8.02){Self-efficacy slope};
+  \node[anchor=east,inner sep=0pt,font=\small\bfseries] at (1.55,8.02){Estimate and 95\% CI};
+  \draw[ink,line width=.4pt](-1.30,7.52)--(1.55,7.52);
+  \foreach \tick in {-.2,.2,.4,.6,.8}{
+    \draw[lightline,line width=.36pt](\tick,-.55)--(\tick,7.51);}
+  \draw[quiet,dashed,line width=.55pt](0,-.55)--(0,7.51);
+  \effectrow{7}{Full specification}{44}{-0.065}{0.320}{0.705}{accent}
+  \effectrow{6}{Omit search and comparison}{44}{-0.111}{0.207}{0.524}{ink}
+  \effectrow{5}{Confidence and composure}{44}{-0.067}{0.235}{0.536}{ink}
+  \effectrow{4}{Adjust for participation channel}{44}{-0.046}{0.328}{0.703}{ink}
+  \effectrow{3}{Exclude amount conflicts}{40}{-0.190}{0.311}{0.812}{ink}
+  \effectrow{2}{Exclude uniform ratings}{41}{-0.151}{0.254}{0.658}{ink}
+  \effectrow{1}{Allow one omission per scale}{46}{-0.001}{0.361}{0.724}{ink}
+  \effectrow{0}{Omit most influential case}{43}{0.175}{0.459}{0.742}{quiet}
+  \draw[ink,line width=.4pt](-1.30,-.56)--(1.55,-.56);
+  \foreach \tick in {-0.2,0,0.2,0.4,0.6,0.8}
+    \node[below,font=\footnotesize] at (\tick,-.57){\(\tick\)};
+\end{tikzpicture}
+\caption{Sensitivity of the self-efficacy slope to alternative specifications}\label{fig:sensitivity}
+\tnote{Points are unstandardised slopes. Horizontal lines show HC3 intervals from separate regressions. The dashed line marks zero. The final row is an influence diagnostic. The main analysis retains all complete respondents.}
+\end{figure}
+
+Four respondents reported no investment in the optional amount question despite having indicated a participation channel and investing experience. Excluding them had little effect on the point estimate. Removing the retained entry for the repeated email address also left the estimated slope essentially unchanged (\(b=0.320\), 95\% CI \interval{-0.066}{0.706}). Three respondents gave identical ratings across all agreement items they answered. Excluding these records reduced the slope to 0.254.
+
+Five observations exceeded the descriptive Cook's distance threshold of \(4/44=0.091\). The largest distance was 0.362 and maximum leverage was 0.364. Single-case omissions produced self-efficacy slopes from 0.251 to 0.459. The most influential respondent reported relatively low confidence and a high level of systematic practice. This combination is substantively plausible. Excluding the case solely because it altered statistical significance would select observations on the basis of the outcome.
+
+\subsection{Frequency of information review}
+Eleven respondents checked information monthly or less, 14 weekly and 19 several times a week or daily. The joint likelihood ratio test comparing Equation~\eqref{eq:ordinal} with an intercept-only model yielded \(\chi^2(2)=1.203\), \(p=0.548\). Each odds-ratio interval in Table~\ref{tab:monitor} included one.
+
+\begin{table}[H]
+\centering\small
+\caption{Proportional odds model for monitoring frequency}\label{tab:monitor}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Predictor & Log odds & SE & Odds ratio & 95\% CI for odds ratio & \(p\)\\
+\midrule
+Perceived literacy & 0.306 & 0.435 & 1.358 & \interval{0.579}{3.184} & 0.482\\
+Self-efficacy & \(-0.542\) & 0.507 & 0.582 & \interval{0.215}{1.570} & 0.285\\
+\bottomrule
+\end{tabular*}
+\tnote{Model-based Wald intervals use a normal approximation. The estimated cut points are \(-1.771\) and \(-0.369\). Odds ratios above one indicate greater odds of more frequent review, conditional on the other score.}
+\end{table}
+
+Separate logits for checking at least weekly and more than weekly gave literacy slopes of 0.388 and 0.190 and efficacy slopes of \(-0.576\) and \(-0.427\). The signs were consistent across thresholds. Small category counts make it difficult to assess departures from proportional odds. The estimates permit sizeable associations in either direction.
+
+\Needspace{10\baselineskip}
+\section{Discussion}\label{sec:discussion}
+The unadjusted correlation between self-efficacy and practice in Kathmandu Valley (0.617) closely resembles the 0.63 reported by \citet{sunar2026}. The adjusted coefficients address different questions. Sunar included risk tolerance, herding, overconfidence and social media influence, whereas the present study isolates the additional association of efficacy after accounting for perceived literacy and experience. Similar correlations can therefore coexist with different conclusions about the precision of the adjusted association.
+
+The magnitude of the estimate can be interpreted in the units of the questionnaire. A difference of one sample standard deviation in self-efficacy (0.75 points) corresponds to a fitted difference of 0.24 points on the practice scale. For comparison, moving from neutral to agreement on one of the five practice items increases the mean score by 0.20 points. The robust interval for the 0.75-point contrast extends from approximately \(-0.05\) to \(0.53\). It therefore covers both a negligible difference and one exceeding two such item-level changes.
+
+The positive literacy estimate is consistent with the evidence from university students reported by \citet{libi2025}. One interpretation is that investors who understand diversification and uncertainty more readily apply those concepts to comparisons. Another is that people who describe themselves as financially knowledgeable also describe their decisions more favourably. Respondents rated both their understanding and their practices in a single sitting. Common response tendencies and the proximity of related questions could strengthen their observed relationship \citep{podsakoff2003}.
+
+The paired responses and the reduced efficacy scale help distinguish two features of the evidence. First, respondents can report using a practice without expressing confidence in their ability to perform it. Second, measured confidence explains less additional variation when questions about finding and comparing information are removed. Deleting items also narrows the content of the score and can reduce reliability. The difference between specifications cannot be attributed wholly to shared wording.
+
+The secondary model concerns attention to information. \citet{paudel2026} studied awareness of market information, whereas the present survey asks about frequency of review. A respondent may carefully compare annual reports and rarely check prices. Another may check prices daily without examining any company disclosures. The single frequency question cannot distinguish these practices. Comparing significance levels across the two outcome models would not establish a difference between their underlying associations.
+
+\subsection{Scope and limitations}
+The estimates describe a predominantly student sample with substantial representation of primary-market applicants. They cannot be generalised to all Nepalese investors or active secondary-market traders. Recruitment through shared social networks, if present, could also produce dependence between responses. The questionnaire contains no cluster identifiers.
+
+The small sample limits precision and the number of covariates that can be estimated reliably. HC3 addresses the estimation of sampling uncertainty under unequal error variances. It cannot correct measurement error, sample selection, confounding or reverse causality. Neither trade histories nor investor-level returns were observed. The outcome measures reported practices, and no conclusion about realised financial performance follows from the fitted slopes.
+
+\Needspace{13\baselineskip}
+\section{Conclusion}\label{sec:conclusion}
+Perceived financial literacy was positively associated with reported investment practices among young equity participants in Kathmandu Valley. Financial self-efficacy accounted for additional variation in the sample, but the estimate was sensitive to the choice of items and individual observations. Its robust confidence interval included zero. The evidence therefore leaves open how much confidence independently contributes to investment practice.
+
+\subsection*{Implications for investor education}
+In the comparison task, 13 respondents reported comparing investments without endorsing confidence in their ability to do so. A knowledge assessment, a confidence rating and an independently scored investment decision would reveal different aspects of financial capability. An evaluation relying on a single self-rating would miss these distinctions.
+
+\subsection*{Design of a prospective replication}
+An independent study could first test knowledge of sector concentration using the Nepal Stock Exchange figures discussed in Section~\ref{sec:intro}. At a later assessment, participants could compare two securities using dated issuer disclosures. Assessors unaware of baseline confidence would score the use of evidence, identification of risks and consistency of the proposed allocation with a stated budget. The analysis would test whether confidence predicts decision quality after accounting for demonstrated knowledge and investing experience. Recruitment across the three districts should record invitations and completions separately for investors who apply for shares and those who also trade. The distinction would make the sampling frame explicit and allow an assessment of selective participation.
+
+An illustrative sample size calculation for this follow-up assumes one added predictor, four slopes in total and an incremental effect of \(f^2=\Delta R^2/(1-R^2_{\mathrm{full}})=0.05\). At a two-sided 5\% significance level, a conventional noncentral \(F\) calculation gives 159 complete observations for 80\% power. Allowing for 85\% retention implies recruiting 188 eligible participants. These assumptions concern independent observations. Recruitment in clusters would require a separate design adjustment.
+
+\section*{Data and computational methods}
+The study uses primary survey responses. Access to respondent-level records is restricted to protect confidentiality. The accompanying research archive documents the selection criteria, item coding and statistical procedures. Python was used for data preparation. Estimates were computed in R~4.2.1 with the \texttt{MASS} package for ordinal regression. Independent calculations in Python checked the linear estimates, robust standard errors, reliability coefficients, prediction errors and ordinal slopes.
+
+\clearpage
+\begingroup
+\small
+\renewcommand{\bibfont}{\small\raggedright}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+
+\clearpage
+\appendix
+\section{Survey items and response distributions}\label{sec:measures}
+Table~\ref{tab:items} reproduces the statements used to construct the three scores. Each item was coded from 1 (strongly disagree) to 5 (strongly agree). The rightmost column counts responses of 4 or 5 among the 44 complete cases. The comparison in Table~\ref{tab:paired} uses SE3 and DP3.
+
+\begin{table}[H]
+\centering\small
+\caption{Questionnaire items retained in the regression analysis}\label{tab:items}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}lYrrr@{}}
+\toprule
+Code & Survey statement & Mean & SD & Endorsements\\
+\midrule
+\multicolumn{5}{@{}l}{\itshape Perceived financial literacy}\\[1pt]
+FL1 & I understand the relationship between risk and expected return when investing in shares. & 3.48 & 0.98 & 26\\
+FL2 & I understand that investing in a single company is generally riskier than diversifying across companies. & 3.80 & 1.02 & 30\\
+FL3 & I know that share prices can rise or fall and that returns are not guaranteed. & 3.70 & 1.02 & 30\\
+FL4 & I can interpret basic information about a company before deciding whether to invest. & 3.43 & 0.97 & 22\\
+\addlinespace[3pt]
+\multicolumn{5}{@{}l}{\itshape Financial self-efficacy}\\[1pt]
+SE1 & I am confident in my ability to make stock-investment decisions. & 3.20 & 0.93 & 17\\
+SE2 & I can find information needed to evaluate a potential stock investment. & 3.30 & 0.95 & 21\\
+SE3 & I feel capable of comparing investment alternatives before choosing one. & 3.18 & 0.97 & 17\\
+SE4 & I can manage my investment budget without neglecting essential expenses. & 3.32 & 0.86 & 18\\
+SE5 & I can remain calm and make considered decisions when the stock market is volatile. & 3.25 & 0.97 & 19\\
+\addlinespace[3pt]
+\multicolumn{5}{@{}l}{\itshape Reported decision practices}\\[1pt]
+DP1 & I evaluate relevant company or market information before investing in a share. & 3.55 & 0.85 & 26\\
+DP2 & I consider the possible risks as well as the potential returns before investing. & 3.59 & 0.92 & 27\\
+DP3 & I compare different shares or investment alternatives before making a decision. & 3.43 & 0.85 & 25\\
+DP4 & My stock-investment decisions are consistent with my financial goals and available funds. & 3.61 & 0.92 & 29\\
+DP5 & I avoid making investment decisions solely because of rumors or market excitement. & 3.64 & 0.84 & 27\\
+\bottomrule
+\end{tabularx}
+\tnote{Original spelling is retained. SD denotes the sample standard deviation. Codes correspond to the variable names in the restricted data archive. No item is reverse scored.}
+\end{table}
+
+\subsection*{Additional variables}
+Investing experience was elicited by asking how long respondents had been investing in stocks. The monitoring question asked how often they checked stock-market information or their portfolio. The ordinal analysis groups the original five responses as described in Section~\ref{sec:methods}. The channel sensitivity analysis distinguishes respondents reporting any secondary-market participation from those reporting primary-market applications alone.
+\end{document}

@@ -1,0 +1,22 @@
+[
+  {
+    "indicator": "Answered cells",
+    "count": 1560
+  },
+  {
+    "indicator": "Blank cells",
+    "count": 38
+  },
+  {
+    "indicator": "Identical answers across observed items",
+    "count": 3
+  },
+  {
+    "indicator": "Conflict with optional amount response",
+    "count": 4
+  },
+  {
+    "indicator": "Respondents with either flag",
+    "count": 6
+  }
+]

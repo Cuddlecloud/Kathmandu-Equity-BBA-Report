@@ -1,0 +1,72 @@
+[
+  {
+    "code": "FL",
+    "block": "Perceived financial literacy",
+    "block_items": 4,
+    "complete_block": 46,
+    "missing_cells": 1,
+    "score_items": 4,
+    "complete_score": 46.0,
+    "alpha": 0.879485
+  },
+  {
+    "code": "RT",
+    "block": "Risk tolerance",
+    "block_items": 5,
+    "complete_block": 44,
+    "missing_cells": 6,
+    "score_items": 3,
+    "complete_score": 44.0,
+    "alpha": 0.824656
+  },
+  {
+    "code": "HB",
+    "block": "Herding behaviour",
+    "block_items": 5,
+    "complete_block": 46,
+    "missing_cells": 1,
+    "score_items": 4,
+    "complete_score": 47.0,
+    "alpha": 0.83726
+  },
+  {
+    "code": "OC",
+    "block": "Overconfidence indicators",
+    "block_items": 5,
+    "complete_block": 41,
+    "missing_cells": 14,
+    "score_items": 0,
+    "complete_score": null,
+    "alpha": null
+  },
+  {
+    "code": "SM",
+    "block": "Social media influence",
+    "block_items": 5,
+    "complete_block": 45,
+    "missing_cells": 10,
+    "score_items": 2,
+    "complete_score": 45.0,
+    "alpha": 0.774174
+  },
+  {
+    "code": "SE",
+    "block": "Financial self-efficacy",
+    "block_items": 5,
+    "complete_block": 45,
+    "missing_cells": 6,
+    "score_items": 5,
+    "complete_score": 45.0,
+    "alpha": 0.875032
+  },
+  {
+    "code": "DP",
+    "block": "Reported investment practices",
+    "block_items": 5,
+    "complete_block": 47,
+    "missing_cells": 0,
+    "score_items": 5,
+    "complete_score": 47.0,
+    "alpha": 0.88706
+  }
+]

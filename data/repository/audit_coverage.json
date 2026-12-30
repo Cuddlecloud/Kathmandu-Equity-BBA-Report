@@ -1,0 +1,72 @@
+[
+  {
+    "measure": "Eligible respondents",
+    "available": 47,
+    "unavailable": 0
+  },
+  {
+    "measure": "All 34 statements",
+    "available": 38,
+    "unavailable": 9
+  },
+  {
+    "measure": "All six retained scores including the outcome",
+    "available": 41,
+    "unavailable": 6
+  },
+  {
+    "measure": "Joint model FL SE DP",
+    "available": 44,
+    "unavailable": 3
+  },
+  {
+    "measure": "Matched items SE3 DP3",
+    "available": 46,
+    "unavailable": 1
+  },
+  {
+    "measure": "FL with DP",
+    "available": 46,
+    "unavailable": 1
+  },
+  {
+    "measure": "SE with DP",
+    "available": 45,
+    "unavailable": 2
+  },
+  {
+    "measure": "RT with DP",
+    "available": 44,
+    "unavailable": 3
+  },
+  {
+    "measure": "HB with DP",
+    "available": 47,
+    "unavailable": 0
+  },
+  {
+    "measure": "SM with DP",
+    "available": 45,
+    "unavailable": 2
+  },
+  {
+    "measure": "Source of funds",
+    "available": 42,
+    "unavailable": 5
+  },
+  {
+    "measure": "Investment amount",
+    "available": 47,
+    "unavailable": 0
+  },
+  {
+    "measure": "Information sources",
+    "available": 46,
+    "unavailable": 1
+  },
+  {
+    "measure": "Investment objective",
+    "available": 45,
+    "unavailable": 2
+  }
+]
