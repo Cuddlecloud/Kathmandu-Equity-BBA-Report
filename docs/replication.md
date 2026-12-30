@@ -38,11 +38,24 @@ Scores use unweighted means of all retained statements in each measure. Directio
 
 Columns 32 and 35 were examined as a possible pair. Their inter-item correlation was 0.429 and alpha was 0.596 among 44 respondents. The decisive limitation is the absence of an independent accuracy benchmark. H5 remains untested. Each statement can still be described separately.
 
-## Sample adequacy and subsequent analysis
+## Analysis of the questionnaire
 
-The joint model has 44 complete observations on FL, SE and DP, allowing 41 residual degrees of freedom with an intercept and two linearly independent predictors. Precision will depend on residual dispersion, predictor correlation and influential observations. This arithmetic establishes feasibility only. No power target has been established for the available sample.
+The [participant profile](../results/bba_profile.csv) uses valid responses as denominators. Multiple information sources may be selected. Each person counts once per source category. Infrequent educational and other responses are grouped to avoid disclosing free text. The [descriptive statistics](../results/bba_descriptive.csv) give the sample standard deviation and mean of each item and retained score. Endorsement percentages apply to individual items only.
 
-Use the 46 responses to both comparison items for the paired table, preserving all five response categories in the underlying scores. Use the available pairs of RT, HB and SM with DP for the three exploratory correlations. The original analysis of the two core predictors makes subsequent tests exploratory. Further recruitment would require a dated update to the selection counts and analysis plan.
+The [paired comparison](../results/bba_comparison.csv) uses all 46 complete pairs of SE3 and DP3. “Yes” indicates agreement or strong agreement. “No” combines neutral responses and disagreement. Of the 13 who endorsed practice alone, seven were neutral on ability and six disagreed. One additional respondent endorsed practice but left ability blank. This explains the difference between the 26 endorsements in Table 7 and the 25 in Table 8.
+
+The [Pearson correlations](../results/bba_correlations.csv) use complete pairs. Only the [joint regression](../results/bba_coefficients.csv) holds the other predictor fixed. The model includes an intercept, FL and SE. It has 44 complete observations and 41 residual degrees of freedom. This establishes feasibility, with limited precision for small associations. The two-sided tests are exploratory. Earlier work used the same survey, and the reported probabilities have no multiple-testing adjustment.
+
+## Regression checks
+
+The residual plot showed a slight bend with few observations at the lower end. The spread of residuals tended to decrease as fitted scores rose. Table 10 reports the planned ordinary least squares estimates. The same regression was checked using HC3 standard errors, which account for unequal residual variance and the influence of observations with unusual predictor values. Both methods use a t reference with 41 residual degrees of freedom. The conventional overall F test assumes constant error variance.
+
+| Predictor | Coefficient | Ordinary standard error | Ordinary p | HC3 standard error | HC3 p |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Perceived literacy | 0.429 | 0.104 | <0.001 | 0.161 | 0.011 |
+| Self-efficacy | 0.304 | 0.120 | 0.015 | 0.175 | 0.090 |
+
+Four observations exceeded the reference value of 4/44 for Cook’s distance. The [largest value](../results/bba_diagnostics.csv) was 0.490. This threshold prompts review and does not determine exclusion. Omitting each observation in turn gave literacy coefficients from 0.345 to 0.532 and self-efficacy coefficients from 0.241 to 0.436. All eligible complete responses contributed to the reported model. Its [fit statistics](../results/bba_model.csv) describe variation within this sample.
 
 ## Reproduction
 
@@ -62,5 +75,12 @@ make audit SURVEY="/path/to/Untitled form.csv"
 ```
 
 The [preparation script](../src/prepare.py) applies the common screening criteria. The [measurement script](../src/audit.py) creates the five aggregate audit tables and a restricted file of 34 item scores plus six calculated scores. The public check reads CSV and JSON copies and tests agreement with the manuscript. When the private data are present, the checks also reconstruct counts, scores and reliability from the coded items.
+
+To rebuild all BBA results from an authorised export, use base R (version 4.2.1 used here) and Python. The [R analysis](../src/bba.R) fits the model, produces the aggregate estimates and saves the residual and influence plots locally under the ignored directory `build/private/`. The [verification script](../tests/check_bba.py) independently recalculates the estimates in Python when restricted scores are available. Public checks verify aggregate tables against the manuscript. An authorised export is necessary for full replication.
+
+```sh
+make bba SURVEY="/path/to/Untitled form.csv"
+make check
+```
 
 The earlier article has a separate [exhibit index](../data/repository/Article_results.csv). Its seven tables and coefficient plot refer to the previous analysis. The earlier estimates were computed in R 4.2.1 with MASS 7.3-57. Use `make reproduce` with the original survey to reproduce that analysis and `make article` to typeset it. The current report is built by `make paper`.

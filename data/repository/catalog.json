@@ -168,6 +168,101 @@
       "sha256_csv": "50e379a4d0b62378cf0a26e2f41355e786a4d5ac7ce56ab802485e8f830b2b3f"
     },
     {
+      "csv": "results/bba_coefficients.csv",
+      "json": "results/bba_coefficients.json",
+      "rows": 3,
+      "columns": [
+        "term",
+        "estimate",
+        "se",
+        "t",
+        "p",
+        "hc3_se",
+        "hc3_p"
+      ],
+      "sha256_csv": "faee546881af8987981bb7b3279f6d0ef9328f6f5d67a736836975b80af650c9"
+    },
+    {
+      "csv": "results/bba_comparison.csv",
+      "json": "results/bba_comparison.json",
+      "rows": 4,
+      "columns": [
+        "ability",
+        "practice",
+        "count"
+      ],
+      "sha256_csv": "03743e821e6669635ad6e3ef5fdd2cc62d077b73ff08ff28ed5a448bcb60cf77"
+    },
+    {
+      "csv": "results/bba_correlations.csv",
+      "json": "results/bba_correlations.json",
+      "rows": 5,
+      "columns": [
+        "code",
+        "n",
+        "r",
+        "p"
+      ],
+      "sha256_csv": "cc3cdbba52f767346ff64fe66a4a3929d8aed6afbd4cd2ddbbab2cdec20595ab"
+    },
+    {
+      "csv": "results/bba_descriptive.csv",
+      "json": "results/bba_descriptive.json",
+      "rows": 40,
+      "columns": [
+        "code",
+        "n",
+        "mean",
+        "sd",
+        "endorsed",
+        "percent"
+      ],
+      "sha256_csv": "c6b205a6c62b9748373049560f3a32a08dd2e16b16373c3d32e57e3152c31cc6"
+    },
+    {
+      "csv": "results/bba_diagnostics.csv",
+      "json": "results/bba_diagnostics.json",
+      "rows": 1,
+      "columns": [
+        "predictor_r",
+        "max_cook",
+        "above_4_over_n",
+        "FL_min",
+        "FL_max",
+        "SE_min",
+        "SE_max"
+      ],
+      "sha256_csv": "0e055d706588739bdeadcc53396bc01639873123777ab3eae9f307d6b121e066"
+    },
+    {
+      "csv": "results/bba_model.csv",
+      "json": "results/bba_model.json",
+      "rows": 1,
+      "columns": [
+        "n",
+        "r_squared",
+        "adjusted_r_squared",
+        "F_stat",
+        "df1",
+        "df2",
+        "p"
+      ],
+      "sha256_csv": "8d88c229caf9e3ab25e69be01e897ba8e4269f78572774e0458ba67acf559cf4"
+    },
+    {
+      "csv": "results/bba_profile.csv",
+      "json": "results/bba_profile.json",
+      "rows": 25,
+      "columns": [
+        "question",
+        "category",
+        "count",
+        "valid",
+        "percent"
+      ],
+      "sha256_csv": "b34dfe64118c2e9cf34e887eb37800c59b323f1459b0898f39cbc473c1c7904f"
+    },
+    {
       "csv": "results/bootstrap.csv",
       "json": "results/bootstrap.json",
       "rows": 5,

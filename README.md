@@ -25,7 +25,16 @@ Respondents received the questionnaire through Google Forms and consented to par
 
 The measurement review retained 23 items in six scores. Eleven statements remain available for individual description. Respondents assessed their own judgement, but the survey recorded no independent measure of prediction accuracy. The study therefore leaves the overconfidence hypothesis untested.
 
+## Findings
+
+Among the [46 respondents who answered both comparison questions](results/bba_comparison.csv), 12 endorsed both statements. A further 13 reported comparing investments without endorsing the statement about their ability. Seven of those 13 expressed a neutral view of their ability.
+
+The [two-predictor regression](results/bba_coefficients.csv) used 44 respondents. A one-point difference in perceived literacy corresponded to a 0.43-point difference in reported practices at the same self-efficacy score. The estimated difference for self-efficacy was 0.30 points. Evidence for the latter association weakened when the calculation allowed for unequal residual variation. [Herding correlated positively with reported practices](results/bba_correlations.csv), contrary to the proposed negative relationship. These exploratory associations describe survey responses and cannot establish investment performance or causation.
+
 ## Research materials
+
+- [Participation, sources and objectives](results/bba_profile.csv), [item and scale summaries](results/bba_descriptive.csv) and [paired comparison](results/bba_comparison.csv)
+- [Correlations](results/bba_correlations.csv), [regression coefficients](results/bba_coefficients.csv), [model statistics](results/bba_model.csv), [diagnostic summary](results/bba_diagnostics.csv) and [analysis in R](src/bba.R)
 
 - [Survey selection](data/repository/selection.csv), [questionnaire wording and coding](data/repository/audit_items.csv) and [sample coverage](data/repository/audit_coverage.csv)
 - [Internal consistency](data/repository/audit_scales.csv), [confidence indicators](data/repository/audit_confidence.csv) and [response checks](data/repository/audit_quality.csv)
@@ -38,11 +47,11 @@ The measurement review retained 23 items in six scores. Eleven statements remain
 | --- | --- | --- |
 | 1 | [Research questions, objectives, hypotheses and conceptual framework](docs/phase-1/research-design.pdf) | Completed |
 | 2 | Eligibility, coding, item selection, missing responses and sample adequacy | Completed |
-| 3 | Expanded theoretical and empirical literature review | Next |
-| 4 | Complete Chapter I and integrate the literature review | Planned |
-| 5 | Descriptive analysis, paired responses, correlations and multiple regression | Planned |
-| 6 | Complete Chapter II and discuss findings | Planned |
+| 3 | Expanded theoretical and empirical literature review | Completed |
+| 4 | Complete Chapter I and integrate the literature review | Completed |
+| 5 | Descriptive analysis, paired responses, correlations and multiple regression | Completed |
+| 6 | Complete Chapter II and discuss findings | Next |
 | 7 | Summary, conclusions and implications | Planned |
 | 8 | Final typesetting, verification and submission materials | Planned |
 
-The [earlier article](paper/article/main.pdf) examined a narrower set of questions. Its [results](results/) and [source materials](paper/article/) are preserved for replication. The current project uses its own scoring decisions and analysis samples. Public files contain aggregate statistics. Respondent records remain restricted.
+The [earlier article](paper/article/main.pdf) examined a narrower set of questions. Its [exhibit index](data/repository/Article_results.csv) and [source materials](paper/article/) are preserved for replication. The current project uses its own scoring decisions and analysis samples. Public files contain aggregate statistics. Respondent records remain restricted.

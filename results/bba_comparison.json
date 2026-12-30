@@ -1,0 +1,22 @@
+[
+  {
+    "ability": "Yes",
+    "practice": "Yes",
+    "count": 12
+  },
+  {
+    "ability": "No",
+    "practice": "Yes",
+    "count": 13
+  },
+  {
+    "ability": "Yes",
+    "practice": "No",
+    "count": 5
+  },
+  {
+    "ability": "No",
+    "practice": "No",
+    "count": 16
+  }
+]

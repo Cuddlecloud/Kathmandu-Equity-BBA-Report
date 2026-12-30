@@ -23,6 +23,8 @@ def escape_tex(text):
 def appendix():
     with (ROOT / "data/repository/audit_items.csv").open(encoding="utf8") as source:
         rows = list(csv.DictReader(source))
+    with (ROOT / "results/bba_descriptive.csv").open(encoding="utf8") as data:
+        stats = {row["code"]: row for row in csv.DictReader(data)}
     tables = []
     for start, stop in [(18, 32), (32, 42), (42, 52)]:
         if tables:
@@ -34,8 +36,8 @@ def appendix():
         tables.extend(
             [
                 r"{\compact",
-                r"\begin{tabularx}{\linewidth}{@{}L{13mm}Yr@{}}",
-                r"\toprule \textbf{Code} & \textbf{Statement} & \textbf{Valid}\\ \midrule",
+                r"\begin{tabularx}{\linewidth}{@{}L{12mm}Yrrr@{}}",
+                r"\toprule \textbf{Code} & \textbf{Statement} & \textbf{Valid} & \textbf{Mean} & \textbf{SD}\\ \midrule",
             ]
         )
         previous = None
@@ -45,7 +47,7 @@ def appendix():
             if row["block"] != previous:
                 previous = row["block"]
                 tables.append(
-                    r"\addlinespace[4pt]\multicolumn{3}{@{}l}{\textit{"
+                    r"\addlinespace[4pt]\multicolumn{5}{@{}l}{\textit{"
                     + previous
                     + r"}}\\[2pt]"
                 )
@@ -57,7 +59,8 @@ def appendix():
                 + escape_tex(row["wording"])
                 + " & "
                 + row["valid"]
-                + r"\\[3pt]"
+                + f" & {float(stats[row['item']]['mean']):.2f} & {float(stats[row['item']]['sd']):.2f}"
+                + r"\\[2pt]"
             )
         tables.append(r"\bottomrule\end{tabularx}\par}")
         if start > 18:

@@ -1,0 +1,26 @@
+question,category,count,valid,percent
+Age,21–23 years,32,47,68.08510638297872
+Age,24–26 years,7,47,14.893617021276595
+Age,18–20 years,5,47,10.638297872340425
+Age,27–30 years,3,47,6.382978723404255
+Occupation,student,38,47,80.85106382978724
+Occupation,employed,6,47,12.76595744680851
+Occupation,self-employed/business,2,47,4.25531914893617
+Occupation,unemployed,1,47,2.127659574468085
+Participation,ipo/primary-market applications,31,47,65.95744680851064
+Participation,both ipo and secondary market,13,47,27.659574468085108
+Participation,buying/selling shares in the secondary market,3,47,6.382978723404255
+Experience,1–3 years,16,47,34.04255319148936
+Experience,less than 1 year,16,47,34.04255319148936
+Experience,more than 3 years,15,47,31.914893617021278
+Information,News or websites,25,46,54.34782608695652
+Information,Social media,22,46,47.82608695652174
+Information,NEPSE or company disclosures,21,46,45.65217391304348
+Information,"Friends, family or colleagues",18,46,39.130434782608695
+Information,Online investor groups,9,46,19.565217391304348
+Information,Broker or financial adviser,8,46,17.391304347826086
+Information,"Classes, books or other sources",3,46,6.521739130434782
+Objective,long-term wealth creation,15,45,33.333333333333336
+Objective,ipo gains,13,45,28.88888888888889
+Objective,short-term profit,12,45,26.666666666666668
+Objective,learning/experience,5,45,11.11111111111111

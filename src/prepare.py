@@ -220,3 +220,34 @@ with (pub / "selection.csv").open("w", newline="", encoding="utf8") as f:
     w.writerow(
         ["Complete responses to 14 items", len(retained) - len(complete), len(complete)]
     )
+
+# Survey profile. Count a source at most once per respondent. Group write-ins
+# with infrequent educational sources to avoid publishing free text.
+source_labels = {
+    "nepse/company disclosures": "NEPSE or company disclosures",
+    "news/websites": "News or websites",
+    "social media (e.g., facebook, youtube, tiktok)": "Social media",
+    "online investor groups": "Online investor groups",
+    "broker or financial adviser": "Broker or financial adviser",
+    "friends/family/colleagues": "Friends, family or colleagues",
+}
+with (root / "results/bba_profile.csv").open("w", newline="", encoding="utf8") as f:
+    writer = csv.writer(f, lineterminator="\n")
+    writer.writerow(["question", "category", "count", "valid", "percent"])
+    for question, index in [
+        ("Age", 3), ("Occupation", 4), ("Participation", 11),
+        ("Experience", 12), ("Information", 15), ("Objective", 16)
+    ]:
+        counts = collections.Counter()
+        valid = 0
+        for r in keep:
+            if index == 15:
+                labels = {source_labels.get(a.strip(), "Classes, books or other sources")
+                          for a in r[index].split(";") if a.strip()}
+            else:
+                labels = {r[index]} if r[index] else set()
+            if labels:
+                valid += 1
+                counts.update(labels)
+        for label, count in sorted(counts.items(), key=lambda entry: (-entry[1], entry[0])):
+            writer.writerow([question, label, count, valid, 100 * count / valid])

@@ -1,0 +1,177 @@
+[
+  {
+    "question": "Age",
+    "category": "21–23 years",
+    "count": 32,
+    "valid": 47,
+    "percent": 68.08510638297872
+  },
+  {
+    "question": "Age",
+    "category": "24–26 years",
+    "count": 7,
+    "valid": 47,
+    "percent": 14.893617021276595
+  },
+  {
+    "question": "Age",
+    "category": "18–20 years",
+    "count": 5,
+    "valid": 47,
+    "percent": 10.638297872340425
+  },
+  {
+    "question": "Age",
+    "category": "27–30 years",
+    "count": 3,
+    "valid": 47,
+    "percent": 6.382978723404255
+  },
+  {
+    "question": "Occupation",
+    "category": "student",
+    "count": 38,
+    "valid": 47,
+    "percent": 80.85106382978724
+  },
+  {
+    "question": "Occupation",
+    "category": "employed",
+    "count": 6,
+    "valid": 47,
+    "percent": 12.76595744680851
+  },
+  {
+    "question": "Occupation",
+    "category": "self-employed/business",
+    "count": 2,
+    "valid": 47,
+    "percent": 4.25531914893617
+  },
+  {
+    "question": "Occupation",
+    "category": "unemployed",
+    "count": 1,
+    "valid": 47,
+    "percent": 2.127659574468085
+  },
+  {
+    "question": "Participation",
+    "category": "ipo/primary-market applications",
+    "count": 31,
+    "valid": 47,
+    "percent": 65.95744680851064
+  },
+  {
+    "question": "Participation",
+    "category": "both ipo and secondary market",
+    "count": 13,
+    "valid": 47,
+    "percent": 27.659574468085108
+  },
+  {
+    "question": "Participation",
+    "category": "buying/selling shares in the secondary market",
+    "count": 3,
+    "valid": 47,
+    "percent": 6.382978723404255
+  },
+  {
+    "question": "Experience",
+    "category": "1–3 years",
+    "count": 16,
+    "valid": 47,
+    "percent": 34.04255319148936
+  },
+  {
+    "question": "Experience",
+    "category": "less than 1 year",
+    "count": 16,
+    "valid": 47,
+    "percent": 34.04255319148936
+  },
+  {
+    "question": "Experience",
+    "category": "more than 3 years",
+    "count": 15,
+    "valid": 47,
+    "percent": 31.914893617021278
+  },
+  {
+    "question": "Information",
+    "category": "News or websites",
+    "count": 25,
+    "valid": 46,
+    "percent": 54.34782608695652
+  },
+  {
+    "question": "Information",
+    "category": "Social media",
+    "count": 22,
+    "valid": 46,
+    "percent": 47.82608695652174
+  },
+  {
+    "question": "Information",
+    "category": "NEPSE or company disclosures",
+    "count": 21,
+    "valid": 46,
+    "percent": 45.65217391304348
+  },
+  {
+    "question": "Information",
+    "category": "Friends, family or colleagues",
+    "count": 18,
+    "valid": 46,
+    "percent": 39.130434782608695
+  },
+  {
+    "question": "Information",
+    "category": "Online investor groups",
+    "count": 9,
+    "valid": 46,
+    "percent": 19.565217391304348
+  },
+  {
+    "question": "Information",
+    "category": "Broker or financial adviser",
+    "count": 8,
+    "valid": 46,
+    "percent": 17.391304347826086
+  },
+  {
+    "question": "Information",
+    "category": "Classes, books or other sources",
+    "count": 3,
+    "valid": 46,
+    "percent": 6.521739130434782
+  },
+  {
+    "question": "Objective",
+    "category": "long-term wealth creation",
+    "count": 15,
+    "valid": 45,
+    "percent": 33.333333333333336
+  },
+  {
+    "question": "Objective",
+    "category": "ipo gains",
+    "count": 13,
+    "valid": 45,
+    "percent": 28.88888888888889
+  },
+  {
+    "question": "Objective",
+    "category": "short-term profit",
+    "count": 12,
+    "valid": 45,
+    "percent": 26.666666666666668
+  },
+  {
+    "question": "Objective",
+    "category": "learning/experience",
+    "count": 5,
+    "valid": 45,
+    "percent": 11.11111111111111
+  }
+]
