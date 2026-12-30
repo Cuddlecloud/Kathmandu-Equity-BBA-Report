@@ -5,9 +5,10 @@ December 2026
 
 REPORT AND SOURCES
 
-The public PDF contains three chapters, 14 numbered tables and two appendices.
-Appendix A reports the wording and descriptive statistics for 34 statements.
-Appendix B documents the checks on the regression estimates.
+The public PDF contains three chapters, 27 numbered tables and two appendices.
+Tables 13–19 present the valid counts, means and standard deviations by item.
+Appendix A presents the 34 items in a five-point questionnaire grid.
+Appendix B documents the regression checks and pairwise sample sizes.
 
 Import exports/Kathmandu-Equity-BBA-Overleaf.zip as a new Overleaf project.
 Select XeLaTeX and compile main.tex. Keep items.tex in the same directory.

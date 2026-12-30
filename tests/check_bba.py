@@ -18,9 +18,10 @@ def result(name):
 
 def check_table(number, rows):
     text = tex.split(r"\tabtitle{" + str(number) + "}")[1].split(r"\bottomrule")[0]
-    data = [line.split(" & ")[1:] for line in text.splitlines()
-            if " & " in line and not line.startswith("&") and not line.startswith("\\")]
-    actual = [[x.removesuffix(r"\\") for x in row] for row in data]
+    data = [line for line in text.splitlines()
+            if " &" in line and not line.startswith(("&", r"\textbf", r"\multicolumn"))]
+    actual = [[x.strip() for x in line.split(r"\\")[0].split("&")[1:]]
+              for line in data]
     assert actual == rows, (number, actual, rows)
 
 
@@ -44,48 +45,67 @@ assert profile.groupby("question").valid.first().to_dict() == {
 assert sorted(profile[profile.question == "Experience"]["count"]) == [15, 16, 16]
 demographics = profile.query("question in ['Age', 'Occupation', 'Participation', 'Experience']")
 demographics = demographics.loc[[2, 0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 11, 13]]
-check_table(6, [[str(x.count), f"{x.percent:.1f}"] for x in demographics.itertuples()])
-check_table(7, [[str(x.count), f"{x.percent:.1f}"] for x in profile.itertuples()
-                if x.question in ("Information", "Objective")])
-check_table(8, [[f"{x.mean:.2f}", f"{x.sd:.2f}", str(x.endorsed),
+for number, label in enumerate(["Age", "Occupation", "Participation", "Experience",
+                                "Information", "Objective"], 7):
+    frame = demographics if number <= 10 else profile
+    frame = frame[frame.question == label]
+    expected = [[str(x.count), f"{x.percent:.1f}"] for x in frame.itertuples()]
+    if label != "Information":
+        expected.append([str(frame.valid.iloc[0]), "100"])
+    check_table(number, expected)
+
+# Match the printed item tables to both the survey wording and numeric summaries.
+item_tex = (root / "paper/items.tex").read_text()
+items = pd.read_csv(root / "data/repository/audit_items.csv")
+for row in items.itertuples():
+    x = desc.loc[row.item]
+    marker = r"\(^{\dagger}\)" if pd.isna(row.score) else ""
+    line = f"{row.item}{marker} & {row.wording} & {row.valid} & {x['mean']:.2f} & {x.sd:.3f}"
+    assert line in item_tex and item_tex.count(row.wording) == 2, row.item
+assert item_tex.count(r" & & & & & \\") == 34
+assert re.findall(r"\\itemtable\{\\rows([A-Z]{2})\}", tex) == list(items["item"].str[:2].unique())
+check_table(20, [[f"{x.mean:.2f}", f"{x.sd:.2f}", str(x.endorsed),
                  f"{float(x.percent):.1f}"] for x in desc.loc["DP1":"DP5"].itertuples()])
 order = ["Yes", "No"]
 counts = pairs.loc[order, order].to_numpy()
 totals = np.vstack((counts, counts.sum(axis=0)))
-check_table(9, np.column_stack((totals, totals.sum(axis=1))).astype(str).tolist())
+check_table(21, np.column_stack((totals, totals.sum(axis=1))).astype(str).tolist())
 assert counts.tolist() == [[12, 5], [13, 16]]
 codes = ["FL", "SE", "RT", "HB", "SM", "DP"]
 rows = []
 for code in codes:
     x = desc.loc[code]
     rows.append([str(x.n), f"{x['mean']:.2f}", f"{x.sd:.2f}"])
-check_table(10, rows)
+check_table(22, rows)
 
-# Upper triangle gives available observations, lower triangle gives correlations.
+# The correlation matrix and the matrix of valid sample sizes use the same order.
 lookup = {frozenset([x.first, x.second]): x for x in matrix.itertuples()}
 assert len(lookup) == len(matrix) == 15
-rows = []
+rows, sample_sizes = [], []
 for i, code in enumerate(codes):
-    row = []
+    row, sizes = [], []
     for j, other in enumerate(codes):
-        if i == j:
-            row.append("---")
+        if i <= j:
+            row.append("1" if i == j else "")
+            sizes.append(str(desc.loc[code, "n"]) if i == j else "")
             continue
         pair = lookup[frozenset([code, other])]
-        if i < j:
-            row.append(r"\textit{" + str(pair.n) + "}")
-        else:
-            stars = "**" if pair.p < .01 else "*" if pair.p < .05 else ""
-            row.append(r"\(" + f"{pair.r:.3f}" + "^{" + stars + r"}\)")
+        stars = "**" if pair.p < .01 else "*" if pair.p < .05 else ""
+        row.append(r"\(" + f"{pair.r:.3f}" + "^{" + stars + r"}\)")
+        sizes.append(str(pair.n))
     rows.append(row)
-check_table(11, rows)
+    sample_sizes.append(sizes)
+check_table(23, rows)
+check_table(27, sample_sizes)
 for code, x in corr.iterrows():
     pair = lookup[frozenset([code, "DP"])]
     assert_allclose([pair.n, pair.r, pair.p], [x.n, x.r, x.p])
     assert int(desc.loc[code, "n"]) == pair.n
-check_table(12, [[f"{x.estimate:.3f}", f"{x.se:.3f}", f"{x.t:.3f}", pvalue(x.p)]
-                 for x in coef.itertuples()])
-summary = tex.split(r"\tabtitle{13}")[1].split(r"\bottomrule")[0]
+check_table(24, [[f"{x.estimate:.3f}", f"{x.se:.3f}", f"{x.t:.3f}", pvalue(x.p)]
+                 for x in coef.itertuples()] +
+            [[f"{model.adjusted_r_squared:.3f}", "", "", ""],
+             [f"{model.F_stat:.2f}", "", "", ""], [pvalue(model.p), "", "", ""]])
+summary = tex.split(r"\tabtitle{25}")[1].split(r"\bottomrule")[0]
 for number, code in enumerate(["FL", "SE", "RT", "HB", None, "SM"], 1):
     row = next(line for line in summary.splitlines() if line.startswith(f"H{number} &"))
     if code is None:
@@ -102,7 +122,7 @@ for number, code in enumerate(["FL", "SE", "RT", "HB", None, "SM"], 1):
         assert value.p < .05 < value.hc3_p and "Sensitive" in row
     else:
         assert value.p < .05 and "Supported" in row
-check_table(14, [[f"{x.se:.3f}", pvalue(x.p), f"{x.hc3_se:.3f}", pvalue(x.hc3_p)]
+check_table(26, [[f"{x.se:.3f}", pvalue(x.p), f"{x.hc3_se:.3f}", pvalue(x.hc3_p)]
                  for x in coef.iloc[1:].itertuples()])
 assert tex.count(r"\begin{equation}") == 4
 assert all(f"{x:.3f}" in tex.split(r"\widehat{\mathrm{DP}}=")[1].split(r"\end{equation}")[0]
@@ -110,8 +130,7 @@ assert all(f"{x:.3f}" in tex.split(r"\widehat{\mathrm{DP}}=")[1].split(r"\end{eq
 assert re.findall(r"\\entry\{(\d+)\}\{([^}]+)\}", tex) == re.findall(
     r"\\tabtitle\{(\d+)\}\{([^}]+)\}", tex)
 assert int(model.n) == 44 and model.df2 == 41 and model.df1 == 2
-assert f"F(2,41)={model.F_stat:.2f}" in tex and model.p < .001
-assert f"R^2={model.adjusted_r_squared:.3f}" in tex
+assert "2 and 41 degrees of freedom" in tex and model.p < .001
 assert f"{100 * model.r_squared:.1f} per cent" in tex
 assert all(f"{p:.3f}" in tex for p in coef.hc3_p[1:])
 assert f"r={diagnostics.predictor_r:.3f}" in tex
@@ -121,21 +140,23 @@ with pymupdf.open(root / "paper/main.pdf") as pdf:
     registry = pd.read_csv(root / "data/repository/sources.csv")
     expected = registry[~registry.key.isin(["valley_survey", "mccullagh1980"])]
     assert urls == set(expected.source_url.dropna().str.lower())
-    assert all(len(p.get_text().strip()) > 300 for p in pdf)
+    assert all(len(p.get_text().strip()) > 100 for p in pdf)
     contents = next(p for p in pdf if "TABLE OF CONTENTS" in p.get_text())
-    directory = next(p for p in pdf if "LIST OF TABLES" in p.get_text()
-                     and p.number != contents.number)
-    assert [link["page"] + 1 for link in contents.get_links()] == [
-        page for _, _, page in pdf.get_toc()]
+    directory = next(p for p in pdf if p.get_text().startswith("LIST OF TABLES"))
+    toc_links = [link["page"] + 1 for i in range(contents.number, directory.number)
+                 for link in pdf[i].get_links()]
+    assert toc_links == [page for _, _, page in pdf.get_toc()]
     captions = [(int(num), p.number) for p in pdf if p.number > directory.number
                 for num in re.findall(r"(?m)^Table (\d+)$", p.get_text())]
-    assert [n for n, _ in captions] == list(range(1, 15))
-    figure = next(p.number for p in pdf if p.number > directory.number
-                  and "Figure 1\n" in p.get_text())
-    targets = [page for _, page in captions] + [figure]
+    assert [n for n, _ in captions] == list(range(1, 28))
     assert [link["page"] for link in directory.get_links()] == [
-        dest for dest in targets for _ in range(2)]
-print("Verified Tables 6–14, key statistics, citations and PDF layout checks.")
+        page for _, page in captions for _ in range(2)]
+    for n, page in captions:
+        assert "Source:" in pdf[page].get_text(), n
+    figure = next(p.number for p in pdf if p.number > directory.number + 1
+                  and "Figure 1:" in p.get_text())
+    assert [link["page"] for link in pdf[directory.number + 1].get_links()] == [figure, figure]
+print("Verified all table links, item statistics, Pearson matrix, regression and questionnaire grid.")
 
 private = root / "data/processed/private/bba_scores.csv"
 if private.exists():

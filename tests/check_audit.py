@@ -74,16 +74,16 @@ def numerical_rows(number):
 
 with (ROOT / "data/repository/selection.csv").open() as source:
     flow = list(csv.DictReader(source))[:5]
-assert numerical_rows(1) == [
+assert numerical_rows(2) == [
     [int(x[k]) for k in ["excluded", "remaining"] if x[k]] for x in flow
 ]
 assert (
-    numerical_rows(3)
+    numerical_rows(4)
     == scales[["block_items", "complete_block", "missing_cells"]].values.tolist()
 )
 expected = scales.dropna()[["score_items", "complete_score", "alpha"]].round(3)
-np.testing.assert_allclose(numerical_rows(4), expected)
-np.testing.assert_allclose(numerical_rows(5), coverage.iloc[2:10].values)
+np.testing.assert_allclose(numerical_rows(5), expected)
+np.testing.assert_allclose(numerical_rows(6), coverage.iloc[2:10].values)
 assert f"{confidence.alpha:.3f}" in tex and f"{confidence.interitem_r:.3f}" in tex
 private = ROOT / "data/processed/private/bba_scores.csv"
 if private.is_file():

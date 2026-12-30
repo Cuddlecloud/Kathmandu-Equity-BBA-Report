@@ -22,52 +22,32 @@ def escape_tex(text):
 
 
 def appendix():
+    """Use the same item wording for descriptive tables and the response grid."""
     with (ROOT / "data/repository/audit_items.csv").open(encoding="utf8") as source:
         rows = list(csv.DictReader(source))
-    with (ROOT / "results/bba_descriptive.csv").open(encoding="utf8") as data:
-        stats = {row["code"]: row for row in csv.DictReader(data)}
+    with (ROOT / "results/bba_descriptive.csv").open(encoding="utf8") as source:
+        stats = {r["code"]: r for r in csv.DictReader(source)}
     tables = []
-    for start, stop in [(18, 32), (32, 42), (42, 52)]:
-        if tables:
-            tables.append(
-                r"\clearpage"
-                + "\n"
-                + r"\begin{center}\textbf{APPENDIX A (continued)}\end{center}"
-            )
-        tables.extend(
-            [
-                r"{\compact",
-                r"\begin{tabularx}{\linewidth}{@{}L{12mm}Yrrr@{}}",
-                r"\toprule \textbf{Code} & \textbf{Statement} & \textbf{Valid} & \textbf{Mean} & \textbf{SD}\\ \midrule",
-            ]
-        )
-        previous = None
-        for row in rows:
-            if not start <= int(row["column"]) < stop:
-                continue
-            if row["block"] != previous:
-                previous = row["block"]
-                tables.append(
-                    r"\addlinespace[4pt]\multicolumn{5}{@{}l}{\textit{"
-                    + previous
-                    + r"}}\\[2pt]"
-                )
+    for block in dict.fromkeys(r["block"] for r in rows):
+        group = [r for r in rows if r["block"] == block]
+        prefix = group[0]["item"][:2]
+        tables.append(r"\newcommand{\rows" + prefix + "}{%")
+        for index, row in enumerate(group):
+            code = row["item"]
+            x = stats[code]
             marker = "" if row["score"] else r"\(^{\dagger}\)"
-            tables.append(
-                row["item"]
-                + marker
-                + " & "
-                + escape_tex(row["wording"])
-                + " & "
-                + row["valid"]
-                + f" & {float(stats[row['item']]['mean']):.2f} & {float(stats[row['item']]['sd']):.2f}"
-                + r"\\[2pt]"
-            )
-        tables.append(r"\bottomrule\end{tabularx}\par}")
-        if start > 18:
-            tables.append(
-                r"\note{\(^{\dagger}\) Statement retained for individual description. Responses are drawn from the December 2026 survey.}"
-            )
+            line = " & ".join([code + marker, escape_tex(row["wording"]), row["valid"],
+                               f"{float(x['mean']):.2f}", f"{float(x['sd']):.3f}"])
+            if index:
+                tables.append(r"\rowgap")
+            tables.append(line + r"\\")
+        tables.append("}")
+        tables.append(r"\newcommand{\grid" + prefix + "}{%")
+        for index, row in enumerate(group):
+            name = r"\textbf{" + escape_tex(block) + "}" if index == 0 else ""
+            rule = r"\hline" if index == len(group) - 1 else r"\cline{2-7}"
+            tables.append(name + " & " + escape_tex(row["wording"]) + r" & & & & & \\" + rule)
+        tables.append("}")
     return "\n".join(tables) + "\n"
 
 
@@ -144,7 +124,7 @@ def campus():
         assert doc[0].get_pixmap().samples == public[0].get_pixmap().samples
         assert "DECLARATION" in doc[1].get_text()
         assert "RECOMMENDATION" in doc[2].get_text()
-        start = next(page - 1 for _, title, page in public.get_toc() if title.startswith("CHAPTER I "))
+        start = next(page - 1 for _, title, page in public.get_toc() if title.startswith("CHAPTER I:"))
         for i in range(start, len(public)):
             assert doc[i + 2].get_text() == public[i].get_text()
     target = destination / "Kasis-Jha-BBA-Campus.pdf"
