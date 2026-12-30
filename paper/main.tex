@@ -10,6 +10,7 @@
 \newcommand{\SubmissionDate}{December 2026}
 \newcommand{\ReportTitle}{Factors Associated with Stock Investment Decisions among Young Adults in Kathmandu Valley}
 \hypersetup{hidelinks,pdftitle={\ReportTitle},pdfauthor={\StudentName},pdfsubject={BBA Finance, Tribhuvan University},bookmarksnumbered=true}
+\pdfstringdefDisableCommands{\def\quad{ }}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{7pt}
 \setlength{\emergencystretch}{1.6em}
@@ -27,7 +28,7 @@
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcommand{\compact}{\renewcommand{\baselinestretch}{1.08}\small}
-\newcommand{\tabtitle}[2]{\par\textbf{Table #1}\par\vspace{-5pt}\textit{#2}\par\vspace{-3pt}}
+\newcommand{\tabtitle}[2]{\par\phantomsection\label{tab:#1}\textbf{Table #1}\par\vspace{-5pt}\textit{#2}\par\vspace{-3pt}}
 \newcommand{\note}[1]{\par{\compact\textit{Note.} #1\par}}
 \newcommand{\refentry}[1]{\par\hangindent=0.5in\hangafter=1 #1\par}
 \newcommand{\doi}[1]{\newline\href{https://doi.org/#1}{https://doi.org/#1}}
@@ -57,21 +58,99 @@
 \coverline{702.5}{\SubmissionDate}
 \end{tikzpicture}
 \null\clearpage
+% Optional unsigned pages for a private campus copy. Use only approved wording.
+\newif\ifcampusforms
+\campusformsfalse
+\ifcampusforms
+\section{DECLARATION}
+\textbf{Project work report}\par
+\ReportTitle
+
+\textbf{Student}\par
+\StudentName, \Campus\par
+Bachelor in Business Administration-Finance (BBA-F)
+
+\vspace{10mm}
+\textbf{Statement by the student}\par
+% Replace the lines below with the student's own verified declaration.
+\foreach \i in {1,...,6}{\noindent\rule{\linewidth}{0.4pt}\par}
+\vfill
+Signature \rule{50mm}{0.4pt}\hfill Date \rule{37mm}{0.4pt}\par
+\clearpage
+\section{SUPERVISOR'S RECOMMENDATION}
+\textbf{Project work report}\par
+\ReportTitle
+
+\textbf{Student}\par
+\StudentName, \Campus\par
+Bachelor in Business Administration-Finance (BBA-F)
+
+\vspace{10mm}
+\textbf{Recommendation by the supervisor}\par
+% Reserved for the supervisor's assessment.
+\foreach \i in {1,...,6}{\noindent\rule{\linewidth}{0.4pt}\par}
+\vfill
+Supervisor's name \rule{80mm}{0.4pt}\par
+Signature \rule{50mm}{0.4pt}\hfill Date \rule{37mm}{0.4pt}\par
+\clearpage
+\fi
 \section{ABSTRACT}
-This study examines how young adults in Kathmandu Valley assess shares and whether those who feel able to compare investments also report doing so. Of 67 survey submissions, 47 met the eligibility criteria. Thirty-one respondents participated solely through primary-market applications.
+This cross-sectional study examines how young adults in Kathmandu Valley assess shares and whether those who feel able to compare investments also report doing so. Of 67 survey submissions, 47 met the eligibility criteria. Thirty-one respondents participated solely through primary-market applications.
 
 Among the 46 respondents who answered both comparison questions, 25 reported comparing investments and 17 felt capable of doing so. Twelve endorsed both statements. Thirteen reported making comparisons without endorsing the statement about their ability. A question about confidence alone would therefore miss a substantial group who reported comparing alternatives.
 
-The analysis of 44 complete responses examined perceived financial literacy and financial self-efficacy together. At the same level of self-efficacy, a one-point increase in perceived literacy corresponded to a 0.43-point increase in the investment practices score on a five-point scale. The corresponding estimate for self-efficacy was 0.30 points, although the evidence for this association weakened when the analysis allowed for uneven variation in responses.
+A multiple linear regression examined perceived financial literacy and financial self-efficacy together for 44 respondents. At the same level of self-efficacy, a one-point difference in perceived literacy corresponded to a 0.43-point difference in the investment practices score on a five-point scale. The corresponding estimate for self-efficacy was 0.30 points, although the evidence for this association weakened when the analysis allowed for uneven variation in responses.
 
 Risk tolerance, herding and social media influence each had a positive correlation with reported practices. The positive association with herding ran counter to the proposed hypothesis. These results describe self-reported decisions in a predominantly student sample. The survey provides no independent assessment of investment performance.
 
 \textit{Keywords}\quad Equity investment, literacy, self-efficacy, Kathmandu Valley
+\vspace{7mm}
+\section{ACKNOWLEDGEMENTS}
+I thank the participants who described how they evaluate investments and the sources they consult. I also acknowledge Nepal Rastra Bank for publishing the market statistics used to place the survey in context.
 \clearpage
 \begingroup
-\renewcommand{\baselinestretch}{1.10}\normalsize
-\setlength{\parskip}{2pt}\tableofcontents
+\makeatletter
+\renewcommand{\l@section}[2]{\addvspace{2.5pt}\@dottedtocline{1}{0em}{0em}{\textbf{#1}}{\textbf{#2}}}
+\makeatother
+\renewcommand{\baselinestretch}{1.0}\fontsize{10.8pt}{13.3pt}\selectfont
+\setlength{\parskip}{0pt}\tableofcontents
 \endgroup
+\clearpage
+\section{LIST OF TABLES}
+\begingroup
+\renewcommand{\baselinestretch}{1.14}\small
+\setlength{\parskip}{5pt}
+\newcommand{\entry}[2]{\noindent\hyperref[tab:#1]{\makebox[19mm][l]{Table #1}#2}\dotfill\pageref{tab:#1}\par}
+\entry{1}{Selection of respondents for the study}
+\entry{2}{Construction of the investment measures}
+\entry{3}{Completeness of the questionnaire by section}
+\entry{4}{Internal consistency of the retained measures}
+\entry{5}{Available observations for each analysis}
+\entry{6}{Age, occupation and equity market participation}
+\entry{7}{Information sources and main investment objectives}
+\entry{8}{Agreement with statements about investment practices}
+\entry{9}{Perceived ability and reported comparison among 46 respondents}
+\entry{10}{Descriptive statistics for the six investment measures}
+\entry{11}{Pearson correlations among the six investment measures}
+\entry{12}{Multiple linear regression of the investment practices score}
+\entry{13}{Summary of evidence for the research hypotheses}
+\entry{14}{Comparison of conventional and adjusted standard errors}
+\endgroup
+\vspace{6pt}
+\section{LIST OF FIGURES}
+{\small\hyperref[fig:framework]{Figure 1\quad Financial and behavioural factors associated with investment practices}\dotfill\pageref{fig:framework}\par}
+\vspace{9pt}
+\section{ABBREVIATIONS}
+{\compact
+\begin{tabularx}{\linewidth}{@{}lYlY@{}}
+\toprule
+DP & Investment practices & OC & Overconfidence indicators\\
+FL & Perceived financial literacy & RT & Risk tolerance\\
+HB & Herding behaviour & SD & Standard deviation\\
+NEPSE & Nepal Stock Exchange & SE & Financial self-efficacy\\
+BBA-F & Bachelor in Business Administration-Finance & SM & Social media influence\\
+\bottomrule
+\end{tabularx}\par}
 \clearpage
 \pagenumbering{arabic}
 \thispagestyle{empty}
@@ -124,7 +203,7 @@ Definitions matter when interpreting these findings. If a literacy measure inclu
 \subsection{Social Influences and Investor Confidence}
 Hamal et al.\ (2024) found a positive association between herding and investment decisions among 109 students at colleges affiliated with Tribhuvan University in Kathmandu. Libi et al.\ (2025) analysed 117 college students in Bagmati Province. They found a positive association for financial literacy, while the coefficient for herding was positive but statistically inconclusive after accounting for the other factors.
 
-One explanation for the difference concerns the decision being measured. Following another investor may influence which company a student considers. The student may still compare the company with alternatives. H4 examines whether greater reliance on others accompanies less systematic evaluation, a narrower question than whether other investors influence the choice of shares.
+The interpretation depends on which decision the researchers measured. Following another investor may influence which company a student considers. The student may still compare the company with alternatives. H4 examines whether greater reliance on others accompanies less systematic evaluation, a narrower question than whether other investors influence the choice of shares.
 
 Kunwar et al.\ (2026) studied 453 respondents across six districts of Nepal. Their analysis linked financial socialisation through peers and media to financial behaviour through self-efficacy. The present study focuses on a specific task within equity investment. It asks respondents about their ability to compare alternatives and whether they report making that comparison.
 
@@ -136,7 +215,7 @@ The studies reviewed establish why knowledge, confidence and social influences w
 \subsection{Conceptual Framework}
 The framework groups perceived literacy and self-efficacy as dimensions of financial capability. It considers risk tolerance, herding and social media influence separately. Higher practice scores indicate stronger agreement with the five statements about systematic evaluation.
 
-\textbf{Figure 1}\par\vspace{-5pt}
+\phantomsection\label{fig:framework}\textbf{Figure 1}\par\vspace{-5pt}
 \textit{Financial and behavioural factors associated with investment practices}
 \begin{center}
 \begin{tikzpicture}[font=\compact,inner sep=7pt]
@@ -163,7 +242,7 @@ H5 & Overconfidence is associated with reported practices. This hypothesis remai
 H6 & Reported social media influence is associated with investment practices.\\
 \bottomrule
 \end{tabularx}\par}
-The hypotheses are exploratory. The earlier study of these respondents examined the relationship between perceived literacy, self-efficacy and reported practices.
+The hypotheses are exploratory. An earlier analysis of the same respondents examined literacy and self-efficacy, so the present tests provide no independent replication.
 \clearpage
 \subsection{Research Methodology}
 \textbf{Research design.} The study uses a cross-sectional questionnaire to describe how young adults evaluate shares and to examine associations among their responses. Nepal Rastra Bank data provide the national market context. The individual investment measures come from the questionnaire.
@@ -192,7 +271,7 @@ Positive investing experience & 2 & 47\\
 \textbf{Confidentiality.} Email addresses and timestamps were used for screening. Shuffled study numbers identify the analytical records. The published tables contain only aggregate statistics.
 \clearpage
 \subsection{Definition and Measurement of Variables}
-Each agreement item uses a five-point scale ranging from 1 for strong disagreement to 5 for strong agreement. A higher score represents greater endorsement of the named characteristic. The score for each measure is the arithmetic mean of its retained items. An omitted response leaves the corresponding score missing. Other completed measures remain available for analysis.
+Each agreement item uses a five-point scale ranging from 1 for strong disagreement to 5 for strong agreement. A higher score indicates stronger agreement with the statements in that measure. The score for each measure is the arithmetic mean of its retained items. An omitted response leaves the corresponding score missing. Other completed measures remain available for analysis.
 
 \tabtitle{2}{Construction of the investment measures}
 {\compact
@@ -208,30 +287,50 @@ Financial self-efficacy & SE1--SE5 & Confidence in finding information, comparin
 Investment practices & DP1--DP5 & Reported evaluation of information, risk, alternatives, financial goals and rumours.\\
 \bottomrule
 \end{tabularx}\par}
-\note{The appendix reproduces the original statements. All retained items are scored in their original direction.}
+\note{Appendix A reproduces the original statements. All retained items are scored in their original direction.}
 
 The risk questions distinguish an investor's willingness to accept uncertainty from the amount they can afford to lose. A cautious investor may set a strict budget while accepting substantial variation in the value of an investment. Combining the two decisions would obscure the meaning of risk tolerance.
 
 The same distinction applies to social influence. A respondent may discover a company online, verify the information and decide against buying the shares. Discovery, verification and urgency therefore receive separate descriptions. Independent verification of other investors' recommendations also remains a separate item.
 \clearpage
 \subsection{Data Analysis Procedure}
-Counts and percentages describe the participants, their experience, information sources and investment objectives. Each percentage uses the number of respondents who answered the question. A respondent could select several sources. Means and sample standard deviations summarise the five-point ratings. Cronbach's alpha measures the internal consistency of each retained group of statements.
+Counts and percentages describe participation, experience, information sources and objectives. Each percentage uses the number who answered the question. Respondents could select several sources. Means summarise the five-point ratings, and sample standard deviations show how widely responses varied.
 
-The paired comparison uses two statements about evaluating alternatives. Agreement or strong agreement counts as endorsement. The remaining responses include both neutrality and disagreement. The comparison includes only respondents who answered both questions. All five response categories contribute to the original scores.
+\textbf{Internal consistency.} Cronbach's alpha describes how closely the items in a score vary together. For a scale with \(k\) items, \(s_j^2\) is the sample variance of item \(j\) and \(s_T^2\) is the variance of the sum of the items.
+\begin{equation}
+\alpha=\frac{k}{k-1}\left(1-\frac{\sum_{j=1}^{k}s_j^2}{s_T^2}\right).
+\end{equation}
+Each calculation uses participants who completed all the items in that scale. A high value alone cannot establish that the questions measure the intended concept.
 
-Pearson correlations describe how each factor varies with reported investment practices. Multiple linear regression then considers perceived financial literacy (FL) and financial self-efficacy (SE) together. For respondent \(i\), the investment practices score (DP) is modelled as
-\[
-  \mathrm{DP}_i = b_0 + b_1\mathrm{FL}_i + b_2\mathrm{SE}_i + e_i .
-\]
-Each slope estimates the difference in practice scores associated with a one-point difference in one predictor at a fixed value of the other. The error term \(e_i\) represents variation left unexplained. Tests use two-sided \(p\) values and a 5 per cent reference level. The comparisons are exploratory and the reported probabilities are unadjusted for multiple testing.
+\textbf{Paired responses.} One question asks whether participants feel capable of comparing alternatives (SE3). Another asks whether they compare alternatives before deciding (DP3). The cross-tabulation counts agreement and strong agreement as endorsement. The remaining responses include neutrality and disagreement. All five response categories contribute to the original scores.
+
+\textbf{Correlation.} Pearson's \(r\) measures the direction and strength of a linear relationship between two scores. For each pair, \(x_i\) and \(y_i\) are the scores of respondent \(i\), and \(\bar{x}\) and \(\bar{y}\) are the means among the \(n\) respondents with both scores.
+\begin{equation}
+r=\frac{\sum_{i=1}^{n}(x_i-\bar{x})(y_i-\bar{y})}
+{\sqrt{\sum_{i=1}^{n}(x_i-\bar{x})^2\sum_{i=1}^{n}(y_i-\bar{y})^2}}.
+\end{equation}
+A positive value indicates that respondents with higher scores on one measure tend to score higher on the other. Each pair can have a different sample size.
+\clearpage
+\subsection{Multiple Linear Regression}
+The joint analysis examines whether perceived financial literacy (FL) and financial self-efficacy (SE) each relate to reported investment practices (DP) when the other score is held constant. These two predictors address the distinction between perceived knowledge and confidence in applying it. The model for respondent \(i\) is
+\begin{equation}
+\mathrm{DP}_i = \beta_0 + \beta_1\mathrm{FL}_i + \beta_2\mathrm{SE}_i + \varepsilon_i .
+\end{equation}
+The intercept is \(\beta_0\). Each slope estimates the difference in the practice score associated with a one-point difference in one predictor at a fixed value of the other. The error term \(\varepsilon_i\) represents variation unexplained by the model.
+
+The analysis uses ordinary least squares. The two slopes address H1 and H2. The correlations of risk tolerance, herding and social media influence with practices address H3, H4 and H6. H5 would require a measure of prediction accuracy. The tests are exploratory, with two-sided tests of individual associations at the 5 per cent level and no adjustment for multiple comparisons.
 
 \subsection{Limitations of the Study}
-The survey measures a single period. Experience may shape confidence, and confidence may influence subsequent choices. The direction of influence cannot be established. Similar wording and a common response format may increase correlations between measures (Podsakoff et al., 2003). The sample includes few secondary-market traders. Respondents who omitted items may also differ systematically from those who answered them. These limits restrict generalisation to other investors and prevent conclusions about realised returns.
+The survey records one period. Experience may shape confidence, and confidence may influence subsequent choices. The direction of influence cannot be established. Similar wording and a common response format may increase correlations between measures (Podsakoff et al., 2003).
+
+The sample includes few secondary-market traders. Respondents who omitted items may differ systematically from those who answered them. The small number of complete responses limits the precision of estimates, particularly for the two predictors considered together.
+
+Applicants may receive no shares. The practice score therefore describes how respondents say they approach decisions. The survey contains no trading records, verified portfolio holdings or realised returns.
 \clearpage
 \thispagestyle{empty}
 \section{CHAPTER II\quad DATA PRESENTATION AND ANALYSIS}
 \subsection{Survey Coverage}
-Among the 47 eligible respondents, 38 were students and 32 were aged 21 to 23. Thirty-one reported applying for shares as their sole participation channel. Thirteen reported both applications and secondary trading, while three reported secondary trading alone. These differences limit the interpretation of responses about selling shares or reacting to changes in market prices.
+This chapter describes the 47 eligible respondents and examines the relationships among their questionnaire scores. Table 3 shows how many participants completed each section. The number of responses available for a particular analysis depends on the items it requires.
 
 \tabtitle{3}{Completeness of the questionnaire by section}
 {\compact
@@ -303,15 +402,46 @@ Social media influence and practices & 45 & 2\\
 \end{tabularx}\par}
 \note{Each row uses the same base of 47 eligible respondents. The rows overlap and should be read independently.}
 
-\subsection{Investment Experience}
-Sixteen of the 47 participants had invested for less than one year, 16 for one to three years and 15 for more than three years. The inclusion of recent participants broadens the range of experience covered by the survey.
+\textbf{Composition of the regression sample.} Of the three respondents omitted from the regression because of incomplete scores, two participated in the secondary market. Among the 44 remaining respondents, 30 participated solely through primary-market applications. The regression therefore reflects the experiences of primary-market applicants in particular.
+\clearpage
+\subsection{Profile of Respondents}
+\tabtitle{6}{Age, occupation and equity market participation}
+{\compact
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+\textbf{Category} & \textbf{Respondents} & \textbf{Per cent}\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Age group}}\\[2pt]
+18--20 years & 5 & 10.6\\
+21--23 years & 32 & 68.1\\
+24--26 years & 7 & 14.9\\
+27--30 years & 3 & 6.4\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Occupation}}\\[2pt]
+Student & 38 & 80.9\\
+Employed & 6 & 12.8\\
+Self-employed or in business & 2 & 4.3\\
+Unemployed & 1 & 2.1\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Participation channel}}\\[2pt]
+Primary-market applications only & 31 & 66.0\\
+Both applications and secondary trading & 13 & 27.7\\
+Secondary trading only & 3 & 6.4\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Investment experience}}\\[2pt]
+Less than one year & 16 & 34.0\\
+One to three years & 16 & 34.0\\
+More than three years & 15 & 31.9\\
+\bottomrule
+\end{tabularx}\par}
+\note{Each group of rows describes the same 47 respondents. Percentages may differ from 100 in total because of rounding.}
 
-The three respondents excluded from the joint analysis included two who participated in the secondary market. Of the 44 remaining respondents, 30 participated solely through primary-market applications. This composition matters when interpreting the estimates for the group as a whole.
+Students accounted for four in five respondents. Although most were aged 21 to 23, the sample included nearly equal numbers in each experience group. Sixteen respondents had traded in the secondary market. For the other 31, participation consisted solely of applying for shares. This distinction limits what the findings can establish about buying and selling on the exchange.
 \clearpage
 \subsection{Information Sources and Investment Objectives}
 The survey distinguished the information respondents consulted from the objective they sought to achieve by investing.
 
-\tabtitle{6}{Information sources and main investment objectives}
+\tabtitle{7}{Information sources and main investment objectives}
 {\compact
 \begin{tabularx}{\linewidth}{@{}Yrr@{}}
 \toprule
@@ -340,7 +470,7 @@ News or websites were the only source selected by more than half of those who an
 Long-term wealth creation was the most frequently selected objective, although it accounted for only one-third of responses. Participation through a primary-market application alone therefore provides limited information about the applicant's investment objective.
 \clearpage
 \subsection{Reported Investment Practices}
-\tabtitle{7}{Agreement with statements about investment practices}
+\tabtitle{8}{Agreement with statements about investment practices}
 {\compact
 \begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
 \toprule
@@ -358,7 +488,7 @@ Avoid relying solely on rumours & 3.60 & 0.85 & 28 & 59.6\\
 Alignment with financial goals and funds received the most endorsements. Avoiding reliance on rumours had the highest mean rating. The mean accounts for the strength of agreement across all five categories. Comparing alternatives ranked lowest on both measures.
 
 \subsection{Confidence and Comparison of Alternatives}
-\tabtitle{8}{Perceived ability and reported comparison among 46 respondents}
+\tabtitle{9}{Perceived ability and reported comparison among 46 respondents}
 {\compact
 \begin{tabularx}{\linewidth}{@{}Yrrr@{}}
 \toprule
@@ -375,34 +505,57 @@ Total & 25 & 21 & 46\\
 Among the 17 respondents who felt capable of comparing investments, 12 (70.6 per cent) reported doing so. Among the other 29, 13 (44.8 per cent) reported making comparisons. Of these 13, seven were neutral about their ability and six disagreed with the statement. A neutral response cannot establish a lack of confidence.
 \clearpage
 \subsection{Financial and Behavioural Factors}
-\tabtitle{9}{Scale scores and correlations with reported investment practices}
+\tabtitle{10}{Descriptive statistics for the six investment measures}
 {\compact
-\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
 \toprule
-\textbf{Measure} & \textbf{N} & \textbf{Mean} & \textbf{SD} & \(r\) & \(p\)\\
+\textbf{Measure} & \textbf{N} & \textbf{Mean} & \textbf{SD}\\
 \midrule
-Perceived financial literacy & 46 & 3.58 & 0.86 & 0.695 & \(<0.001\)\\
-Financial self-efficacy & 45 & 3.21 & 0.79 & 0.668 & \(<0.001\)\\
-Risk tolerance & 44 & 3.20 & 0.85 & 0.694 & \(<0.001\)\\
-Herding behaviour & 47 & 3.09 & 0.94 & 0.551 & \(<0.001\)\\
-Social media influence & 45 & 3.26 & 0.91 & 0.370 & 0.012\\
-Investment practices & 47 & 3.53 & 0.75 & --- & ---\\
+Perceived financial literacy & 46 & 3.58 & 0.86\\
+Financial self-efficacy & 45 & 3.21 & 0.79\\
+Risk tolerance & 44 & 3.20 & 0.85\\
+Herding behaviour & 47 & 3.09 & 0.94\\
+Social media influence & 45 & 3.26 & 0.91\\
+Investment practices & 47 & 3.53 & 0.75\\
 \bottomrule
 \end{tabularx}\par}
-\note{Each Pearson correlation uses respondents with scores on both measures. Scores range from 1 to 5. The outcome was available for all 47 participants.}
+\note{Scores range from 1 to 5. A score of 3 is the midpoint. Appendix A reports the response count, mean and standard deviation for each of the 34 statements.}
 
-Higher perceived literacy and greater willingness to accept risk each accompanied more systematic reported practices. The correlation for risk tolerance was consistent with H3. A willingness to accept price fluctuations can coexist with an assessment of risk before investing.
+\textbf{Financial capability.} Respondents rated their financial understanding more highly than their confidence in carrying out investment tasks. Thirty of 47 endorsed understanding diversification. Only 17 of 46 endorsed feeling capable of comparing investments. The two questions address different skills. Neither tests actual performance.
 
-The positive correlation for herding ran contrary to H4, which predicted a negative association. The questionnaire asks whether other investors influence a decision. A participant may follow a recommendation and still investigate the company independently. Among 46 respondents, 20 endorsed seeking independent information before following recommendations.
+\textbf{Risk and confidence.} Twenty-nine of 46 respondents would invest only an amount they could afford to leave invested or lose. Fifteen of 44 preferred higher potential returns even at higher risk. Eight of 44 believed they could predict short-term price movements better than many other investors. These responses illustrate the distinction between a spending limit, willingness to accept a loss and confidence in a forecast.
 
-Social media influence had the weakest of the five correlations. Its positive association was consistent with H6 in this exploratory comparison. Among 45 respondents, 24 reported verifying online claims and 17 reported feeling pressure to act quickly after online discussions. The two responses can overlap.
+\textbf{Social influences.} Twenty-four of 47 respondents reported sometimes following the choices of friends or family. Twenty of 46 endorsed seeking independent information before following a recommendation. Among 45 respondents, 24 reported verifying online claims and 17 reported feeling urgency after online discussions. These categories can overlap.
+\clearpage
+\subsection{Correlation Analysis}
+The last row of Table 11 shows the correlation of each factor with investment practices. The other rows show how the factors relate to one another.
 
-Only eight of 44 respondents endorsed the claim that they could predict short-term price movements better than many other investors. Nineteen of 44 reported greater confidence after a profitable investment. Neither response establishes excessive confidence. H5 remains untested.
+\tabtitle{11}{Pearson correlations among the six investment measures}
+{\compact
+\setlength{\tabcolsep}{4.5pt}\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+\textbf{Measure} & \textbf{FL} & \textbf{SE} & \textbf{RT} & \textbf{HB} & \textbf{SM} & \textbf{DP}\\
+\midrule
+FL & --- & \textit{44} & \textit{43} & \textit{46} & \textit{44} & \textit{46}\\
+SE & \(0.573^{**}\) & --- & \textit{43} & \textit{45} & \textit{44} & \textit{45}\\
+RT & \(0.777^{**}\) & \(0.443^{**}\) & --- & \textit{44} & \textit{43} & \textit{44}\\
+HB & \(0.561^{**}\) & \(0.322^{*}\) & \(0.544^{**}\) & --- & \textit{45} & \textit{47}\\
+SM & \(0.528^{**}\) & \(0.394^{**}\) & \(0.433^{**}\) & \(0.459^{**}\) & --- & \textit{45}\\
+DP & \(0.695^{**}\) & \(0.668^{**}\) & \(0.694^{**}\) & \(0.551^{**}\) & \(0.370^{*}\) & ---\\
+\bottomrule
+\end{tabularx}\par}
+\note{Below the diagonal, entries are Pearson correlations. Above the diagonal, italic numbers give the sample size for the corresponding pair. FL denotes perceived literacy, SE self-efficacy, RT risk tolerance, HB herding, SM social media influence and DP investment practices. \(^{*}p<0.05\) and \(^{**}p<0.01\), two-sided.}
+
+Perceived literacy and risk tolerance had the largest correlation in the matrix (\(r=0.777\), \(n=43\)). The statements address different concepts, but respondents who rated their financial understanding highly also tended to accept greater fluctuations in investment value. Subedi (2023) included risk tolerance among the dimensions of literacy. The high correlation here helps explain why combining them could obscure which aspect of financial capability relates to investment practices.
+
+Herding and social media influence were positively related (\(r=0.459\), \(n=45\)). A respondent who takes other investors' choices into account may also consider opinions shared online. The survey does not establish whether that information was accurate or whether the respondent acted on it.
+
+Perceived literacy (\(r=0.695\)) and risk tolerance (\(r=0.694\)) had nearly identical correlations with practices. Their overlap means that neither correlation establishes how much each factor contributes independently.
 \clearpage
 \subsection{Joint Analysis of Literacy and Self-Efficacy}
 The regression included 44 respondents who completed all items on perceived literacy, financial self-efficacy and investment practices. The two predictors were positively correlated (\(r=0.573\)). Examining them together separates the association of each predictor with practices from the part they share.
 
-\tabtitle{10}{Multiple linear regression of the investment practices score}
+\tabtitle{12}{Multiple linear regression of the investment practices score}
 {\compact
 \begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
 \toprule
@@ -415,11 +568,72 @@ Financial self-efficacy & 0.304 & 0.120 & 2.539 & 0.015\\
 \end{tabularx}\par}
 \note{The table reports unstandardised coefficients and conventional standard errors. The overall test was \(F(2,41)=26.23\), \(p<0.001\). Adjusted \(R^2=0.540\).}
 
+The fitted equation gives the estimated practice score for a given combination of perceived literacy and self-efficacy.
+\begin{equation}
+\widehat{\mathrm{DP}}=1.030+0.429\,\mathrm{FL}+0.304\,\mathrm{SE}.
+\end{equation}
 Together, the two measures accounted for 56.1 per cent of the variation in reported practices within the sample. At a given level of self-efficacy, respondents who rated their literacy one point higher scored an estimated 0.43 points higher on practices. At a given literacy score, the corresponding difference for self-efficacy was 0.30 points.
 
-\textbf{Reliability of the estimates.} Few respondents had low predicted scores. The differences between observed and predicted scores were more variable at the lower end, making the linear pattern less certain there. Four observations warranted closer review. Both slopes remained positive when each observation was omitted in turn.
+\textbf{Interpretation.} The data were more variable among respondents with lower predicted scores. Allowing for this variation left the evidence for literacy largely unchanged, but the evidence for self-efficacy became less conclusive. Appendix B reports the check. Both estimates describe associations within the sample.
 
-A further check allowed the variation in these differences to change across respondents using HC3 standard errors (Long \& Ervin, 2000). The evidence for perceived literacy remained consistent with H1 (\(p=0.011\)). For self-efficacy, the estimate remained positive but the revised \(p\) value was 0.090. The evidence for H2 is therefore sensitive to the method used to assess uncertainty.
+\clearpage
+\subsection{Assessment of Hypotheses}
+The study proposed six hypotheses. Table 13 distinguishes the two regression estimates from the three correlations. The distinction matters because each regression coefficient accounts for the other financial capability measure.
+
+\tabtitle{13}{Summary of evidence for the research hypotheses}
+{\compact
+\begin{tabularx}{\linewidth}{@{}L{9mm}Y L{36mm}L{32mm}@{}}
+\toprule
+\textbf{Code} & \textbf{Proposed relationship with practices} & \textbf{Evidence} & \textbf{Assessment}\\
+\midrule
+H1 & Positive association with perceived literacy & \(b=0.429\)\newline \(p<0.001\) & Supported\\[5pt]
+H2 & Positive association with self-efficacy & \(b=0.304\)\newline \(p=0.015\) & Sensitive to the method used\\[5pt]
+H3 & Association with risk tolerance & \(r=0.694\)\newline \(p<0.001\) & Supported\\[5pt]
+H4 & Negative association with herding & \(r=0.551\)\newline \(p<0.001\) & Opposite direction\\[5pt]
+H5 & Association with overconfidence & No accuracy measure & Untested\\[5pt]
+H6 & Association with social media influence & \(r=0.370\)\newline \(p=0.012\) & Supported\\
+\bottomrule
+\end{tabularx}\par}
+\note{The symbol \(b\) denotes an estimated regression slope and \(r\) a Pearson correlation. H1 and H2 use the conventional results from Table 12. The additional check in Appendix B gave \(p=0.090\) for H2.}
+
+H4 specified a direction. The positive association therefore contradicts the hypothesis even though the correlation is statistically significant. H5 poses a different problem. A respondent who is confident about a forecast may be correct. Without the forecast and the subsequent price, the survey cannot establish whether confidence exceeded accuracy.
+
+The strongest evidence from the joint analysis concerns perceived literacy. The estimated relationship with self-efficacy was positive under both calculations, but its statistical significance depended on the method used to estimate uncertainty.
+\clearpage
+\subsection{Discussion of Findings}
+\textbf{Perceived knowledge and investment practices.} Respondents who rated their financial understanding more highly tended to report more systematic investment practices, even at a similar level of self-efficacy. This finding is consistent with the positive relationship reported among college students by Libi et al.\ (2025) and among investors by Paudel (2026). The present questions asked respondents to judge their own understanding. Whether they could apply that knowledge to an unfamiliar company remains an open question.
+
+\textbf{Confidence in comparing alternatives.} Sunar (2026) identified self-efficacy as the strongest predictor in a larger sample of young investors. In the present study, the evidence for a separate association with self-efficacy was sensitive to the calculation of uncertainty. The paired questions help explain why confidence and practice deserve separate attention. Of the 25 participants who reported comparing alternatives and answered both items, 13 did not endorse the ability statement. Seven of these 13 chose the neutral category. Treating all 13 as lacking ability would overstate what the responses show.
+
+\textbf{Herding and independent evaluation.} Hamal et al.\ (2024) reported a positive association between herding and investment decisions. Libi et al.\ (2025) found weaker evidence after accounting for other factors. The present correlation is positive and unadjusted. One possible explanation is that other investors influence which shares a person considers, while the person still checks information before deciding. The survey does not record the order of those actions.
+
+\textbf{Online information.} Social media influence had the weakest correlation with reported practices. Sunar (2026) found little evidence of a separate contribution from social media after adjustment for other factors. The two findings can coexist because online influence and herding overlap in the present sample. A positive correlation alone provides no basis for recommending a particular information source.
+\clearpage
+\thispagestyle{empty}
+\section[CHAPTER III\quad SUMMARY, CONCLUSIONS AND IMPLICATIONS]{CHAPTER III\\SUMMARY, CONCLUSIONS AND IMPLICATIONS}
+\subsection{Summary}
+The study examined how young adults in Kathmandu Valley make equity investment decisions. Forty-seven of 67 submissions met the eligibility criteria. Most respondents were students, and 31 participated solely through primary-market applications. News or websites were the most frequently cited information source. Long-term wealth creation was the most common objective, reported by 15 of the 45 participants who answered that question.
+
+Of the five practices, aligning decisions with financial goals and available funds received the most endorsements. Comparing alternatives received the fewest. Among the 46 participants who answered both comparison questions, 12 endorsed both their ability and their practice, five endorsed ability alone, 13 endorsed practice alone and 16 endorsed neither.
+
+The regression used 44 complete responses. Perceived financial literacy showed a positive association with reported practices at a given level of self-efficacy. The estimate for self-efficacy was less precise. Risk tolerance, herding and social media influence each had a positive correlation with practices when examined separately.
+
+\subsection{Conclusions}
+The distinction between perceived ability and reported behaviour is central to the findings. A question about confidence alone would have overlooked more than half of the respondents who reported comparing investments in the paired sample. Conversely, five respondents who felt capable of comparing investments did not say that they did so.
+
+The evidence supports asking investors both what they believe they can do and how they reach a decision. The survey cannot establish the quality of the comparison, its effect on returns or whether education would change behaviour. The findings are most relevant to young participants with experience similar to that of the respondents.
+\clearpage
+\subsection{Implications}
+\textbf{For finance education.} A classroom exercise could ask students to compare two companies using disclosures available on the same date. Before reviewing the documents, students would rate their confidence in making the comparison. They would then identify one source of risk for each company, explain how the investment fits a fixed budget and justify a choice. An instructor could assess the written reasons separately from the confidence rating.
+
+\textbf{For young investors.} A brief record of the decision could distinguish the source of an idea from the evidence used to evaluate it. An applicant who learns of an issue through friends or social media could record the original claim, locate the relevant disclosure and explain how the offer compares with another use of the funds. The decision to defer an investment should remain an available option.
+
+\textbf{For investor education providers.} Primary-market applicants formed the largest group in the survey. Material designed for this audience could explain how to read an offer document, identify the stated use of proceeds and assess risks before applying. Examples involving an application that receives no allotment would help distinguish the decision to apply from the subsequent experience of holding a share.
+
+\subsection{Directions for Further Research}
+A subsequent study could recruit applicants and secondary-market traders separately, record the number invited and include an objective knowledge assessment. A common comparison exercise would allow independent reviewers to assess the evidence participants used.
+
+To examine overconfidence, researchers could ask participants to assign a probability to a defined price movement over a fixed period. Comparing those probabilities with the frequency of the outcomes across repeated forecasts would provide the accuracy evidence missing from the present survey.
 \clearpage
 \section{REFERENCES}
 \begingroup\raggedright
@@ -438,7 +652,30 @@ A further check allowed the variation in these differences to change across resp
 \refentry{Subedi, D. P. (2023). Financial literacy and investment decisions in Nepalese share market. \textit{Management Dynamics, 26}(1), 11--20. \doi{10.3126/md.v26i1.59147}}
 \refentry{Sunar, U. (2026). Behavioral and informational determinants of stock market investment decisions among Generation Z investors in Nepal. \textit{KVM Research Journal, 7}(1), 115--133. \doi{10.3126/kvmrj.v7i1.99600}}
 \endgroup\clearpage
-\section{APPENDIX\quad QUESTIONNAIRE ITEMS}
+\section{APPENDIX A\quad QUESTIONNAIRE ITEMS}
 Respondents rated each statement from 1 (strongly disagree) to 5 (strongly agree). The tables reproduce the wording of the 34 statements examined in the study. Each row gives the valid count, mean and standard deviation (SD). A dagger marks statements reported individually.
 \par\input{items.tex}
+\clearpage
+\section{APPENDIX B\quad REGRESSION CHECKS}
+The regression in Table 12 uses 44 observations. The differences between observed and predicted practice scores were more dispersed at the lower end of the predicted range, where there were few observations. A residual plot also showed a slight bend. These features warrant caution when interpreting the fitted line near the ends of the scale.
+
+\tabtitle{14}{Comparison of conventional and adjusted standard errors}
+{\compact
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Conventional}} & \multicolumn{2}{c}{\textbf{HC3}}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Predictor} & \textbf{Std. error} & \(p\) & \textbf{Std. error} & \(p\)\\
+\midrule
+Perceived financial literacy & 0.104 & \(<0.001\) & 0.161 & 0.011\\
+Financial self-efficacy & 0.120 & 0.015 & 0.175 & 0.090\\
+\bottomrule
+\end{tabularx}\par}
+\note{Both calculations use the same estimated slopes and two-sided tests with 41 residual degrees of freedom. The HC3 adjustment allows unequal error variance and accounts for the leverage of each observation (Long \& Ervin, 2000).}
+
+For literacy, the two calculations gave \(p\) values below 0.05. For self-efficacy, the adjusted standard error rose from 0.120 to 0.175. The revised \(p\) value exceeded 0.05. This difference is the reason for qualifying the evidence for H2.
+
+\textbf{Influence of individual responses.} Four observations exceeded the screening value of \(4/44\) for Cook's distance. The largest value was 0.490. Omitting one observation at a time gave literacy slopes from 0.345 to 0.532 and self-efficacy slopes from 0.241 to 0.436. Both slopes remained positive throughout. The reported model retains all 44 complete responses.
+
+The checks address uncertainty and the influence of individual records. They cannot resolve the limitations of self-reporting, the shared wording of some items or the selection of respondents.
 \end{document}

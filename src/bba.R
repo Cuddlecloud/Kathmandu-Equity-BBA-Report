@@ -22,12 +22,18 @@ binary <- function(x) factor(x >= 4, levels = c(TRUE, FALSE), labels = c("Yes", 
 cells <- table(ability = binary(pairs$SE3), practice = binary(pairs$DP3))
 save_table("comparison", as.data.frame(cells, responseName = "count"))
 
-association <- function(code) {
-  x <- na.omit(d[c(code, "DP")])
-  test <- cor.test(x[[code]], x$DP, method = "pearson", alternative = "two.sided")
-  data.frame(code, n = nrow(x), r = unname(test$estimate), p = test$p.value)
+# Pairwise complete observations preserve the original outcome comparisons.
+association <- function(codes) {
+  x <- na.omit(d[codes])
+  test <- cor.test(x[[1]], x[[2]], method = "pearson", alternative = "two.sided")
+  data.frame(first = codes[1], second = codes[2], n = nrow(x),
+             r = unname(test$estimate), p = test$p.value)
 }
-save_table("correlations", do.call(rbind, lapply(scores[1:5], association)))
+matrix_rows <- do.call(rbind, combn(scores, 2, FUN = association, simplify = FALSE))
+save_table("matrix", matrix_rows)
+outcome <- subset(matrix_rows, second == "DP", select = c(first, n, r, p))
+names(outcome)[1] <- "code"
+save_table("correlations", outcome)
 
 joint <- na.omit(d[c("DP", "FL", "SE")])
 fit <- lm(DP ~ FL + SE, data = joint)

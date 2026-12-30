@@ -3,12 +3,31 @@ Kasis Jha
 Shanker Dev Campus, Faculty of Management, Tribhuvan University
 December 2026
 
-Compile main.tex with XeLaTeX. The file items.tex contains the questionnaire
-appendix and must be in the same directory. The bibliography and diagram
-are embedded in the manuscript. The Overleaf archive contains both source files.
+REPORT AND SOURCES
 
-The public cover leaves the university registration and examination roll
-numbers blank. The Registration and ExamRoll commands near the beginning
-of main.tex control those fields in an authorised submission copy.
+The public PDF contains three chapters, 14 numbered tables and two appendices.
+Appendix A reports the wording and descriptive statistics for 34 statements.
+Appendix B documents the checks on the regression estimates.
 
-The article subdirectory preserves the earlier study as a separate document.
+Import exports/Kathmandu-Equity-BBA-Overleaf.zip as a new Overleaf project.
+Select XeLaTeX and compile main.tex. Keep items.tex in the same directory.
+The references, equations and figure are embedded in main.tex.
+The article subdirectory preserves the separate earlier study.
+
+PRIVATE CAMPUS COPY
+
+Use a private copy for identifiers and signatures. Replace the rule inside
+\Registration and \ExamRoll near the top of main.tex with the correct numbers.
+To include the two blank forms after the cover, change \campusformsfalse
+to \campusformstrue. A local build with 'make campus' produces the same
+unsigned version in exports/private/Kasis-Jha-BBA-Campus.pdf.
+
+The optional pages reserve space for a declaration and a recommendation.
+The student and supervisor should review the wording and complete their
+respective pages according to campus instructions. No endorsement is
+implied. If the campus supplies its own forms, use those instead.
+
+Before submission, confirm the names, date, identification numbers,
+acknowledgements and any required disclosures of assistance. Recompile
+and check the page references. Keep completed forms and personal
+information out of the public repository.

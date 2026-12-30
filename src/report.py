@@ -1,5 +1,6 @@
 """Prepare the questionnaire appendix and typeset the current project report."""
 
+import argparse
 import csv
 import os
 from pathlib import Path
@@ -31,7 +32,7 @@ def appendix():
             tables.append(
                 r"\clearpage"
                 + "\n"
-                + r"\begin{center}\textbf{APPENDIX (continued)}\end{center}"
+                + r"\begin{center}\textbf{APPENDIX A (continued)}\end{center}"
             )
         tables.extend(
             [
@@ -123,5 +124,38 @@ def build():
         shutil.copy2(BUILD / name, EXPORTS / name)
 
 
+def campus():
+    """Typeset optional blank forms from the public package, outside version control."""
+    destination = EXPORTS / "private"
+    destination.mkdir(exist_ok=True, parents=True, mode=0o700)
+    directory = BUILD / "campus"
+    directory.mkdir(exist_ok=True, parents=True, mode=0o700)
+    with ZipFile(EXPORTS / "Kathmandu-Equity-BBA-Overleaf.zip") as project:
+        for name in ("main.tex", "items.tex"):
+            data = project.read(name)
+            assert data == (PAPER / name).read_bytes()
+            if name == "main.tex":
+                assert data.count(rb"\campusformsfalse") == 1
+                data = data.replace(rb"\campusformsfalse", rb"\campusformstrue")
+            (directory / name).write_bytes(data)
+    compile_project(directory)
+    with pymupdf.open(directory / "main.pdf") as doc, pymupdf.open(PAPER / "main.pdf") as public:
+        assert len(doc) == len(public) + 2
+        assert doc[0].get_pixmap().samples == public[0].get_pixmap().samples
+        assert "DECLARATION" in doc[1].get_text()
+        assert "RECOMMENDATION" in doc[2].get_text()
+        start = next(page - 1 for _, title, page in public.get_toc() if title.startswith("CHAPTER I "))
+        for i in range(start, len(public)):
+            assert doc[i + 2].get_text() == public[i].get_text()
+    target = destination / "Kasis-Jha-BBA-Campus.pdf"
+    shutil.copyfile(directory / "main.pdf", target)
+    print(f"Verified unsigned campus copy at {target.relative_to(ROOT)}")
+
+
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--campus", action="store_true", help="Typeset blank campus forms")
+    if parser.parse_args().campus:
+        campus()
+    else:
+        build()

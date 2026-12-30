@@ -6,6 +6,8 @@ Bachelor in Business Administration-Finance · December 2026
 
 [Project work report](paper/main.pdf) · [LaTeX manuscript](paper/main.tex) · [Overleaf archive](exports/Kathmandu-Equity-BBA-Overleaf.zip) · [Survey audit](docs/replication.md)
 
+The three chapters cover the research design, survey findings and implications for investor education. The [manuscript guide](paper/README.txt) explains the editable cover and optional campus forms. The public edition leaves university identifiers blank and excludes signature pages.
+
 ## Research question
 
 How closely does a young adult’s confidence in comparing investments correspond to the practice of comparing shares before making a decision? The study examines this question alongside perceived financial literacy, risk tolerance, herding, social media influence and respondents’ assessments of their own judgement.
@@ -34,8 +36,7 @@ The [two-predictor regression](results/bba_coefficients.csv) used 44 respondents
 ## Research materials
 
 - [Participation, sources and objectives](results/bba_profile.csv), [item and scale summaries](results/bba_descriptive.csv) and [paired comparison](results/bba_comparison.csv)
-- [Correlations](results/bba_correlations.csv), [regression coefficients](results/bba_coefficients.csv), [model statistics](results/bba_model.csv), [diagnostic summary](results/bba_diagnostics.csv) and [analysis in R](src/bba.R)
-
+- [Full Pearson matrix](results/bba_matrix.csv), [correlations with practices](results/bba_correlations.csv), [regression coefficients](results/bba_coefficients.csv), [model statistics](results/bba_model.csv), [diagnostic summary](results/bba_diagnostics.csv) and [analysis in R](src/bba.R)
 - [Survey selection](data/repository/selection.csv), [questionnaire wording and coding](data/repository/audit_items.csv) and [sample coverage](data/repository/audit_coverage.csv)
 - [Internal consistency](data/repository/audit_scales.csv), [confidence indicators](data/repository/audit_confidence.csv) and [response checks](data/repository/audit_quality.csv)
 - [Data catalogue](data/repository/catalog.json), [source register](data/repository/sources.csv) and [literature review](docs/literature.md)
@@ -50,8 +51,8 @@ The [two-predictor regression](results/bba_coefficients.csv) used 44 respondents
 | 3 | Expanded theoretical and empirical literature review | Completed |
 | 4 | Complete Chapter I and integrate the literature review | Completed |
 | 5 | Descriptive analysis, paired responses, correlations and multiple regression | Completed |
-| 6 | Complete Chapter II and discuss findings | Next |
-| 7 | Summary, conclusions and implications | Planned |
-| 8 | Final typesetting, verification and submission materials | Planned |
+| 6 | Full correlation matrix, hypothesis assessment and discussion in Chapter II | Completed |
+| 7 | Summary, conclusions and implications | Completed |
+| 8 | Final typesetting, verification and submission materials | Completed |
 
 The [earlier article](paper/article/main.pdf) examined a narrower set of questions. Its [exhibit index](data/repository/Article_results.csv) and [source materials](paper/article/) are preserved for replication. The current project uses its own scoring decisions and analysis samples. Public files contain aggregate statistics. Respondent records remain restricted.

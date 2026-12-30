@@ -2,7 +2,7 @@ PYTHON ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
 RSCRIPT ?= Rscript
 SURVEY ?= data/raw/private/Untitled form.csv
 
-.PHONY: check reproduce prepare analyse market tables paper article audit bba
+.PHONY: check reproduce prepare analyse market tables paper article audit bba campus
 check:
 	$(PYTHON) tests/check_release.py
 	$(PYTHON) tests/check_audit.py
@@ -40,6 +40,9 @@ reproduce: market analyse bba
 
 paper:
 	$(PYTHON) src/report.py
+
+campus:
+	$(PYTHON) src/report.py --campus
 
 article:
 	$(PYTHON) src/paper.py

@@ -235,6 +235,19 @@
       "sha256_csv": "0e055d706588739bdeadcc53396bc01639873123777ab3eae9f307d6b121e066"
     },
     {
+      "csv": "results/bba_matrix.csv",
+      "json": "results/bba_matrix.json",
+      "rows": 15,
+      "columns": [
+        "first",
+        "second",
+        "n",
+        "r",
+        "p"
+      ],
+      "sha256_csv": "c8b83c8ebdbbafba447313406de31b1a3283cfd2f0d9a64d7066f1c466a8eb69"
+    },
+    {
       "csv": "results/bba_model.csv",
       "json": "results/bba_model.json",
       "rows": 1,
